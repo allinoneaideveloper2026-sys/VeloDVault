@@ -1,0 +1,26 @@
+name: Refresh Discover feed
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: discover-feed
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Build the feed (report goes to the run summary)
+        run: node scripts/build-feed.js >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the feed if it changed
+        run: |
+          git config user.name "velodvault-bot"
+          git config user.email "velodvault-bot@users.noreply.github.com"
+          git add feed/feed.json
+          git diff --cached --quiet || (git commit -m "Refresh Discover feed" && git push)
