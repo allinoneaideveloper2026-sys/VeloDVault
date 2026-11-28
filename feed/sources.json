@@ -1,0 +1,11 @@
+{
+  "maxAgeDays": 14,
+  "maxPerSection": 6,
+  "queries": {
+    "launch": ["upcoming car launches India", "new car launch India", "upcoming bikes launch India"],
+    "cars": ["best selling cars India", "car sales India month", "budget cars India"],
+    "bikes": ["best selling motorcycles India", "bike sales India month"],
+    "ev": ["electric scooter India launch", "electric two wheeler sales India", "best selling scooters India"],
+    "ins": ["motor insurance India", "IRDAI motor insurance claim settlement", "car insurance renewal India"]
+  }
+}

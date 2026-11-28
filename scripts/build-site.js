@@ -14,6 +14,7 @@ cp('site-src/index.html', 'index.html'); cp('site-src/robots.txt', 'robots.txt')
 ['privacy.html', 'terms.html', 'delete-account.html', 'grievance.html', 'security.html'].forEach(f => cp('www/' + f, f));
 cp('site-src/security.txt', '.well-known/security.txt');
 cp('www/icons', 'icons');
+if (fs.existsSync(path.join(root, 'feed'))) cp('feed', 'feed');
 // Optional: set SITE_URL (for example https://velodvault.pages.dev) in Cloudflare to add a Policy line to security.txt.
 if (process.env.SITE_URL) fs.appendFileSync(path.join(out, '.well-known/security.txt'), 'Policy: ' + process.env.SITE_URL.replace(/\/$/, '') + '/security.html\n');
 if (withApp) { fs.cpSync(path.join(root, 'www'), path.join(out, 'app'), { recursive: true }); console.log('Included the web version at /app/ (unlisted, not indexed).'); }

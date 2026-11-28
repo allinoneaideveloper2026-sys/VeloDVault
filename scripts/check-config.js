@@ -1,4 +1,4 @@
-// VV-VERSION 1.10
+// VV-VERSION 1.11
 // Prints a Markdown "Setup check" table for the GitHub run summary. Never fails the build.
 // Usage: node scripts/check-config.js [--offline] [--root <folder>]
 const fs = require('fs'), path = require('path');
@@ -54,6 +54,16 @@ async function main() {
     } catch (e) { add('Firebase live test', ['warn', 'Could not reach Firebase from the build machine: ' + String(e.message).slice(0, 80), 'Try again']); }
   } else add('Firebase live test', ['warn', 'Skipped', fbv[0] === 'ok' ? '(offline mode)' : 'Fix the Firebase values first']);
   add('Google Web client ID', checkGoogleId(cfg('www/config.js', 'VV_CONFIG')));
+  const feedUrl = (() => { const w = {}; try { new Function('window', read('www/feed-config.js'))(w); } catch (e) { /* damaged file */ } return typeof w.VV_FEED === 'string' ? w.VV_FEED : ''; })();
+  if (!feedUrl) add('Discover live feed', ['warn', 'Not connected: the app shows the saved snapshot', 'After the website is live, set VV_FEED in www/feed-config.js to https://YOUR-SITE/feed/feed.json']);
+  else if (!/^https:\/\//.test(feedUrl)) add('Discover live feed', ['bad', 'VV_FEED must start with https://', 'Fix www/feed-config.js']);
+  else if (offline) add('Discover live feed', ['warn', 'Skipped (offline mode)', feedUrl]);
+  else {
+    try {
+      const r = await fetch(feedUrl, { signal: AbortSignal.timeout(15000) }), j = await r.json(), n = Object.values(j.headlines || {}).reduce((a, b) => a + b.length, 0);
+      add('Discover live feed', j.v === 1 && j.updated ? ['ok', 'Reachable. Updated ' + j.updated + ', ' + n + ' headlines', 'Refreshes every 6 hours'] : ['warn', 'Reachable but never filled yet', 'Run Actions > Refresh Discover feed once']);
+    } catch (e) { add('Discover live feed', ['bad', 'Could not read ' + feedUrl + ' (' + String(e.message).slice(0, 60) + ')', 'Check the website is deployed and the address is right']); }
+  }
   const flags = [];
   if (/const TESTING=true/.test(html)) flags.push('TESTING is on (sample-data tools visible)');
   if (/const DIAG=true/.test(html)) flags.push('DIAG is on (developer tools visible to everyone)');

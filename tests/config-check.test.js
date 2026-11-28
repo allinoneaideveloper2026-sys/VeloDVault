@@ -1,4 +1,4 @@
-// VV-VERSION 1.10
+// VV-VERSION 1.11
 // Tests the build-summary Setup check. Run: node tests/config-check.test.js
 const fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
 const { classifyFirebase, checkFirebaseValues, checkGoogleId } = require('../scripts/check-config.js');
@@ -21,6 +21,11 @@ t('Firebase answers are explained', () => {
 t('placeholder package name and left-on test tools are flagged', () => {
   const d = mk(good, { googleWebClientId: '123456789012-abc.apps.googleusercontent.com' }); fs.writeFileSync(path.join(d, 'capacitor.config.json'), JSON.stringify({ appId: 'com.yourname.velodvault' })); fs.writeFileSync(path.join(d, 'www/index.html'), "const TESTING=true,x;const DIAG=true,APPVER='9.9'");
   const o = run(d); ok(/Package name is the placeholder/.test(o) && /TESTING is on/.test(o) && /DIAG is on/.test(o), o);
+});
+t('the live feed row says not connected, flags a bad address, and skips in offline mode', () => {
+  const d = mk(good, { googleWebClientId: '123456789012-abc.apps.googleusercontent.com' }); ok(/Discover live feed.*Not connected/.test(run(d)), 'empty');
+  fs.writeFileSync(path.join(d, 'www/feed-config.js'), "window.VV_FEED='http://insecure.example/feed.json';"); ok(/must start with https/.test(run(d)), 'http refused');
+  fs.writeFileSync(path.join(d, 'www/feed-config.js'), "window.VV_FEED='https://velodvault.pages.dev/feed/feed.json';"); ok(/Discover live feed.*Skipped/.test(run(d)), 'offline skip');
 });
 t('the script never crashes on a damaged file', () => { const d = mk(good, {}); fs.writeFileSync(path.join(d, 'www/config.js'), 'this is not javascript {{{'); ok(/### Setup check/.test(run(d))); });
 console.log('\n' + passed + ' checks passed' + (failed ? ', ' + failed + ' failed' : '')); process.exit(failed ? 1 : 0);

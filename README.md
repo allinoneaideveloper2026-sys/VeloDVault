@@ -16,6 +16,8 @@ Personalized vehicle tracker. One codebase: the web app (`www/`) and the Android
 
 Every build prints a Setup check table (Firebase, Google, package name, release flags) in the GitHub run summary.
 
+Discover refreshes itself every 6 hours from a free scheduled workflow (docs/FEED.md); pictures are in docs/IMAGE-PROMPTS.md.
+
 Start with `docs/ANDROID-BUILD.md`, then `docs/GOOGLE-SETUP.md`, then `docs/PUBLISH-CHECKLIST.md`.
 
 Website (free): Cloudflare Pages, connect this private repo, build command `node scripts/build-site.js`, output folder `site`. This publishes the landing page and policy pages only. The web version of the app (the same `www` code) stays unpublished until you add `--with-app` to the build command.

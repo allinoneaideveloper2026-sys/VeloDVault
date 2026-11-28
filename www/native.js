@@ -1,4 +1,4 @@
-/* VV-VERSION 1.10 */
+/* VV-VERSION 1.11 */
 /* VeloDVault native features. Active only inside the Android app; on the web it does nothing. */
 (function () {
   var P = window.VVP;
@@ -84,6 +84,14 @@
     var r = await C.Camera.getPhoto({ quality: 85, width: 1600, correctOrientation: true, saveToGallery: false, resultType: C.CameraResultType.Base64, source: C.CameraSource.Camera });
     if (!r || !r.base64String) throw new Error('NOPHOTO');
     return { b64: r.base64String, format: r.format || 'jpeg' };
+  };
+  // Reads the text in a photo on the phone (Google ML Kit, offline). The photo goes to a temporary private file that is deleted straight away.
+  N.readText = async function (b64) {
+    var FS = P.Filesystem, TR = P.TextRecognition; if (!FS || !TR) throw new Error('NOOCR');
+    var name = 'ocr_' + Date.now() + '.jpg';
+    var w = await FS.Filesystem.writeFile({ path: name, data: b64, directory: FS.Directory.Cache });
+    try { var r = await TR.TextRecognition.processImage({ path: w.uri }); return (r && r.text) || ''; }
+    finally { try { await FS.Filesystem.deleteFile({ path: name, directory: FS.Directory.Cache }); } catch (e) { /* already gone */ } }
   };
   N.verifyOwner = function () { return BA.authenticate({ reason: 'Confirm it is you to reset your password', allowDeviceCredential: true, androidTitle: 'Reset password', androidSubtitle: 'Confirm it is you' }); };
   document.addEventListener('visibilitychange', function () {

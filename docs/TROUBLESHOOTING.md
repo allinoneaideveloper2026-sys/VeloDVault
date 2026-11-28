@@ -20,5 +20,10 @@ The report holds no passwords or secrets (the Firebase key is shortened).
 
 | Take photo opens the gallery, not the camera | An old build that used the web file picker | Install the build from version 1.10 or later: it uses the phone's camera directly |
 
+| A photo fills no boxes | The text could not be read (blur, glare, a shadow, a small photo) | Take the photo flat, in daylight, filling the frame. The orange boxes are suggestions: always check them against the paper |
+| A photo fills a wrong value | Layouts differ between states and issuers | Correct it by hand. In developer tools use Copy last reading and send it with personal details removed so the reader can be improved |
+| Discover says Snapshot / Live feed not connected | VV_FEED is empty in www/feed-config.js | Follow docs/FEED.md |
+| Discover says it could not reach the live feed | Website not deployed, wrong address, or the feed file is empty | Open the address in a browser; run Actions > Refresh Discover feed |
+
 Rebuild and reinstall after any change to a config file.
 The same table is printed in the GitHub **run summary** after every build (section "Setup check"), so you can check Firebase and Google settings before installing the app. The in-app Setup check is hidden: tap the version text in More > About (or the small footer text on the sign-in screen) 7 times to show it. Keep `DIAG=false` in `www/index.html` for the public release.

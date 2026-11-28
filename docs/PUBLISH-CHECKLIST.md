@@ -36,3 +36,8 @@ Items marked OWNER need you; the rest are in this package.
 - [ ] Keep incident-response-plan.md where you can find it.
 - [ ] Independent security review before the production release.
 - [ ] Monthly: review dependencies (there are none), headers, and the Compliance Matrix.
+
+## Discover live feed
+- [ ] Follow docs/FEED.md: feed.yml workflow, paths-ignore in android.yml, VV_FEED in www/feed-config.js, run Refresh Discover feed once.
+- [ ] Update feed/curated.json each month (tables) and check the run summary of the feed workflow.
+- [ ] Add the seven pictures from docs/IMAGE-PROMPTS.md (optional).

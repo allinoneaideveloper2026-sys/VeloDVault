@@ -1,4 +1,4 @@
-// VV-VERSION 1.10
+// VV-VERSION 1.11
 // Loads the real index.html in a simulated browser, in Android-app mode and in web mode. Run: node tests/app.test.js
 const { JSDOM, VirtualConsole } = require('jsdom'); const fs = require('fs'); const path = require('path'); const { webcrypto } = require('crypto');
 const W = f => fs.readFileSync(path.join(__dirname, '../www', f), 'utf8');
@@ -28,7 +28,7 @@ function makeFirebase() {
   return { F, db, sent, deleted, verify: e => { db[e].verified = true; }, remoteSignOut: () => { cur = null; notify(); } };
 }
 function load(native, fbmock) {
-  const html = W('index.html').replace('<script src="vv-plugins.js"></script>', '').replace('<script src="firebase-config.js"></script>', fbmock ? '<script>window.VV_FIREBASE={apiKey:"k",authDomain:"x.firebaseapp.com",projectId:"p",appId:"a"}</script>' : '<script>window.VV_FIREBASE={apiKey:"YOUR_FIREBASE_API_KEY",authDomain:"YOUR_PROJECT_ID.firebaseapp.com",projectId:"YOUR_PROJECT_ID",appId:"YOUR_FIREBASE_APP_ID"}</script>').replace('<script src="fbauth.js"></script>', '<script>' + W('fbauth.js') + '</script>').replace('<script src="config.js"></script>', '').replace('<script src="native.js"></script>', native ? '<script>' + W('native.js') + '</script>' : '');
+  const html = W('index.html').replace('<script src="vv-plugins.js"></script>', '').replace('<script src="firebase-config.js"></script>', fbmock ? '<script>window.VV_FIREBASE={apiKey:"k",authDomain:"x.firebaseapp.com",projectId:"p",appId:"a"}</script>' : '<script>window.VV_FIREBASE={apiKey:"YOUR_FIREBASE_API_KEY",authDomain:"YOUR_PROJECT_ID.firebaseapp.com",projectId:"YOUR_PROJECT_ID",appId:"YOUR_FIREBASE_APP_ID"}</script>').replace('<script src="fbauth.js"></script>', '<script>' + W('fbauth.js') + '</script>').replace('<script src="extract.js"></script>', '<script>' + W('extract.js') + '</script>').replace('<script src="config.js"></script>', '').replace('<script src="native.js"></script>', native ? '<script>' + W('native.js') + '</script>' : '');
   const secure = {};
   const vc = new VirtualConsole(); vc.on('jsdomError', e => { if (!/scrollTo/.test(e.message)) console.log('   page error:', e.message.slice(0, 220)); });
   return new JSDOM(html, {
@@ -39,7 +39,7 @@ function load(native, fbmock) {
       w.matchMedia = () => ({ matches: false }); w.Element.prototype.scrollIntoView = function () {}; w.Blob.prototype.arrayBuffer = function () { const b = this; return new Promise(r => { const fr = new w.FileReader(); fr.onload = () => r(fr.result); fr.readAsArrayBuffer(b); }); }; w.addEventListener('unhandledrejection', e => console.log('   rejected:', String(e.reason && e.reason.stack || e.reason).slice(0, 300)));
       w.VV_CONFIG = { googleWebClientId: 'x.apps.googleusercontent.com' };
       if (fbmock && !native) w.VVP = { native: false, Firebase: fbmock.F };
-      if (native) w.VVP = { native: true, Firebase: fbmock ? fbmock.F : undefined, Camera: { Camera: { getPhoto: async o => { w.__cam = o; if (w.__camFail) throw new Error(w.__camFail); return { base64String: '/9j/4AAQSkZJRgABAQEASABIAAD/2wBD', format: 'jpeg' }; } }, CameraResultType: { Base64: 'base64' }, CameraSource: { Camera: 'CAMERA', Photos: 'PHOTOS' } },
+      if (native) w.VVP = { native: true, Firebase: fbmock ? fbmock.F : undefined, Camera: { Camera: { getPhoto: async o => { w.__cam = o; if (w.__camFail) throw new Error(w.__camFail); return { base64String: '/9j/4AAQSkZJRgABAQEASABIAAD/2wBD', format: 'jpeg' }; } }, CameraResultType: { Base64: 'base64' }, CameraSource: { Camera: 'CAMERA', Photos: 'PHOTOS' } }, Filesystem: { Filesystem: { writeFile: async o => ({ uri: 'file:///cache/' + o.path }), deleteFile: async () => { w.__deleted = (w.__deleted || 0) + 1; } }, Directory: { Cache: 'CACHE' } }, TextRecognition: { TextRecognition: { processImage: async o => { if (w.__ocrFail) throw new Error(w.__ocrFail); return { text: w.__ocrText || '' }; } } },
         SecureStorage: { get: async k => secure[k] || null, set: async (k, v) => { secure[k] = v; } },
         LocalNotifications: { getPending: async () => ({ notifications: [] }), cancel: async () => {}, schedule: async () => {}, checkPermissions: async () => ({ display: 'granted' }), requestPermissions: async () => ({ display: 'granted' }) },
         BiometricAuth: { checkBiometry: async () => ({ isAvailable: true, deviceIsSecure: true }), authenticate: async () => {} },
@@ -277,6 +277,81 @@ function load(native, fbmock) {
     ok(/drive\.google\.com\/drive\/folders\/FOLDER123/.test(m), 'open folder in Drive'); ok(/only the latest document of each type is kept/i.test(m), 'tells the user about replacement');
     w.eval("S.del('vw_drvids_a@b.com')"); w.eval("vehDocs('v1')"); ok(!/drive\.google\.com/.test(w.document.getElementById('mod').innerHTML), 'no Drive link before Drive is connected');
   });
+
+  console.log('Reading documents from photos');
+  const RC = 'Regn. No. KA 01 AB 1234\nDate of Regn. 12-06-2016\nRegn. Validity 11-06-2031\nChassis No. ME1AB12C3D4567890\nEngine No. E3R5E0151234\nOwner Name RAVI KUMAR\nModel FASCINO 125 FI\nMaker YAMAHA INDIA\nFuel Petrol\nVehicle Class M-Cycle/Scooter(2WN)';
+  const open = (cat) => { w.eval("st.user='a@b.com';st.tab='add';st.cat='" + cat + "';st.editId=null;st.docs=[];draw()"); };
+  const val = id => w.document.getElementById(id).value, marked = id => w.document.getElementById(id).classList.contains('chk');
+  await t('a photo of an RC fills the empty boxes, marked in orange, including type, make and model', async () => {
+    open('vehicle'); w.__ocrText = RC; await w.eval("autoRead('data:image/jpeg;base64,QUJD')");
+    ok(val('f_reg') === 'KA01AB1234' && val('f_owner') === 'Ravi Kumar' && val('f_chassis') === 'ME1AB12C3D4567890' && val('f_engine') === 'E3R5E0151234' && val('f_regdate') === '2016-06-12' && val('f_expiry') === '2031-06-11', 'text and dates');
+    ok(val('f_fuel') === 'Petrol' && val('f_vtype') === 'Scooty' && val('f_make') === 'Yamaha' && val('f_model') === 'Fascino 125', 'dropdowns follow each other'); ok(marked('f_reg') && marked('f_make') && marked('f_model'), 'orange marks');
+    ok(/Read 1\d details/.test(w.document.getElementById('pv').textContent) && /Check the orange boxes/.test(w.document.getElementById('pv').textContent), 'message');
+  });
+  await t('what the user already typed is never overwritten', async () => {
+    open('vehicle'); w.document.getElementById('f_owner').value = 'My Own Name'; w.document.getElementById('f_reg').value = 'KA09ZZ0001'; await w.eval("autoRead('data:image/jpeg;base64,QUJD')");
+    ok(val('f_owner') === 'My Own Name' && val('f_reg') === 'KA09ZZ0001', 'typed values kept'); ok(!marked('f_owner') && !marked('f_reg')); ok(val('f_chassis') === 'ME1AB12C3D4567890', 'empty ones still filled');
+  });
+  await t('a driving licence photo fills number, holder, validity and classes', async () => {
+    open('dl'); w.__ocrText = 'DL No. KA25 20160002136\nName: ARUN KUMAR\nS/O MOHAN KUMAR\nValid Till (NT) 15-02-2036\nCov: MCWG LMV'; await w.eval("autoRead('data:image/jpeg;base64,QUJD')");
+    ok(val('f_dlno') === 'KA2520160002136' && val('f_name') === 'Arun Kumar' && val('f_expiry') === '2036-02-15' && val('f_classes') === 'MCWG + LMV', 'licence fields');
+  });
+  await t('an insurance photo picks the vehicle it names and the policy type', async () => {
+    w.eval("S.set('vw_r_a@b.com',[{id:'v1',c:'vehicle',d:{name:'Fascino',reg:'KA01AB1234',extra:{}},created:'2026-01-01 09:00',docs:[]}])"); open('insurance');
+    w.__ocrText = 'ACKO GENERAL INSURANCE\nPolicy No: P0123456789/2026\nFrom 06/02/2026 to 05/02/2027\nRegistration No KA01AB1234\nComprehensive Package\nTotal Premium Rs. 7,850'; await w.eval("autoRead('data:image/jpeg;base64,QUJD')");
+    ok(val('f_name').endsWith('KA01AB1234') && val('f_provider') === 'Acko' && val('f_ptype') === 'Comprehensive' && val('f_premium') === '7850' && val('f_start') === '2026-02-06' && val('f_expiry') === '2027-02-05', 'insurance fields: ' + val('f_name'));
+  });
+  await t('an unreadable photo says so plainly and changes nothing', async () => {
+    open('vehicle'); w.__ocrText = 'shopping list: milk bread eggs'; await w.eval("autoRead('data:image/jpeg;base64,QUJD')");
+    ok(/Could not find details/.test(w.document.getElementById('pv').textContent) && val('f_reg') === '' && !marked('f_reg'));
+  });
+  await t('if the phone cannot read the photo, the user is told and can type the details', async () => {
+    open('vehicle'); w.__ocrFail = 'model not ready'; await w.eval("autoRead('data:image/jpeg;base64,QUJD')"); w.__ocrFail = '';
+    ok(/Could not read this photo \(model not ready\)/.test(w.document.getElementById('pv').textContent) && /type the details/.test(w.document.getElementById('pv').textContent));
+  });
+  await t('the temporary photo file is deleted every time', async () => { ok((w.__deleted || 0) >= 6, 'deleted ' + w.__deleted); });
+  await t('developer tools can copy the last reading for tuning (with a privacy warning)', async () => { w.__ocrText = 'Regn. No. KA 01 AB 1234'; open('vehicle'); await w.eval("autoRead('data:image/jpeg;base64,QUJD')"); w.eval('copyOcr()'); const m = w.document.getElementById('mod').innerHTML; ok(/KA 01 AB 1234/.test(m) && /personal details/.test(m)); });
+  await t('PDF and web users are told reading works on photos in the Android app', async () => {
+    open('vehicle'); w.eval("scanFile(new File(['%PDF-1.4 hello world test'],'rc.pdf',{type:'application/pdf'}))"); await wait(() => /not from PDFs/.test(w.document.getElementById('pv').textContent));
+    const web = load(false).window; await wait(() => web.document.getElementById('app').innerHTML.length > 100); web.eval("st.user='a@b.com';st.tab='add';st.cat='vehicle';draw()"); await web.eval("autoRead('data:image/jpeg;base64,QUJD')"); ok(/works in the Android app/.test(web.document.getElementById('pv').textContent));
+  });
+
+  console.log('Discover live feed');
+  const FURL = 'https://velodvault.pages.dev/feed/feed.json', iso = h => new Date(Date.now() - h * 36e5).toISOString();
+  const goodFeed = () => ({ v: 1, updated: iso(1), headlines: { launch: [{ t: 'Live launch headline from the feed', s: 'Autocar India', u: 'https://news.google.com/rss/articles/abc', d: iso(2) }], cars: [{ t: 'Car sales headline live', s: 'Rushlane', u: 'https://news.google.com/rss/articles/def', d: iso(5) }], bikes: [], ev: [], ins: [] }, sections: { cars: { asof: 'Oct 2026', ai: 'Fresh summary written for October.', items: [['Feed Car Alpha', 'Best sellers', { 'Oct 2026 sales': '21,000' }, 21000], ['Feed Car Beta', 'Best sellers', { 'Oct 2026 sales': '19,000' }, 19000]], src: [['Source A', 'https://example.com/a']] } }, images: { car: 'img/car.jpg' } });
+  const feedMode = (body, ok) => { w.__fcalls = 0; w.fetch = async () => { w.__fcalls++; if (ok === false) throw new Error('offline'); return { ok: true, status: 200, json: async () => body }; }; };
+  const discover = (k) => { w.eval("st.tab='discover';st.dk='" + (k || 'cars') + "';st.ds=0;st.feedTried=1;draw()"); return app(); };
+  await t('without a feed address the app says the live feed is not connected', async () => { w.eval("window.VV_FEED='';S.del('vw_feed');FEED=null;applyFeed()"); const h = discover(); ok(/Live feed not connected/.test(h) && /Snapshot/.test(h), 'snapshot label'); ok(/Tables as of/.test(h)); });
+  await t('a valid feed shows live headlines with sources and replaces the saved tables', async () => {
+    w.eval("window.VV_FEED='" + FURL + "'"); feedMode(goodFeed()); await w.eval('loadFeed(true)'); let h = discover('cars');
+    ok(/● Live/.test(h) && /Headlines updated \d+ min ago/.test(h), 'live bar'); ok(/Car sales headline live/.test(h) && /Rushlane/.test(h) && /news\.google\.com\/rss\/articles\/def/.test(h), 'headline with source and link');
+    ok(/Feed Car Alpha/.test(h) && !/Maruti Suzuki Wagon R/.test(h) && /Tables as of Oct 2026/.test(h) && /Fresh summary written for October/.test(h), 'curated table replaced'); h = discover('launch'); ok(/Live launch headline from the feed/.test(h) && /live, each links to its source/.test(h));
+  });
+  await t('the feed is cached for six hours (no repeated downloads), Refresh forces a new one', async () => { feedMode(goodFeed()); await w.eval('loadFeed()'); ok(w.__fcalls === 0, 'cache used'); await w.eval('loadFeed(true)'); ok(w.__fcalls === 1, 'forced refresh fetches'); });
+  await t('the Refresh button reports the result', async () => { feedMode(goodFeed()); w.document.querySelectorAll('.toast').forEach(n => n.remove()); await w.eval('refreshNow()'); ok(/Updated \d+ min ago/.test([...w.document.querySelectorAll('.toast')].map(n => n.textContent).join(' '))); });
+  await t('hostile feed content is neutralised: markup, javascript and http links, foreign pictures, oversized lists', async () => {
+    const bad = goodFeed(); bad.headlines.cars = [{ t: '<img src=x onerror=alert(1)> Bad headline', s: '<b>Src</b>', u: 'https://ok.example/a' }, { t: 'JS link headline', s: 'S', u: 'javascript:alert(1)' }, { t: 'Plain http headline', s: 'S', u: 'http://insecure.example/a' }, null, 'junk'];
+    bad.images = { car: 'https://evil.example/x.jpg', suv: 'img/ok.png', bike: '../../etc/passwd.jpg', 'bad key!': 'img/a.jpg', scooter: 'img/x.svg' }; bad.sections.cars.items = Array.from({ length: 100 }, (_, i) => ['Item ' + i, 'Best sellers', { a: 'b' }]).concat([['<script>x</script>', 'T', {}]]);
+    const c = JSON.parse(w.eval('JSON.stringify(cleanFeed(' + JSON.stringify(bad) + ",'" + FURL + "'))"));
+    ok(c.headlines.cars.length === 1 && !/[<>]|&#60;|onerror/.test(c.headlines.cars[0].t) && c.headlines.cars[0].t === 'Bad headline' && c.headlines.cars[0].s === 'Src', 'only the safe https headline survives, cleaned: ' + JSON.stringify(c.headlines.cars));
+    ok(c.images.suv === 'https://velodvault.pages.dev/feed/img/ok.png' && !c.images.car && !c.images.bike && !c.images.scooter && !c.images['bad key!'], 'pictures: same site only: ' + JSON.stringify(c.images)); ok(c.sections.cars.items.length === 30 && !c.sections.cars.items.some(i => /[<>]/.test(i[0])), 'lists limited and cleaned');
+  });
+  await t('a broken or wrong-version feed is rejected and the last good data stays', async () => {
+    w.eval("S.del('vw_feed')"); feedMode(goodFeed()); await w.eval('loadFeed(true)'); const before = w.eval('FEED.updated');
+    feedMode({ v: 2, updated: iso(0), headlines: {} }); await w.eval('loadFeed(true)'); ok(w.eval('FEED.updated') === before, 'wrong version ignored');
+    feedMode({ v: 1, updated: '', headlines: {} }); await w.eval('loadFeed(true)'); ok(w.eval('FEED.updated') === before, 'feed that was never filled is ignored');
+    feedMode(null, false); await w.eval('loadFeed(true)'); ok(w.eval('FEED.updated') === before, 'offline keeps the saved feed');
+  });
+  await t('start-up uses the saved feed when offline, and a feed without tables restores the built-in ones', async () => {
+    w.eval("FEED=null;applyFeed()"); ok(!/Feed Car Alpha/.test(discover('cars')), 'built-in snapshot back'); feedMode(null, false); w.eval('feedInit()'); ok(w.eval('!!FEED') && /Feed Car Alpha/.test(discover('cars')), 'saved feed used offline');
+    const plain = goodFeed(); plain.sections = {}; feedMode(plain); await w.eval('loadFeed(true)'); ok(!/Feed Car Alpha/.test(discover('cars')) && /Live/.test(app()), 'overrides cleared when the feed has none');
+  });
+  await t('compare selections are cleared when new tables arrive (indexes would be wrong)', async () => { w.eval("st.cmp=['cars|0','cars|1']"); feedMode(goodFeed()); await w.eval('loadFeed(true)'); ok(w.eval('st.cmp.length') === 0); });
+  await t('feed pictures replace the drawn art, with a plain label and a fallback if the picture fails', async () => {
+    feedMode(goodFeed()); await w.eval('loadFeed(true)'); const h = discover('cars');
+    ok(/src="https:\/\/velodvault\.pages\.dev\/feed\/img\/car\.jpg"/.test(h) && /Illustration generated with AI/.test(h), 'picture shown with the AI label'); ok(/onerror="this\.remove\(\)"/.test(h) && /<svg/.test(h), 'drawn art underneath as fallback');
+  });
+  await t('Home shows a live headline in the Today in auto card', async () => { w.eval("st.tab='home';st.feedTried=1;draw()"); ok(/Live launch headline from the feed/.test(app())); });
 
   console.log('Web mode (browser)');
   const d2 = load(false), w2 = d2.window;

@@ -1,4 +1,4 @@
-// VV-VERSION 1.10
+// VV-VERSION 1.11
 // Runs the real native.js against simulated phone services. Run: npm test
 const assert = require('assert');
 const fs = require('fs');
@@ -115,6 +115,16 @@ const N = window.NATIVE;
     const r = await N2.takePhoto(); assert.deepStrictEqual(r, { b64: 'QUJD', format: 'jpeg' });
     assert.strictEqual(globalThis.__cam.source, 'CAMERA'); assert.strictEqual(globalThis.__cam.saveToGallery, false); assert.strictEqual(globalThis.__cam.resultType, 'base64'); assert.strictEqual(globalThis.__cam.correctOrientation, true);
     delete VVP.Camera; await assert.rejects(() => N2.takePhoto(), e => e.message === 'NOCAMERA');
+  });
+  console.log('Document reading');
+  await t('reads text on the phone from a private temporary file that is always deleted', async () => {
+    const log = []; VVP.Filesystem = { Filesystem: { writeFile: async o => { log.push(['write', o.path, o.directory, o.data]); return { uri: 'file:///cache/' + o.path }; }, deleteFile: async o => { log.push(['delete', o.path, o.directory]); } }, Directory: { Cache: 'CACHE' } };
+    VVP.TextRecognition = { TextRecognition: { processImage: async o => { log.push(['read', o.path]); return { text: 'REGN NO KA01AB1234' }; } } };
+    assert.strictEqual(await N2.readText('QUJD'), 'REGN NO KA01AB1234');
+    assert.deepStrictEqual(log.map(x => x[0]), ['write', 'read', 'delete']); assert.strictEqual(log[0][2], 'CACHE', 'private cache folder'); assert.strictEqual(log[1][1], 'file:///cache/' + log[0][1]); assert.strictEqual(log[2][1], log[0][1], 'same file deleted');
+    log.length = 0; VVP.TextRecognition.TextRecognition.processImage = async () => { throw new Error('model not ready'); };
+    await assert.rejects(() => N2.readText('QUJD'), e => e.message === 'model not ready'); assert.deepStrictEqual(log.map(x => x[0]), ['write', 'delete'], 'file deleted even when reading fails');
+    delete VVP.TextRecognition; await assert.rejects(() => N2.readText('QUJD'), e => e.message === 'NOOCR');
   });
   console.log('Lock');
   await t('lock turns on only after the phone confirms the owner', async () => { authOk = false; await N2.toggleBio(); assert.ok(!S.get('vw_bio')); authOk = true; await N2.toggleBio(); assert.strictEqual(S.get('vw_bio'), true); });
