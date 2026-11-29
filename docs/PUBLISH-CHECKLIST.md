@@ -9,7 +9,7 @@ Items marked OWNER need you; the rest are in this package.
 
 ## Website (free, Cloudflare Pages): public pages for Google Play
 - [ ] OWNER: Cloudflare account > Workers & Pages > Create > Pages > Connect to Git > pick the private repo.
-- [ ] Build command: `node scripts/build-site.js`   Build output directory: `site`
+- [ ] Build command: `node scripts/build-site.js`   Build output directory: `site`   **Root directory: leave empty** (a root directory of `site` fails because that folder is created by the build). If your Cloudflare screen asks for a Deploy command, use `npx wrangler deploy` (wrangler.jsonc is included).
 - [ ] The site holds only the landing page and the policy pages. The web version of the app is NOT published.
 - [ ] Use in Play Console: privacy policy `https://YOUR-SITE/privacy.html`, account deletion `https://YOUR-SITE/delete-account.html`.
 - [ ] Optional: in the Pages project settings add a variable SITE_URL with your site address so security.txt lists the security page.

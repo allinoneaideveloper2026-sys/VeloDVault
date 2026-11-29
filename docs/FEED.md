@@ -10,7 +10,10 @@
 The headlines refresh without a new app release: the app downloads one small file, `feed.json`, from your website. If the website cannot be reached the app shows the last saved copy, then the built-in snapshot.
 
 ## One-time setup
-1. Put the website live on Cloudflare Pages (docs/PUBLISH-CHECKLIST.md). Build command `node scripts/build-site.js`, output `site`. The feed is published at `https://YOUR-SITE.pages.dev/feed/feed.json`.
+1. Put the website live on Cloudflare. The website is built by `node scripts/build-site.js` into a folder called `site`. That folder does not exist in GitHub: the build creates it. So the Cloudflare **root directory must stay empty (the repository top level)**. Never set it to `site`.
+   - **Cloudflare Pages (simplest):** Workers & Pages > Create > Pages > Connect to Git. Build command `node scripts/build-site.js`. Build output directory `site`. Root directory empty. No deploy command. Address: `https://PROJECT.pages.dev`.
+   - **Cloudflare Workers (the newer Git setup that asks for a deploy command):** Build command `node scripts/build-site.js`. Deploy command `npx wrangler deploy`. Root directory empty (or `/`). The file `wrangler.jsonc` in this project tells it to publish the `site` folder; its `name` must equal your Worker's name. Address: `https://NAME.ACCOUNT.workers.dev`.
+   The feed is then at `https://YOUR-ADDRESS/feed/feed.json`.
 2. In GitHub create the workflow file `.github/workflows/feed.yml` (it is in the project zip; if the upload skipped the hidden folder, use Add file > Create new file and paste it).
 3. Edit `.github/workflows/android.yml`: under `push:` after `branches: [main]` add
    ```

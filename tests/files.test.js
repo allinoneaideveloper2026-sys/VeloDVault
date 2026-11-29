@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
 const appId = JSON.parse(fs.readFileSync(path.join(root, 'capacitor.config.json'), 'utf8')).appId;
 const need = [
-  'package.json', 'package-lock.json', 'capacitor.config.json', 'README.md',
+  'package.json', 'package-lock.json', 'capacitor.config.json', 'README.md', 'wrangler.jsonc',
   'src/plugins.js',
   'www/index.html', 'www/native.js', 'www/vv-plugins.js', 'www/config.js', 'www/feed-config.js', 'scripts/build-feed.js', 'tests/feed.test.js', 'feed/sources.json', 'feed/curated.json', 'feed/feed.json', '.github/workflows/feed.yml', 'www/extract.js', 'tests/extract.test.js', 'www/firebase-config.js', 'www/fbauth.js', 'www/sw.js', 'www/manifest.webmanifest', 'www/_headers',
   'www/privacy.html', 'www/terms.html', 'www/delete-account.html', 'www/grievance.html', 'www/security.html',

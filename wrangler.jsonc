@@ -1,0 +1,7 @@
+{
+  // Used only if you host the website with Cloudflare "Workers" (build command + npx wrangler deploy).
+  // With Cloudflare "Pages" this file is not needed.
+  "name": "velodvault",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./site" }
+}

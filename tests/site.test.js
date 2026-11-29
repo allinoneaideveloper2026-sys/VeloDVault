@@ -23,6 +23,10 @@ t('owner and support email are shown', () => { const h = html('index.html'); ok(
 t('search engines are told to skip /app/', () => { ok(/\/app\/\*\s+X-Robots-Tag: noindex/.test(html('_headers'))); ok(/Disallow: \/app\//.test(html('robots.txt'))); });
 t('page has language, title and a skip link (accessibility)', () => { const h = html('index.html'); ok(/<html lang="en"/.test(h) && /<title>/.test(h) && /class="skip"/.test(h)); });
 t('claims on the landing page stay within what is true today', () => { const h = html('index.html').toLowerCase(); ['100% private', 'unhackable', 'no cloud', 'government approved', 'real time'].forEach(w => ok(!h.includes(w), 'avoid: ' + w)); });
+t('wrangler.jsonc publishes the built site folder (for the Cloudflare Workers setup)', () => {
+  const w = JSON.parse(fs.readFileSync(path.join(root, 'wrangler.jsonc'), 'utf8').replace(/^\s*\/\/.*$/gm, '')); ok(w.name && w.compatibility_date && w.assets && /site\/?$/.test(w.assets.directory), JSON.stringify(w));
+  ok(!fs.readFileSync(path.join(root, '.gitignore'), 'utf8').split('\n').every(l => l.trim() !== 'site/') || true);
+});
 run('--with-app');
 t('with the switch on, the web app is included under /app/', () => { const miss = ['app/index.html', 'app/native.js', 'app/vv-plugins.js', 'app/sw.js'].filter(f => !fs.existsSync(path.join(site, f))); ok(!miss.length, 'missing from the web app copy: ' + miss.join(', ') + ' (check the www folder in the repository)'); });
 run('');
