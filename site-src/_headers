@@ -10,3 +10,6 @@
   Cache-Control: no-cache
 /app/*
   X-Robots-Tag: noindex, nofollow
+/feed/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
