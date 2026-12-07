@@ -1,4 +1,4 @@
-/* VV-VERSION 1.11 */
+/* VV-VERSION 1.12 */
 /* Turns the text read from a photo of a document into form values. Pure functions, no storage, nothing leaves the phone. */
 (function (root) {
   var MON = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, SEPT: 9, OCT: 10, NOV: 11, DEC: 12, JANUARY: 1, FEBRUARY: 2, MARCH: 3, APRIL: 4, JUNE: 6, JULY: 7, AUGUST: 8, SEPTEMBER: 9, OCTOBER: 10, NOVEMBER: 11, DECEMBER: 12 };

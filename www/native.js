@@ -1,4 +1,4 @@
-/* VV-VERSION 1.11 */
+/* VV-VERSION 1.12 */
 /* VeloDVault native features. Active only inside the Android app; on the web it does nothing. */
 (function () {
   var P = window.VVP;
@@ -92,6 +92,14 @@
     var w = await FS.Filesystem.writeFile({ path: name, data: b64, directory: FS.Directory.Cache });
     try { var r = await TR.TextRecognition.processImage({ path: w.uri }); return (r && r.text) || ''; }
     finally { try { await FS.Filesystem.deleteFile({ path: name, directory: FS.Directory.Cache }); } catch (e) { /* already gone */ } }
+  };
+  // Downloads a small public JSON file through Android's own networking. This is not subject to the browser rule (CORS)
+  // that decides whether a web page may read another website, so the live feed works whatever the website's headers say.
+  N.httpGetJson = async function (url) {
+    var H = P.Http; if (!H) throw new Error('NOHTTP');
+    var r = await H.get({ url: url, headers: { Accept: 'application/json' }, connectTimeout: 8000, readTimeout: 8000, responseType: 'json' });
+    if (!r || r.status !== 200) throw new Error('HTTP ' + (r && r.status));
+    return typeof r.data === 'string' ? JSON.parse(r.data) : r.data;
   };
   N.verifyOwner = function () { return BA.authenticate({ reason: 'Confirm it is you to reset your password', allowDeviceCredential: true, androidTitle: 'Reset password', androidSubtitle: 'Confirm it is you' }); };
   document.addEventListener('visibilitychange', function () {

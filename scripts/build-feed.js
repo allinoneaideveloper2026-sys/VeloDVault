@@ -1,4 +1,4 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Builds feed/feed.json for the Discover tab: live headlines (title, source, link only) plus the curated tables.
 // Free: runs on GitHub Actions. Headlines come from Google News RSS searches; every item links to its original source.
 // Usage: node scripts/build-feed.js [--dry]    Prints a Markdown report for the run summary.
@@ -52,11 +52,15 @@ function toMarkdown(res) {
   L.push('', res.note ? '**' + res.note + '**' : '**Feed updated** ' + res.feed.updated, '', Object.keys(res.feed.headlines || {}).map(k => k + ': ' + res.feed.headlines[k].length).join(' · '));
   return L.join('\n');
 }
-module.exports = { parseRss, buildFeed, toMarkdown, decode };
+// Pictures are found by file name, so nothing needs to be edited: feed/img/car.jpg, suv, carEv, bike, scooter, scooterEv, shield (.jpg .jpeg .png .webp).
+const IMG_KEYS = ['car', 'suv', 'carEv', 'bike', 'scooter', 'scooterEv', 'shield'];
+function autoImages(dir) { const out = {}; IMG_KEYS.forEach(k => { for (const e of ['jpg', 'jpeg', 'png', 'webp']) if (fs.existsSync(path.join(dir, 'img', k + '.' + e))) { out[k] = 'img/' + k + '.' + e; break; } }); return out; }
+module.exports = { parseRss, buildFeed, toMarkdown, decode, autoImages };
 
 if (require.main === module) (async () => {
   const read = f => { try { return JSON.parse(fs.readFileSync(path.join(feedDir, f), 'utf8')); } catch (e) { return null; } };
-  const cfg = read('sources.json') || { queries: {} }, prev = read('feed.json'), curated = read('curated.json');
+  const cfg = read('sources.json') || { queries: {} }, prev = read('feed.json'), curated = read('curated.json') || {};
+  curated.images = Object.assign(autoImages(feedDir), curated.images || {});
   const fetchText = async url => { const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (VeloDVault feed builder)' }, signal: AbortSignal.timeout(20000) }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); };
   const res = await buildFeed(cfg, fetchText, prev, new Date(), curated, f => /^[a-zA-Z0-9_\-\/]+\.(jpg|jpeg|png|webp)$/.test(f) && fs.existsSync(path.join(feedDir, f)));
   if (!process.argv.includes('--dry') && res.changed) fs.writeFileSync(path.join(feedDir, 'feed.json'), JSON.stringify(res.feed, null, 1) + '\n');

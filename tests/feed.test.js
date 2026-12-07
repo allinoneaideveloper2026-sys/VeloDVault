@@ -1,6 +1,7 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Tests the Discover feed builder with sample RSS (no network). Run: node tests/feed.test.js
-const { parseRss, buildFeed, toMarkdown } = require('../scripts/build-feed.js');
+const { parseRss, buildFeed, toMarkdown, autoImages } = require('../scripts/build-feed.js');
+const fs = require('fs'), os = require('os'), path = require('path');
 let passed = 0, failed = 0;
 const t = async (n, f) => { try { await f(); passed++; console.log('  ok  ' + n); } catch (e) { failed++; console.log('FAIL  ' + n + '\n      ' + e.message); } };
 const ok = (c, m) => { if (!c) throw new Error(m || 'assertion failed'); };
@@ -40,6 +41,10 @@ const cfg = { maxAgeDays: 14, maxPerSection: 3, queries: { launch: ['q1', 'q2'],
     const cur = { sections: { cars: { asof: 'Oct 2026', items: [['Baleno', 'Best sellers', { 'Oct sales': '25,000' }, 25000]] } }, images: { car: 'img/car.jpg', suv: 'img/missing.jpg' } };
     const r = await buildFeed({ queries: {} }, async () => rss([]), { v: 1, updated: 'x' }, now, cur, f => f === 'img/car.jpg');
     ok(r.changed && /previous headlines/.test(r.note), 'curated updates are published even when no headlines could be fetched'); ok(r.feed.sections.cars.asof === 'Oct 2026' && r.feed.images.car === 'img/car.jpg' && !r.feed.images.suv && r.report.some(x => x[0] === 'images' && x[2] === 'MISSING'), JSON.stringify(r));
+  });
+  await t('pictures are picked up by file name, no editing needed', async () => {
+    const d = fs.mkdtempSync(path.join(os.tmpdir(), 'feed-')); fs.mkdirSync(path.join(d, 'img')); ['car.jpg', 'bike.png', 'scooterEv.webp', 'random.jpg', 'suv.gif'].forEach(x => fs.writeFileSync(path.join(d, 'img', x), 'x'));
+    ok(JSON.stringify(autoImages(d)) === JSON.stringify({ car: 'img/car.jpg', bike: 'img/bike.png', scooterEv: 'img/scooterEv.webp' }), JSON.stringify(autoImages(d)));
   });
   await t('the run-summary report is readable Markdown', async () => { const r = await buildFeed(cfg, async () => rss([]), null, now, null, () => true); const md = toMarkdown(r); ok(/### Discover feed/.test(md) && /\| launch \| q1 \| ok \| 0 \|/.test(md)); });
   console.log('\n' + passed + ' checks passed' + (failed ? ', ' + failed + ' failed' : '')); process.exit(failed ? 1 : 0);

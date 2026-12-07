@@ -1,6 +1,6 @@
 package com.allinoneaideveloper2026.velodvault;
 
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;

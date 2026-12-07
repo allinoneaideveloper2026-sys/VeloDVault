@@ -1,4 +1,4 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Prints a Markdown "Setup check" table for the GitHub run summary. Never fails the build.
 // Usage: node scripts/check-config.js [--offline] [--root <folder>]
 const fs = require('fs'), path = require('path');
@@ -16,6 +16,15 @@ function classifyFirebase(status, message) {
   if (/CONFIGURATION_NOT_FOUND/.test(m)) return ['bad', 'Authentication is not started', 'Firebase > Authentication > Get started'];
   if (status === 403) return ['bad', 'The key is blocked or restricted (403)', 'Google Cloud > Credentials > Browser key: remove the HTTP-referrer restriction'];
   return ['warn', 'Unexpected answer (' + status + '): ' + m.slice(0, 100), 'Run the build again; if it persists, send this line to support'];
+}
+
+function checkFeedResponse(status, acao, j) {
+  if (status === 404) return ['bad', 'The address answered 404 (wrong address, or the website was deployed without the feed folder)', 'Check VV_FEED in www/feed-config.js and the website deploy'];
+  if (status !== 200) return ['bad', 'The address answered HTTP ' + status, 'Check the website deploy'];
+  if (!j || j.v !== 1) return ['bad', 'The address does not return a VeloDVault feed file', 'The address must end with /feed/feed.json'];
+  const n = Object.values(j.headlines || {}).reduce((a, b) => a + b.length, 0), cors = acao ? '' : ' (the website sends no CORS header, which only matters for a browser version; the phone app does not need it)';
+  if (!j.updated) return ['warn', 'Reachable but never filled yet' + cors, 'Run Actions > Refresh Discover feed once'];
+  return [acao ? 'ok' : 'warn', 'Reachable. Updated ' + j.updated + ', ' + n + ' headlines' + cors, 'Refreshes every 6 hours'];
 }
 
 function checkFirebaseValues(c) {
@@ -60,10 +69,11 @@ async function main() {
   else if (offline) add('Discover live feed', ['warn', 'Skipped (offline mode)', feedUrl]);
   else {
     try {
-      const r = await fetch(feedUrl, { signal: AbortSignal.timeout(15000) }), j = await r.json(), n = Object.values(j.headlines || {}).reduce((a, b) => a + b.length, 0);
-      add('Discover live feed', j.v === 1 && j.updated ? ['ok', 'Reachable. Updated ' + j.updated + ', ' + n + ' headlines', 'Refreshes every 6 hours'] : ['warn', 'Reachable but never filled yet', 'Run Actions > Refresh Discover feed once']);
+      const r = await fetch(feedUrl, { signal: AbortSignal.timeout(15000) }); let j = null; try { j = await r.json(); } catch (e) { /* not json */ }
+      add('Discover live feed', checkFeedResponse(r.status, r.headers.get('access-control-allow-origin'), j));
     } catch (e) { add('Discover live feed', ['bad', 'Could not read ' + feedUrl + ' (' + String(e.message).slice(0, 60) + ')', 'Check the website is deployed and the address is right']); }
   }
+
   const flags = [];
   if (/const TESTING=true/.test(html)) flags.push('TESTING is on (sample-data tools visible)');
   if (/const DIAG=true/.test(html)) flags.push('DIAG is on (developer tools visible to everyone)');
@@ -74,5 +84,5 @@ async function main() {
   out.push('', bad ? '**' + bad + ' item(s) need attention before sign-in will fully work.**' : '**All configuration checks passed.** Install the APK and test Google sign-in on a phone.', '', 'Signing fingerprints (package name + SHA1 for the Google Android client) are listed in the next section of this summary.');
   console.log(out.join('\n'));
 }
-module.exports = { classifyFirebase, checkFirebaseValues, checkGoogleId };
+module.exports = { classifyFirebase, checkFirebaseValues, checkGoogleId, checkFeedResponse };
 if (require.main === module) main().catch(e => console.log('### Setup check\n\nThe check script itself failed: ' + e.message));

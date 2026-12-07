@@ -1,4 +1,4 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Runs the real native.js against simulated phone services. Run: npm test
 const assert = require('assert');
 const fs = require('fs');
@@ -125,6 +125,14 @@ const N = window.NATIVE;
     log.length = 0; VVP.TextRecognition.TextRecognition.processImage = async () => { throw new Error('model not ready'); };
     await assert.rejects(() => N2.readText('QUJD'), e => e.message === 'model not ready'); assert.deepStrictEqual(log.map(x => x[0]), ['write', 'delete'], 'file deleted even when reading fails');
     delete VVP.TextRecognition; await assert.rejects(() => N2.readText('QUJD'), e => e.message === 'NOOCR');
+  });
+  console.log('Feed download');
+  await t('downloads a public JSON file through Android networking, with a timeout, and reports HTTP errors', async () => {
+    const seen = []; VVP.Http = { get: async o => { seen.push(o); return { status: 200, data: { v: 1 } }; } };
+    assert.deepStrictEqual(await N2.httpGetJson('https://example.workers.dev/feed/feed.json'), { v: 1 }); assert.strictEqual(seen[0].url, 'https://example.workers.dev/feed/feed.json'); assert.strictEqual(seen[0].headers.Accept, 'application/json'); assert.ok(seen[0].readTimeout <= 10000 && seen[0].connectTimeout <= 10000, 'time limits');
+    VVP.Http.get = async () => ({ status: 200, data: '{"v":1,"x":2}' }); assert.deepStrictEqual(await N2.httpGetJson('https://x'), { v: 1, x: 2 }, 'text is parsed');
+    VVP.Http.get = async () => ({ status: 404, data: null }); await assert.rejects(() => N2.httpGetJson('https://x'), e => e.message === 'HTTP 404');
+    delete VVP.Http; await assert.rejects(() => N2.httpGetJson('https://x'), e => e.message === 'NOHTTP');
   });
   console.log('Lock');
   await t('lock turns on only after the phone confirms the owner', async () => { authOk = false; await N2.toggleBio(); assert.ok(!S.get('vw_bio')); authOk = true; await N2.toggleBio(); assert.strictEqual(S.get('vw_bio'), true); });

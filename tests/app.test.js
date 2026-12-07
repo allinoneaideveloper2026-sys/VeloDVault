@@ -1,4 +1,4 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Loads the real index.html in a simulated browser, in Android-app mode and in web mode. Run: node tests/app.test.js
 const { JSDOM, VirtualConsole } = require('jsdom'); const fs = require('fs'); const path = require('path'); const { webcrypto } = require('crypto');
 const W = f => fs.readFileSync(path.join(__dirname, '../www', f), 'utf8');
@@ -39,7 +39,7 @@ function load(native, fbmock) {
       w.matchMedia = () => ({ matches: false }); w.Element.prototype.scrollIntoView = function () {}; w.Blob.prototype.arrayBuffer = function () { const b = this; return new Promise(r => { const fr = new w.FileReader(); fr.onload = () => r(fr.result); fr.readAsArrayBuffer(b); }); }; w.addEventListener('unhandledrejection', e => console.log('   rejected:', String(e.reason && e.reason.stack || e.reason).slice(0, 300)));
       w.VV_CONFIG = { googleWebClientId: 'x.apps.googleusercontent.com' };
       if (fbmock && !native) w.VVP = { native: false, Firebase: fbmock.F };
-      if (native) w.VVP = { native: true, Firebase: fbmock ? fbmock.F : undefined, Camera: { Camera: { getPhoto: async o => { w.__cam = o; if (w.__camFail) throw new Error(w.__camFail); return { base64String: '/9j/4AAQSkZJRgABAQEASABIAAD/2wBD', format: 'jpeg' }; } }, CameraResultType: { Base64: 'base64' }, CameraSource: { Camera: 'CAMERA', Photos: 'PHOTOS' } }, Filesystem: { Filesystem: { writeFile: async o => ({ uri: 'file:///cache/' + o.path }), deleteFile: async () => { w.__deleted = (w.__deleted || 0) + 1; } }, Directory: { Cache: 'CACHE' } }, TextRecognition: { TextRecognition: { processImage: async o => { if (w.__ocrFail) throw new Error(w.__ocrFail); return { text: w.__ocrText || '' }; } } },
+      if (native) w.VVP = { native: true, Http: { get: async o => { w.__http = o; return w.__httpImpl ? w.__httpImpl(o) : { status: 404, data: null }; } }, Firebase: fbmock ? fbmock.F : undefined, Camera: { Camera: { getPhoto: async o => { w.__cam = o; if (w.__camFail) throw new Error(w.__camFail); return { base64String: '/9j/4AAQSkZJRgABAQEASABIAAD/2wBD', format: 'jpeg' }; } }, CameraResultType: { Base64: 'base64' }, CameraSource: { Camera: 'CAMERA', Photos: 'PHOTOS' } }, Filesystem: { Filesystem: { writeFile: async o => ({ uri: 'file:///cache/' + o.path }), deleteFile: async () => { w.__deleted = (w.__deleted || 0) + 1; } }, Directory: { Cache: 'CACHE' } }, TextRecognition: { TextRecognition: { processImage: async o => { if (w.__ocrFail) throw new Error(w.__ocrFail); return { text: w.__ocrText || '' }; } } },
         SecureStorage: { get: async k => secure[k] || null, set: async (k, v) => { secure[k] = v; } },
         LocalNotifications: { getPending: async () => ({ notifications: [] }), cancel: async () => {}, schedule: async () => {}, checkPermissions: async () => ({ display: 'granted' }), requestPermissions: async () => ({ display: 'granted' }) },
         BiometricAuth: { checkBiometry: async () => ({ isAvailable: true, deviceIsSecure: true }), authenticate: async () => {} },
@@ -319,7 +319,7 @@ function load(native, fbmock) {
   console.log('Discover live feed');
   const FURL = 'https://velodvault.pages.dev/feed/feed.json', iso = h => new Date(Date.now() - h * 36e5).toISOString();
   const goodFeed = () => ({ v: 1, updated: iso(1), headlines: { launch: [{ t: 'Live launch headline from the feed', s: 'Autocar India', u: 'https://news.google.com/rss/articles/abc', d: iso(2) }], cars: [{ t: 'Car sales headline live', s: 'Rushlane', u: 'https://news.google.com/rss/articles/def', d: iso(5) }], bikes: [], ev: [], ins: [] }, sections: { cars: { asof: 'Oct 2026', ai: 'Fresh summary written for October.', items: [['Feed Car Alpha', 'Best sellers', { 'Oct 2026 sales': '21,000' }, 21000], ['Feed Car Beta', 'Best sellers', { 'Oct 2026 sales': '19,000' }, 19000]], src: [['Source A', 'https://example.com/a']] } }, images: { car: 'img/car.jpg' } });
-  const feedMode = (body, ok) => { w.__fcalls = 0; w.fetch = async () => { w.__fcalls++; if (ok === false) throw new Error('offline'); return { ok: true, status: 200, json: async () => body }; }; };
+  const feedMode = (body, ok) => { w.__fcalls = 0; w.__httpImpl = async () => { w.__fcalls++; if (ok === false) throw new Error('offline'); return { status: 200, data: body }; }; w.fetch = async () => { throw new Error('the phone must use Android networking for the feed, not browser fetch'); }; };
   const discover = (k) => { w.eval("st.tab='discover';st.dk='" + (k || 'cars') + "';st.ds=0;st.feedTried=1;draw()"); return app(); };
   await t('without a feed address the app says the live feed is not connected', async () => { w.eval("window.VV_FEED='';S.del('vw_feed');FEED=null;applyFeed()"); const h = discover(); ok(/Live feed not connected/.test(h) && /Snapshot/.test(h), 'snapshot label'); ok(/Tables as of/.test(h)); });
   await t('a valid feed shows live headlines with sources and replaces the saved tables', async () => {
@@ -351,7 +351,26 @@ function load(native, fbmock) {
     feedMode(goodFeed()); await w.eval('loadFeed(true)'); const h = discover('cars');
     ok(/src="https:\/\/velodvault\.pages\.dev\/feed\/img\/car\.jpg"/.test(h) && /Illustration generated with AI/.test(h), 'picture shown with the AI label'); ok(/onerror="this\.remove\(\)"/.test(h) && /<svg/.test(h), 'drawn art underneath as fallback');
   });
-  await t('Home shows a live headline in the Today in auto card', async () => { w.eval("st.tab='home';st.feedTried=1;draw()"); ok(/Live launch headline from the feed/.test(app())); });
+  await t('the phone downloads the feed through Android networking, so the website needs no special headers', async () => {
+    w.eval("S.del('vw_feed');FEED=null;applyFeed()"); w.__httpImpl = async () => ({ status: 200, data: goodFeed() }); w.fetch = async () => { throw new Error('browser fetch must not be used'); };
+    await w.eval('loadFeed(true)'); ok(w.eval('!!FEED') && w.__http.url === FURL && w.__http.headers.Accept === 'application/json', 'feed loaded natively: ' + JSON.stringify(w.__http));
+    w.__httpImpl = async () => ({ status: 200, data: JSON.stringify(goodFeed()) }); w.eval('FEED=null'); await w.eval('loadFeed(true)'); ok(w.eval('!!FEED'), 'JSON text is parsed too');
+  });
+  await t('an error from the website is shown with its number so the cause is visible', async () => {
+    w.eval("S.del('vw_feed');FEED=null;applyFeed();st.feedTried=1"); w.__httpImpl = async () => ({ status: 404, data: null }); await w.eval('loadFeed(true)'); ok(/Could not reach the live feed \(HTTP 404\)\. Showing saved data/.test(discover('cars')), 'http 404 reason');
+    w.__httpImpl = async () => { throw new Error('Unable to resolve host'); }; await w.eval('loadFeed(true)'); ok(/Unable to resolve host/.test(discover('cars')), 'network reason');
+    w.__httpImpl = async () => ({ status: 200, data: { v: 1, updated: null, headlines: {} } }); await w.eval('loadFeed(true)'); ok(/has not been filled yet/.test(discover('cars')), 'empty file');
+  });
+  await t('in a browser the feed still loads with normal fetch', async () => {
+    const web = load(false).window; await wait(() => web.document.getElementById('app').innerHTML.length > 100); web.VV_FEED = FURL; web.fetch = async () => ({ ok: true, status: 200, json: async () => goodFeed() }); await web.eval('loadFeed(true)'); ok(web.eval('!!FEED && FEED.headlines.cars.length === 1'));
+  });
+  await t('the setup check names each feed problem (native route)', async () => {
+    const probe2 = async (impl) => { w.__httpImpl = impl; return JSON.parse(await w.eval('probeFeed().then(r=>JSON.stringify(r))')); };
+    ok((await probe2(async () => ({ status: 200, data: goodFeed() })))[0] === 'ok', 'good'); ok(/never been filled/.test((await probe2(async () => ({ status: 200, data: { v: 1, updated: null } })))[1]), 'empty'); ok(/does not return a VeloDVault feed/.test((await probe2(async () => ({ status: 200, data: { hello: 1 } })))[1]), 'wrong file');
+    ok(/404/.test((await probe2(async () => ({ status: 404, data: null })))[1]), '404'); ok(/could not read it \(Unable to resolve host\)/.test((await probe2(async () => { throw new Error('Unable to resolve host'); }))[1]), 'network');
+    w.eval('setupCheck()'); w.__httpImpl = async () => ({ status: 200, data: goodFeed() }); await w.eval('runChecks()'); ok(/Discover feed/.test(w.document.getElementById('sc').textContent) && /Reachable/.test(w.document.getElementById('sc').textContent), 'row in the setup check');
+  });
+  await t('Home shows a live headline in the Today in auto card', async () => { feedMode(goodFeed()); await w.eval('loadFeed(true)'); w.eval("st.tab='home';st.feedTried=1;draw()"); ok(/Live launch headline from the feed/.test(app())); });
 
   console.log('Web mode (browser)');
   const d2 = load(false), w2 = d2.window;

@@ -47,3 +47,13 @@ Item format: `[name, "tag1,tag2", {label: value, ...}, optionalNumberForTheBar]`
 - GitHub scheduled runs can be late by several minutes. Cloudflare Pages' free plan allows a few hundred builds a month; four feed updates a day is well within that.
 - A search can fail or return nothing. The run summary shows which; the feed builder keeps the previous headlines and still publishes your table updates.
 - This is a first version: Google News results vary and I could not run it against the live service from the build environment, so read the first run summary.
+
+## If the app says "Snapshot" (version 1.12 and later)
+The line under Discover now states the reason, for example "Could not reach the live feed (HTTP 404)". Also open the developer tools (tap the version text in More > About 7 times), then Setup check > Run checks: the row **Discover feed** tests the address from the phone itself.
+| Message | Meaning | Fix |
+|---|---|---|
+| Live feed not connected | `VV_FEED` is empty in the installed build | Set it in www/feed-config.js, build, install |
+| The live feed has not been filled yet | The address works but feed.json still has `"updated": null` | Run Actions > Refresh Discover feed; read the run summary |
+| Could not reach the live feed (HTTP 404) | Wrong address, or the website was deployed without the feed folder | Open the address in a browser; redeploy the website |
+| Could not reach the live feed (Unable to resolve host or timeout) | No internet, or the address is misspelled | Check the address and the connection |
+From version 1.12 the phone app downloads the feed through Android's own networking, so the website does not need special browser permission headers for the app. The `/feed/*` header block is kept for a browser version.

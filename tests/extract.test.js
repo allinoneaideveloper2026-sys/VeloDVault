@@ -1,4 +1,4 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Tests the document reader's field extraction with made-up sample text (no real people or numbers).
 const X = require('../www/extract.js');
 let passed = 0, failed = 0;

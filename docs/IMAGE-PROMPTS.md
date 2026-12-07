@@ -1,6 +1,8 @@
 # AI-generated pictures for Discover
 
-The app shows seven generic pictures (one per kind of card). Put them in `feed/img/`, add their names under `"images"` in `feed/curated.json`, commit, and they appear in the app within hours with the label "Illustration generated with AI". If a picture is missing or fails to load, the drawn artwork shows instead.
+The app shows seven generic pictures (one per kind of card). Put the files in `feed/img/` **with exactly these names**. Nothing else needs editing: the next "Refresh Discover feed" run finds them by name, and the app shows them within hours with the label "Illustration generated with AI". If a picture is missing or fails to load, the drawn artwork shows instead.
+
+Steps: generate the picture, rename it, upload it into the `feed/img` folder on GitHub, then run Actions > Refresh Discover feed once (or wait up to 6 hours). The run summary lists any picture it could not use.
 
 | Key | File | What it shows |
 |---|---|---|

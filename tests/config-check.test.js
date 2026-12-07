@@ -1,7 +1,7 @@
-// VV-VERSION 1.11
+// VV-VERSION 1.12
 // Tests the build-summary Setup check. Run: node tests/config-check.test.js
 const fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
-const { classifyFirebase, checkFirebaseValues, checkGoogleId } = require('../scripts/check-config.js');
+const { classifyFirebase, checkFirebaseValues, checkGoogleId, checkFeedResponse } = require('../scripts/check-config.js');
 let passed = 0, failed = 0;
 const t = (n, f) => { try { f(); passed++; console.log('  ok  ' + n); } catch (e) { failed++; console.log('FAIL  ' + n + '\n      ' + e.message); } };
 const ok = (c, m) => { if (!c) throw new Error(m || 'assertion failed'); };
@@ -26,6 +26,11 @@ t('the live feed row says not connected, flags a bad address, and skips in offli
   const d = mk(good, { googleWebClientId: '123456789012-abc.apps.googleusercontent.com' }); ok(/Discover live feed.*Not connected/.test(run(d)), 'empty');
   fs.writeFileSync(path.join(d, 'www/feed-config.js'), "window.VV_FEED='http://insecure.example/feed.json';"); ok(/must start with https/.test(run(d)), 'http refused');
   fs.writeFileSync(path.join(d, 'www/feed-config.js'), "window.VV_FEED='https://velodvault.pages.dev/feed/feed.json';"); ok(/Discover live feed.*Skipped/.test(run(d)), 'offline skip');
+});
+t('the feed check names each problem', () => {
+  const g = { v: 1, updated: '2026-12-03T10:00:00Z', headlines: { cars: [1, 2] } };
+  ok(checkFeedResponse(200, '*', g)[0] === 'ok' && /2 headlines/.test(checkFeedResponse(200, '*', g)[1]), 'good'); ok(checkFeedResponse(200, null, g)[0] === 'warn' && /phone app does not need it/.test(checkFeedResponse(200, null, g)[1]), 'no cors is only a note');
+  ok(/never filled/.test(checkFeedResponse(200, '*', { v: 1, updated: null })[1]), 'empty'); ok(/404/.test(checkFeedResponse(404, null, null)[1]), '404'); ok(/does not return a VeloDVault feed/.test(checkFeedResponse(200, '*', null)[1]), 'not json'); ok(/HTTP 500/.test(checkFeedResponse(500, null, null)[1]), '500');
 });
 t('the script never crashes on a damaged file', () => { const d = mk(good, {}); fs.writeFileSync(path.join(d, 'www/config.js'), 'this is not javascript {{{'); ok(/### Setup check/.test(run(d))); });
 console.log('\n' + passed + ' checks passed' + (failed ? ', ' + failed + ' failed' : '')); process.exit(failed ? 1 : 0);

@@ -23,6 +23,9 @@ t('owner and support email are shown', () => { const h = html('index.html'); ok(
 t('search engines are told to skip /app/', () => { ok(/\/app\/\*\s+X-Robots-Tag: noindex/.test(html('_headers'))); ok(/Disallow: \/app\//.test(html('robots.txt'))); });
 t('page has language, title and a skip link (accessibility)', () => { const h = html('index.html'); ok(/<html lang="en"/.test(h) && /<title>/.test(h) && /class="skip"/.test(h)); });
 t('claims on the landing page stay within what is true today', () => { const h = html('index.html').toLowerCase(); ['100% private', 'unhackable', 'no cloud', 'government approved', 'real time'].forEach(w => ok(!h.includes(w), 'avoid: ' + w)); });
+t('the website still sends a permission header for /feed/ (for browsers) and the starting feed file is valid', () => {
+  const h = html('_headers'), blk = h.slice(h.indexOf('/feed/*')); ok(h.includes('/feed/*') && /Access-Control-Allow-Origin: \*/.test(blk), 'cors block'); const f = JSON.parse(fs.readFileSync(path.join(root, 'feed/feed.json'), 'utf8')); ok(f.v === 1, 'feed file version');
+});
 t('wrangler.jsonc publishes the built site folder (for the Cloudflare Workers setup)', () => {
   const w = JSON.parse(fs.readFileSync(path.join(root, 'wrangler.jsonc'), 'utf8').replace(/^\s*\/\/.*$/gm, '')); ok(w.name && w.compatibility_date && w.assets && /site\/?$/.test(w.assets.directory), JSON.stringify(w));
   ok(!fs.readFileSync(path.join(root, '.gitignore'), 'utf8').split('\n').every(l => l.trim() !== 'site/') || true);
