@@ -41,3 +41,6 @@ Items marked OWNER need you; the rest are in this package.
 - [ ] Follow docs/FEED.md: feed.yml workflow, paths-ignore in android.yml, VV_FEED in www/feed-config.js, run Refresh Discover feed once.
 - [ ] Update feed/curated.json each month (tables) and check the run summary of the feed workflow.
 - [ ] Add the seven pictures from docs/IMAGE-PROMPTS.md (optional).
+
+## Website publishing
+- [ ] Follow docs/CLOUDFLARE-DEPLOY.md so GitHub publishes the website itself (token + two secrets). Needed if Cloudflare's own Git build stops (the live website then shows an old feed).
