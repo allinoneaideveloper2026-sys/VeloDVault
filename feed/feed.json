@@ -1,19 +1,31 @@
 {
  "v": 1,
- "updated": "2026-12-12T09:33:50.132Z",
+ "updated": "2026-12-13T04:25:30.866Z",
  "headlines": {
   "launch": [
+   {
+    "t": "Norton Adventure Bikes Spotted in India, Spoked-Wheel Model Hints at New Variant",
+    "s": "Auto India Daily",
+    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51NW9XYzAyQWI4RVdGM3J5UnZ1dFBELVVLXzYzS1RJOHhVRG1zY195WXMzU3ZiQjdEaDY5M2ZEMThfb3F0UTZxSEQybTJmV1RQS3B3UWtVTVFQVkJqSGVyT1pxcDlLMEY0T1h6SmNqREFoak0xNFE?oc=5",
+    "d": "2026-12-12T14:34:00.000Z"
+   },
+   {
+    "t": "3 Upcoming Royal Enfield Bikes Launch Confirmed in 2027",
+    "s": "BikeAdvice",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTk81Yi1ZbS1XOHozcDlJbncxU05iVGdfT2tJLWVwSXlvZFd2YWoxNV9fcEtYa1FNZGgxemtoQmx1V0JYbVR0QjFJdlIwMk1NdFpuWFBkMV90cGR4b2E4Z2ZkMFJ0QWNHSjZNRW5fekdFTXdhcmd4N1g0dHh2N25rMUdScTI?oc=5",
+    "d": "2026-12-12T09:46:00.000Z"
+   },
+   {
+    "t": "New Mercedes-Benz GLB SUV To Be Launched in India in 2027",
+    "s": "CarWale",
+    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3kzRENPc1h2TGtNN1JVdW1QV3psdm1wRTMtc3YtRU11TUZaWC1PN0JNTUNGdnBIYjBwQlRwTFZjWVFsYTlJZXM4WVFmV05xbzdWWWZ5Ym9nMkMxR3gxaGIzNi14dnp1NXBMSk5KYnhON3ZQZU5KZE81Y182dnhsZUg2TTl2VXNSNkZXSXhKZWc?oc=5",
+    "d": "2026-12-12T09:16:25.000Z"
+   },
    {
     "t": "Upcoming compact SUV launches and debuts in 2027",
     "s": "Autocar India",
     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOFFfYWdWbmZUbGlaa1M3cE5iNGxSa0xoem5zNndzWEdSeElGQzBod0oxc1hSVXFBTFhTcGV1Um1vcVYzZVEwNWlPZ1pjWS1fN1FGR21BZEFkcXRkdzExREQ5VDZ5VzhHQVVtd0M1UkpGMld3UEZEYmNqY3hpRXFLRTQxUFo2Nk1QU1JXa0JCdDBWRjZOMW9IcNIBngFBVV95cUxOTzh6OUQ3d2lQdHAtR2l3eWd2WjJHX1lMREhubFlBTkhsbWhNZ2NKVllsdUhCRjlSUGEzSTc1VGMycUZtQnp4clVXUG5VbU5NZWlXekZuZkhFaHMtTzNtbVY5ZGNCY2lIVFFwVXQtS2ozMTZRMWNOWi0tUjlXc0ZpVjByd1NrMGZDai1KNnFRd0N5aDk4YVdSVEdyV1Z6UQ?oc=5",
     "d": "2026-12-12T08:30:00.000Z"
-   },
-   {
-    "t": "New car brands that entered India in 2026: JSW Motors and Denza debut with new energy vehicles",
-    "s": "News9live",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVGUyTTkxcG9CeEtnUkd3ZWd2OTZPZ0kxSFo2UkFQVTBvbWE0TVg2SUdlbWtOSHZ6VW5XR1ZwMHJBLTBDQ1FiS1B5a1lmSEloLXNkNDZCeXE0Qno2X2NteUFtQnJsdjFsRnZOUEhiTUtDTm04ZkpDeF9meHY2UVBUaWQ1OU5xOTZTbjNn0gGQAUFVX3lxTFBRNzJtUzB3Nm9CRW5tY3A0dmZNc3Y5QmNpM2x4dGFrWldXVkE3dnd5TWR4d2hfOWF0TjFQVnQ0ZmdEeTAzRUlrZjZyV1ZSeWVvQVpvbzlmcnNlRVRfdzdjblZGMElEQlZxMklYU3lmbDlxRUsyWWRPVEpQR29iQXN5MjhiN0J4bTNqREpYaVVUbw?oc=5",
-    "d": "2026-12-12T07:05:02.000Z"
    },
    {
     "t": "Scoop! Chery Q-based EV among 3 new JSW Motors launches in 2027",
@@ -26,108 +38,102 @@
     "s": "ZigWheels.com",
     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekNXQ1lSRk1mMmhTOFFHdGwtbzdhSlltRHU3WGd6dDVUMzRxMWZfNkxmTDk4UGhJYlVfc3otZEVWZHlkWkN0bFpfRmVIT3hzeUZ6cDg2aVBES1BtajVDcXJHcHpKdjlUZTVySWlxN3VpSTV1cTAxQ0E0eFhFUkVTT3hBbGxOaWZENDNQOW5jam1jcmh6cjladDNtQ3NkUGd1VUpuSi15WGZSb2VYaElMd0c0d2c?oc=5",
     "d": "2026-12-12T06:28:25.000Z"
-   },
-   {
-    "t": "Bi-Weekly News: Triumph, Royal Enfield, Honda, Bajaj and KTM Two-Wheeler Updates",
-    "s": "BikeJunction",
-    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWxEa0RpY0pONW9nbzM5Vm5KRHhYcUlvTzVUVHkzMnRKQ1BPeThKT3VPdndvOW9UU2c5M3FKQjRBZWt3S21KY0FHVTdLWUxGYTBoWWlLTXNFU3o2alhZVFh4T1JacEFsYVJ3dXY5NUFXYmt2V2p5cXpkbEM1VTZxTk55SXBzODFPd3NVZkk3T2syUGpNeFVxZFRfbTZQUdIBowFBVV95cUxPc1ZQMmhneE1uT011WnhkTnp5LUN4UHNKV1JYeHlLcmtwLXpNa3BaeGZKUXg5dFBLaGdXVnNicDZnYVlvenJnQ2ZJOE5udURLS2JURjBrOHItNGJLc3l1VnRvbE1CRnFYVW55a2VaYWExSjJJRHVaRGRzN3JESGd4VUZjMnBlbnpqV0kxOGlGS1lzN055OFM2MWp2SUR5Qk83V0xj?oc=5",
-    "d": "2026-12-12T05:32:26.000Z"
-   },
-   {
-    "t": "Top 12 Upcoming EVs Launching In 2027: Exciting Cars Worth Waiting For!",
-    "s": "CarDekho",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hSekNZYW5TV0x5ellvLTBUMnRHbFpGRjhRX0p2TF9PTTc0WExicFd6VXRLU1N1TXJrUjB5eGZRajBGTG1sb0tMN2FBTGtscmZTRXktdGhEdGoydEMxX2dnSDZnU3VIZEYxZ0xaOU5LSi0yYkVVdHhoZmVyM3ppdmNUV2dRTVZpb29NU2xaLTFReHE0Smp5aXVWYVV0clNCQTFYZlc1TUEzbHJpb1NHMjFnVHQ0WGtw0gHAAUFVX3lxTE5Ta2wyTl9UY0hId0FydVgzSm8xWWFNSzV3dkFkb3g2eHdlX1pZS0tEZTgwRHZpWHRDdHR6M3RTaTMxNVdFSWNBM1F0alEwTkpmYVRlVEdhcTVGQUJYQTVmMFQzQ2VNbEpRX3J5eThxYnBsRWVwUE10UXotelZmWDE1cDkxcEN0cWhrcW5MMWFUb2xWOWViTDAxN2dnaDBBbUIxTU9OeU9Ka0taclJzRUFqdmptdWdkU2tzWXlsbUttNw?oc=5",
-    "d": "2026-12-11T12:03:00.000Z"
    }
   ],
   "cars": [
    {
-    "t": "India-EU Trade Deal 2026: Cheaper Cars, Wine and Export Benefits",
-    "s": "Dainik Jagran MP CG",
-    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLWg4WjJPM2pmMU5EM0Jxdmw2cENuMGNUeklJZFdSYzcxTkpqOVQ3RTgyVkcyMUpHSXZkU0ZLZnUtZUNqQW1DdXFjZlNDcURJQXVfSHZfMGZ3alhYRUpDUlQ0WDJNYjB5TXJhUkFiUjJud0F6cFhpS0dheks1YmtWWElTWDJIRnhUNUoyZ3NreGc3dWh6dU5jR3BTb3lBT3ltd3BjSlIwQTlmbC1fR1hnTGNmODQyQWtGZDc5S1RkVGhDWFo2RmhPcUppVzh0MkZJaThmVw?oc=5",
-    "d": "2026-12-12T05:18:34.000Z"
+    "t": "Hyundai and Kia's annual sales in India reach a record 900,245 units",
+    "s": "Korea JoongAng Daily",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDJoLUJfZ01rNXN3dFVqQ25Eb0FacUVQWmFIS3VSY2I3X1dac0Y0RlhmaHFNOFhMUjNBZXF4MjE0QVQzRzUzZ1lJbk1ORUtuYlhPd1JYOUtXTXMyaDExZXN3aERxc2NQUGpqWUt3bFFySERrbGJERjJ3TWJ0TkNEdEJkVUNIYmUxMXhfWXpBeUZpT3RfYVZYOWRqbXBJNTBET1RPdlR0cEk3UnpPa0hfX0xKWnZOSFhRMm5N?oc=5",
+    "d": "2026-12-13T03:28:08.000Z"
+   },
+   {
+    "t": "Year Ender 2026: 5 best hybrid cars launched in India in 2026; 29 km mileage, flex-fuel tech and more",
+    "s": "News24Online",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTVhWTkFxQnlZdTY5RUFPMEF2ZDhQUmJMbUdfbS1kaWNvcC1HbThJb3ZtUk03U0hRTThWTF9BUnl3M2Q0dUxvNXhwb0RXRUc5akxsR0Z0VFZSSHcwejRWS1BtRTNfSDJPNVd5TTNZWmZwTVREYlZZaGJhT1ViaFVoU0QxVFFVVDhCUHdfN2dNUEVxdkJ1eXMwZ2laUUxjUUNaalJFRlp3YS11ZWFoMWd0VDVTRnB5MGtLX014ZEMyWkJYWGZSX001aHNvTV9GZV9UV3pPU0dRZElaQQ?oc=5",
+    "d": "2026-12-13T03:00:40.000Z"
+   },
+   {
+    "t": "All Car Launches Of The Past 6 Months, & How They're Doing: From Maruti Baleno Facelift To Hyundai Bayon",
+    "s": "Cartoq",
+    "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXNVdllnX1B0T2VmZ2JyTFhMUXJuSENxUGs1SEp5Y2QxUFlmZjRWZGtPdHZVeUlkOFVBUFNZWVgzcGNfeTlYdzNnNWpPbnFIa1JCX1BYYmtUM1o4dndfTE9tR2dTWF8xMEFHT0FuSW9FSjc0TXJIQWs4aVBoZWpDTVhxLUM?oc=5",
+    "d": "2026-12-13T02:25:33.000Z"
+   },
+   {
+    "t": "Hyundai Car Sales November 2026 – Creta Leads, i20 Registers 44% Growth",
+    "s": "Autopunditz",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GdEFLOTBDWk9LOFVDLU9LMWQ2aFA3aDlXRnNKMFU5SVJxNWhnZGU2TWI5cU1DVEpNU0xFVXdkZ0RNQm5YTTc3QUQ2dFdQX0ZmMlNCSFNBSThCUWxFajJOMUZnZWxyNkpUbElGRS1iQVhlZw?oc=5",
+    "d": "2026-12-12T21:24:45.000Z"
    },
    {
     "t": "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth",
     "s": "Autopunditz",
     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95NnJMMEtJTTdzWjU0MGt1ZXBqRnlrMXJ1MW9UZUZmb01jdHdxdHZGRTVnWk4yOF9zZzBQYlJUTUtfbkFpOVlNMERRUU9XMU5QdXQ0dlVCYmRGMnFWZ2Rzamp4OWgzSFZtRmV6MjlsWQ?oc=5",
-    "d": "2026-12-12T04:19:59.000Z"
+    "d": "2026-12-12T17:26:53.000Z"
    },
    {
-    "t": "Russia Starts Building a New SUV at Volkswagen’s Former Kaluga Plant",
-    "s": "Frontier India",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRlVhOG52U1Q0eUNVU2pmelRna1o4QmNFQjVyYnBXSF9XZ3A4OTlRdlFKeC1vNGVuR2UxZTVjc1JVbEVaSFlkTi12MVVIeGtPTzExcV81UnlKWVJDNUdDRzRoT2RaTlB1bkk0TFZXVGlDR3FHSXY0d25UWUdBWFJfdWR2UXF4VE1XZUtYalVUS0RYV2JBTWlCRkhB?oc=5",
-    "d": "2026-12-12T03:32:00.000Z"
-   },
-   {
-    "t": "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA",
-    "s": "DD News",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFkzZmhtdk5oRDFxUmIwYl8tZ2x6em8tSG4tM1Z6TjhKR1pNRm91b2R4M3pvODl4dzBaaWVqazh6UXhmWmdVdVFEYlNnR0VlNTBmZDBoYlpYZ3VYSE1JdkI3TnNtUU9ndlJrRDJuUzhDWThzTmNhN0Vza0t1UmYwR2dqQW14RlM1dHFObXNjN1MzTUhuQ0EwWGVBVmlESmhDd0g4?oc=5",
-    "d": "2026-12-11T18:35:06.000Z"
-   },
-   {
-    "t": "Top 12 Upcoming EVs Launching In 2027: Exciting Cars Worth Waiting For!",
-    "s": "CarDekho",
-    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hSekNZYW5TV0x5ellvLTBUMnRHbFpGRjhRX0p2TF9PTTc0WExicFd6VXRLU1N1TXJrUjB5eGZRajBGTG1sb0tMN2FBTGtscmZTRXktdGhEdGoydEMxX2dnSDZnU3VIZEYxZ0xaOU5LSi0yYkVVdHhoZmVyM3ppdmNUV2dRTVZpb29NU2xaLTFReHE0Smp5aXVWYVV0clNCQTFYZlc1TUEzbHJpb1NHMjFnVHQ0WGtw0gHAAUFVX3lxTE5Ta2wyTl9UY0hId0FydVgzSm8xWWFNSzV3dkFkb3g2eHdlX1pZS0tEZTgwRHZpWHRDdHR6M3RTaTMxNVdFSWNBM1F0alEwTkpmYVRlVEdhcTVGQUJYQTVmMFQzQ2VNbEpRX3J5eThxYnBsRWVwUE10UXotelZmWDE1cDkxcEN0cWhrcW5MMWFUb2xWOWViTDAxN2dnaDBBbUIxTU9OeU9Ka0taclJzRUFqdmptdWdkU2tzWXlsbUttNw?oc=5",
-    "d": "2026-12-11T12:03:00.000Z"
-   },
-   {
-    "t": "Maruti cars get cheaper, save up to ₹2.35 lakh in December",
-    "s": "India Business Trade",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUFKa1BYam8wTHZqT2hqWkI0ODgyOEVHOER0Ni1EU0phVE9jRDdIbFlXd0hxc2hpYzhFXzVGZkxEdjBKZ1Fmb25oWXpad0lKZDN4SDJwRDdnMEtWNzhqSk83dXF3Wko4TnNBX0dMNm16ak9ELWZRRW9hekxVSU1abjhicTBfRGo4SjBxaGloWU91dlJyWUpTU2pVWi1ZMVM5?oc=5",
-    "d": "2026-12-11T11:37:35.000Z"
+    "t": "Economic Survey 2026-27: GDP is growing, but are enough jobs being created? How to read unemployment, infl",
+    "s": "The Economic Times",
+    "u": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPY25tMFh0Z1JUd0syaGh2RlZLaU0wUldaeVduY0VwblA2N3lGckFxSGR1dHp6c0FiRHVBdDlSTWg4NExGeHRMbUlpdDVyWWs5SVk5Y2l4TnpXSmpIYzY4T2xGdmZzeGdsdTFtcXc4VDdWd1VSOFRKSzVKUWNWRlg0ZmJscVdXcG5HNTA2a1V3M2t5NE5Xd2tHUW50YngtbGFEa0RIa3hQbm5LR0RRRnRORnhHRzc5bkhDZ3NCUUZrdjh2XzF0SlBXV1JsdUx6cjNTZHFnQ3RVT3ZDeUJqU0xTZVA0T3lpNEtRcFhwQ0pOZEtCd3ZoeUxBZ0FTc0ZiQzEyS21hZ3FSb3I1QnpQaVBzSWdzQktZUEZQeTFxVUhZZ05nTGNBTEdiMExzYVVoMmRnY0c0NGh4S19DSVRWbG9uZjZSbU5iRjZJZ2MzOHRqMWhyV3p6RjlUdjk3bm96ODlyUmNxN3pMYWXSAe4CQVVfeXFMTWt1OVVhTnluODlYQlFZX3JGdXNOcGlIalltRlljSFBpeXo2dk1lRDlvSzZkS1M1WmVQVjJXQWlkM0RjeEE5VzRNV1ZLYWw2dHVjUm1rQmp4ZjM2bjhBZ1JoTEZhdjVDdk9VZ2NEaEtOa200U29oUkd3ejhBVVZKcWpnOVZkUWtjaUotZnoycnJvX1d0VWR4Zk0tZEk1al9JYkZpbW9JUzBDTXRDVkRxS00zcGZ3ZlE5NXdvRHZ6bUltdFNkMmVoNWpNbzduOGJkdlJjOGhFUHhweDFxdmVmQnhJaWk3S0hKaFNkeGVvR19POFRpcUlpdzU0YXlzNWhrT21RUE55b1dUNWxoNTExcEx6cWY1N2xWYlpjb1pEamNLS3ktcHRLamtDNXFTXzlkWjFZU2pwLWZpSFpwYXp0NHA0NjgwcnJUYkdyWWZIcm9VdHRuMXdzd0ZvM3pYWGp1Vk9LaE1NZjhjdEJMTGt3?oc=5",
+    "d": "2026-12-12T12:31:52.000Z"
    }
   ],
   "bikes": [
    {
+    "t": "Hyundai Car Sales November 2026 – Creta Leads, i20 Registers 44% Growth",
+    "s": "Autopunditz",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GdEFLOTBDWk9LOFVDLU9LMWQ2aFA3aDlXRnNKMFU5SVJxNWhnZGU2TWI5cU1DVEpNU0xFVXdkZ0RNQm5YTTc3QUQ2dFdQX0ZmMlNCSFNBSThCUWxFajJOMUZnZWxyNkpUbElGRS1iQVhlZw?oc=5",
+    "d": "2026-12-12T21:24:45.000Z"
+   },
+   {
+    "t": "Honda Car Sales November 2026 – Sales Grow 16% YoY, Amaze and Elevate Drive Growth",
+    "s": "Autopunditz",
+    "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE95NnJMMEtJTTdzWjU0MGt1ZXBqRnlrMXJ1MW9UZUZmb01jdHdxdHZGRTVnWk4yOF9zZzBQYlJUTUtfbkFpOVlNMERRUU9XMU5QdXQ0dlVCYmRGMnFWZ2Rzamp4OWgzSFZtRmV6MjlsWQ?oc=5",
+    "d": "2026-12-12T17:26:53.000Z"
+   },
+   {
     "t": "Royal Enfield Can Do No Wrong, As The Company Is Unable to Keep Up With Himalayan 440 Orders",
     "s": "RideApart.com",
     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlJCRFU4NkJ2UHk3dHNXbUs2TjN2YnR2bXh4VTlSaEh3NDF1bTFsckxEZVF4UjM0cERIQkxMekxTS1dUQUo0RmR3M0RrSmhybDZhZ19VUFE5V3podzgwc19FdXlQYkxuZ21odFhWQTlfcHM1T245c0twMVExSUJCNmpCbVotajNJRkZMdWdOcWlCOVNzVXRTd1dDRQ?oc=5",
-    "d": "2026-12-11T15:47:36.000Z"
+    "d": "2026-12-12T16:23:50.000Z"
+   },
+   {
+    "t": "Duke 200 (2013 - 2024) vs 200 Duke (2024-2026): Price & Mileage",
+    "s": "ZigWheels.com",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1VhRjVFY25PdWdDS0dUeXpGbjVKS0owLWZGY2VxVVNvQ19tSGRSZ1NPMnNLXzhJUW9wc0Y1QUtFWjJKOXl5bGF1YnptVkFMWGo5cTVmckk2R1dmV0ItSm1jdVk0Ui1xZmdfSk1FWDhtNE1KOVlfb1RJallwVjA2UUpFWmdrMFY1eGNCX1FySHVFYTJx?oc=5",
+    "d": "2026-12-12T12:15:29.000Z"
+   },
+   {
+    "t": "Kawasaki's $2,999 Retro Motorcycle Is One Of America's Most Affordable New Bikes",
+    "s": "HotCars",
+    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZWt1U2hfSHRJRUw4M0RBa1F6OHJ2NllzWXVnbDRfNFNkY1cxaWgwbFlPN3g5WHRnRmF2Q00zLUVFMzRwX3JBS21OUTc1cDJfNWIzcWRaSDZzREJvT0p3V2lKMUFSNXRRVHMxVzY5WEx4UTNldWJCRk9CU3V5YUFqYkxtTTlHbThWNXBYWlFZT2R0M3FiMi1HMTFsY2I?oc=5",
+    "d": "2026-12-12T09:30:13.000Z"
    },
    {
     "t": "The Royal Enfield Flying Flea C6 Is For Sale, And It’s Affordable",
     "s": "Adventure Rider - Ride the World.",
     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzVGR201OHJKN2RCMF9RVWxDVkdGM0dpZ1B4c3JIU2FSWnVaRVA4NkphTjhya2RPY1BsRXI3NlViNWE5MzNnOEtTWllINzhocG51cDM1Sm5kZ1g0QmRiN0ozdExNZmpMVjJQOWJIazY2bWl4d0lIdDRwR0NIMzBtM2w4YW5WMWNhVmx4bEFscmpCNEE?oc=5",
     "d": "2026-12-11T11:42:42.000Z"
-   },
-   {
-    "t": "Royal Enfield Himalayan 450 Sees Big Gains Push It Into The Big Leagues",
-    "s": "Adventure Rider - Ride the World.",
-    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIeFZEY190YzlucWQtak91ZlBmclBPX2szTkl0Z1ozelhJYlNud1owa1Ntby1aZThTTG9rOHRITGZRY0hqdXQ3aGpuNzhsSUgzVFBtbFNNTEpXUlVOVnc?oc=5",
-    "d": "2026-12-11T10:25:10.000Z"
-   },
-   {
-    "t": "Honda QC3 Specifications Announced: 3.1 kWh Battery, 151 km Range",
-    "s": "BikeJunction",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2d1b2xQTHVmRTljN2FReGdMUW40UVpiY1lCbkx4aFliY01laHA2NW1nd0NUamF3Q2NhMVVaWENuVnRRLVZZd0licnk5bDFMQjJGTGw2TlpVY0IxQ0ZUYUJJSkU0NHdZNVdnaEV5S01iTi1yOVFxU1ZmSEQ5eUFkQjJMc2hGUGhXUVJVTEdMbnJaZmE5cTN5RkhOSdIBoAFBVV95cUxQb3BOYU8xNU8wNzh2SlVQR245VEJuXzFta0dScEtLeXBveDVKSDQtMG9CeWZXcjhrZlZPbURvcGxtY25jdGlOaFl1bU1jODVsRWs4elpRWkV3clRtVUs2aEI2cFY1VmZTUVNNZ3Q5VF9ZVk1WVzJ1S0l6M0J3TDU3SG8zZC0yVW5EbXVsR0pJOXlMUEhhX3FNY2tUSUsyQU5N?oc=5",
-    "d": "2026-12-11T07:28:05.000Z"
-   },
-   {
-    "t": "Renault Sales November 2026 – Sales Grow 11% YoY, Duster Records 124% MoM Growth",
-    "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3lqb0VwWVVBc1NDZm5BSFlnUXV6Um15Q0h6YkItZzNfdUxTLTdpUnphM0ltdTJ5Yy1jT1RpcTF0d1MtZllyNGhDNnViRTJFNGlaMmFLQXhGc2N5LUFXMU1SeG5IeXVPMThRLUJSSlBxeXE2ZFhIMTZXMEhCczlnY2hkRGxDZUIwMHB1SVQ2WmpqTmZuaTB3UTdFNGY5UGdJdzZIcnl5LXhqTVkx?oc=5",
-    "d": "2026-12-11T05:09:03.000Z"
-   },
-   {
-    "t": "Top 10 Selling Cars in November 2026 – Maruti Dzire Leads, Maruti Dominates Top 5",
-    "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2xGazNSZUxxS1kta1ZqMHd0UHZfLTRlSFNIWXRHZ1Q4R3BoU0hJaDRWWjlBc2NVaHdNbGlYUFpsalZyOW1HVm1tR3VzQ1RFbzJxRHNTaEZ3aGJwQjd1NG1qV09zS0hURzRicExMNWtSeTFEYTBqRGM3ZzBLTmZhMFZ3OFpoeTliVDREQUNaSm8xZGl0NFlJdUFPRDd6ZXJPU2hYdzhaMk9ZOHduQTVpMw?oc=5",
-    "d": "2026-12-11T03:21:43.000Z"
    }
   ],
   "ev": [
    {
-    "t": "LiveWire files for bankruptcy",
+    "t": "West Bengal vehicle registration code to change from WB to PB-G: Minister",
     "s": "Autocar India",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoam5ic0huemZWV2JOTVNSMVRLYkpabDd3OG9NQkNNcTNNRDhvdGUzZ1RmMVNKbDBncnNTbm9HMmk0VkVUTXRxYllUenpYTjBWRnBoYk01eDdSYkJ1U204aDhWaDhfV0dZLXpfNFB6MGh6MlB4Sl9tOEtBc3NHX03SAYQBQVVfeXFMTlRZZFRycElrUGM2Y2U2V1g2QzVDSW9fT0EyMnRUbWJqdHMxcFVtWHJXWmRYNHdiOUNaa0FDc0hhb3pleDNkVmZ0M0xobzdna3ZyVDJWMnFYUjZJanRWenprRHQ2TTVvQlhFNVpNN2k1RjJnRTNOX0xBbHZteDdwYkh4VG9p?oc=5",
-    "d": "2026-12-12T07:35:53.000Z"
+    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbEs5NjNWSExWQ2U4enZ3NFZ2OHpJMXI2WGc3SDBzTVl6ME9GdUxUMWdZMTRUczVYRDVKSmZNZXJ6T19HWXNqVWZ1cDU2MHBsTjBzQV9aOWpJT3IxVU5mNzB5cXJkOVdmZFlBQkhJajAtRVY3b3JQZjcyLXdwRko1eC1qOUx4RXlBcURRWnQ3d3l1cTBTLXB6dnB5bGtPWFRrY0Z2MDN5a245cnJsb0lqc2drZ2FZYVpq0gG-AUFVX3lxTFB3RlFfMm5FeVVxbmpPNW9ZMGFxVXVwZUd3aFprRmhvQS1rMWJRRDlQellvOG1kQzhPOUdMOXRZUHljajhLWk13UDNrQmJobEx0MWtjTHRrN0xuTEw4bGxOcXQ3dkhBNHRSbDFLY2JFdTBLQmUyTVBEeEd3UVEtYWFNWjZJM0lMb29BeDdTSjFDeHowc0hEMEU3UVJmNV9XZzgwVjNsNS04OFdCaG9aWTN4cHVhZ3ZYUVNDSE9UdHc?oc=5",
+    "d": "2026-12-12T09:45:54.000Z"
    },
    {
     "t": "TVS Motor unveils new Ronin, Apache RTX colours, expands racing initiatives at MotoSoul 6.0",
     "s": "ET Auto",
     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUUI2VWR5aWhiUFNXaTZKVk0xdWl1Qld6WkdEQUxVU2J3UGtZck81SmMzNFdST0gwSXVMcGIxTWJqY0dBeXM2bUJoVlRwNFBJUkNIMjdhRmVXLU43cUFxRDF1Rl9DVGl1WG1WZ1FHd3lSeng0bGFyOEdHZmtIcnJIX19QZnBraVF3Ym9hS2tFWWM4YjdNNV9WSnEteTRBMXFrc2FMMkVLbTVrOXNaczdUZElyS1R4UmRwQy1VdE9DdDM5VWp4d3VKX0hlQXBIMzZZaGVhUjNEckFpMHhSREc1RFJiQkxfTndObGFRZXFxMTjSAfYBQVVfeXFMT2tiRFQwb21BOHAyVE01MDVPS2JhSkUtWHR3cm16OEJjWHdhNllGNlM0UmJKYkdBU1BzdmJ0Rlp3Qjl0X1IzZUltc3pLVk1NS2xHNGZDenNYZTZpR0t0T0lYWERfWWFCWm5nWXdwVHU2UEdxWmxZM1hVYUJSUElyeEc1SUNJRkpsd3pxUXRrbGkyLUpOaHBhYkNLUlZjdFF4NUc1Nmh5T3piOExiOXlQaUVPeGs5SzlXMDBlZzlKekozOXZUZi13MFh6cHNnbjFReG9Nal91NnIzWHR4djZYQzRRemhlbEdETEF1OHVibDFDNVJXVHBB?oc=5",
-    "d": "2026-12-12T06:41:16.000Z"
+    "d": "2026-12-12T08:06:00.000Z"
+   },
+   {
+    "t": "LiveWire files for bankruptcy",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoam5ic0huemZWV2JOTVNSMVRLYkpabDd3OG9NQkNNcTNNRDhvdGUzZ1RmMVNKbDBncnNTbm9HMmk0VkVUTXRxYllUenpYTjBWRnBoYk01eDdSYkJ1U204aDhWaDhfV0dZLXpfNFB6MGh6MlB4Sl9tOEtBc3NHX03SAYQBQVVfeXFMTlRZZFRycElrUGM2Y2U2V1g2QzVDSW9fT0EyMnRUbWJqdHMxcFVtWHJXWmRYNHdiOUNaa0FDc0hhb3pleDNkVmZ0M0xobzdna3ZyVDJWMnFYUjZJanRWenprRHQ2TTVvQlhFNVpNN2k1RjJnRTNOX0xBbHZteDdwYkh4VG9p?oc=5",
+    "d": "2026-12-12T07:35:53.000Z"
    },
    {
     "t": "Bi-Weekly News: Triumph, Royal Enfield, Honda, Bajaj and KTM Two-Wheeler Updates",
@@ -142,54 +148,48 @@
     "d": "2026-12-12T03:39:17.000Z"
    },
    {
-    "t": "India’s EV retail sales surge 74% to record 3.33 lakh units in September: FADA",
-    "s": "DD News",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFkzZmhtdk5oRDFxUmIwYl8tZ2x6em8tSG4tM1Z6TjhKR1pNRm91b2R4M3pvODl4dzBaaWVqazh6UXhmWmdVdVFEYlNnR0VlNTBmZDBoYlpYZ3VYSE1JdkI3TnNtUU9ndlJrRDJuUzhDWThzTmNhN0Vza0t1UmYwR2dqQW14RlM1dHFObXNjN1MzTUhuQ0EwWGVBVmlESmhDd0g4?oc=5",
-    "d": "2026-12-11T18:35:06.000Z"
-   },
-   {
-    "t": "Ather Energy And 2 More Indian High Growth Insider Stocks",
-    "s": "Yahoo Finance",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmVFRGpUOV9ubEVZdVIycUpieGZPVmlYX1ZBY0JfZk9hWVpSWUZta216MDQ3eXd0Y19aOEcwOUplUUthVlJhV2N2bldfSVlqT1pjaUlQblFEUzlDX2lWbFp2WmNEYUE4N1Z3S2x4ZXUxTkk3MjFaRmlMc0EycEpCVmFtVWF2LTRmYTFBMnFBdm9FOWdwUmc?oc=5",
-    "d": "2026-12-11T18:18:38.000Z"
+    "t": "Honda QC3 Specifications and Features Unveiled Ahead of India Launch",
+    "s": "FlipItMoney",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHlRaWFNTnExUDFNQ0l6MmZEdWZtS1JqTUl0ZmVxdVRLeGxfU3lNZEtOTjlwNFlJM01VZVIwU1dSVWxFY01jbExCLWJKVkQxQTV2MzdhSmR2N1g2Y093a0VQUDdOTkg5empDM2lLZkduYnZKY0pQbVd1ZV85UW5YcUQzVmR5bnpQd0tWLVNrWUdZNHBxNExGS2gzTQ?oc=5",
+    "d": "2026-12-11T12:50:14.000Z"
    }
   ],
   "ins": [
    {
-    "t": "Fixed deposit interest rates December 2026: 7 banks hike FD rates after RBI's repo rate increase; full list",
-    "s": "Upstox",
-    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYUp2ejZfakJnbXFEdnZrUnNFanluSWk5T3pJVGpiS2pjZ2hoQVBUbURlaHpPUWcxdVgxS01tcDlKZVM1eW03aFZoX245amlQTnczODc2QnEzdzNxRTBpQ1FmMnNKZG5uc3VkTmREbDFpWXZnYWtxTWNsOUVwNFZBX011MWhjMmFfbkdoSFVhRGZVekZBaGRNZmtNeWIyVDlLaFNMWkZoRW5uWGRYMktuRkxXczBuclJ0ZE1mVEhsem9YOEtranlick9VcWlqWGRzZllydmJQVXJvQTNqdU90MWhDdC11RzJtRHVjVmpFOEVyZGV4ODZIYmM5bE5JLTg2V2c?oc=5",
-    "d": "2026-12-12T08:21:02.000Z"
+    "t": "Primer: ICICI Lombard General Insurance Company (ICICIGI IN) - Dec 2026",
+    "s": "Smartkarma",
+    "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGM2WWRlMjBRYW9rV3pJYVROc1hwWGRVNkRCYUhpdGVQMnhucUVPc21tMVhudjlJZGRUYXZYUGdhaTRVYWpFaEp4N2dyUTVpX1hPM0QzS0JJTUx0UnpPdWpTWHZTMzlzREdlQW00OHdWVDRpMU1uSWVfVGN6QWlZZnRpenRCdndDaFJUNHRmcFZWekhacUJpdGF5LTdkMWZ1QlFJV2VEODNpSGR3VW1UOEUwVF9ZM0VXWjcxYTJTTG5xYkZZZ0N5YnBtTDhaZw?oc=5",
+    "d": "2026-12-13T03:57:49.000Z"
    },
    {
-    "t": "BJP's Manoj Tiwari supports Bharat Ratna for RJD chief Lalu Yadav, cites NDA's \"big heart\"",
+    "t": "Consumer Panel Orders Rs 53.13 Lakh Payout After Insurer Rejects SUV Claim",
+    "s": "Trak.in",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTEdDc3A0eHBWUGtGaHdSbmotRFppcmNMTS1fVkN5bEMzeWVQYWdBOGFWbHhsS2EyRDRVX2k0LVd1Y2ZCLV8yT3B3OXlISGFEeUNNU2NnV1lVc1hFcmVZVG5yWEZXNzlQcFR1czdmZnNyMkJRcktsVjJOdWdoSzZNN19WT19sYTNiMkRmNFJ1TUtqUU9ETnFkRg?oc=5",
+    "d": "2026-12-13T03:49:12.000Z"
+   },
+   {
+    "t": "TMC MP Abhishek Banerjee's car attacked with bricks, stones in Kolkata's Joka; alleges failed security arrangements",
     "s": "India's News.Net",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGM3aHVCVVhwcHVZZ3drZUxWWUR4b3RDWXZlWHpscl94dzd2ZnhQNjBTSWRlTTdZaGpwaVd4bGhDSEVDYlctd2FDRzdCeXl1NmxkUXg1djNoNDRXZV9rSmppWjlNd1dRYmFRQmkwbDJ6S0lvb0Zla0twSGU2T2wtVkJWZmEyMTB5OEo2ZW9La0VRSnR1d2lVV3hvb2s0UjlyMWl5OF9iQk54S1FUS2FhNkY1Mm1oRzd0aFMtT2wzRVc2VXM?oc=5",
-    "d": "2026-12-12T08:20:31.000Z"
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRVFCaXRVYlpyWVR1TFFDS1hPdmwtanVXY25lXzlVVkdHY0xUQnM4bmlTd2dGazJPandpb0ZqV2JxbllhT19NNGw4VzRTb2RKY2gwVVd3OFl5blAteXVHN0R0OWE2dk9pT1ZVWU85bGtJT0dSYmFMb2MwRW1wVHhULUFybUhFbUNGbDZrZWw2eTM5emxSZDJYR1JHTEhlUVVXMFBiTHdYNUxlOXcxMUNLaGFyenZXOEJ5N19sZUlXOVJoM1ctQjBnc2NSTXZHUFZmT1FhMWFSN1ZwNi1NdHhha1gtRVhKQQ?oc=5",
+    "d": "2026-12-12T13:37:00.000Z"
    },
    {
     "t": "\"AK-203 project a successful example of India-Russia defence partnership\": Rajnath Singh",
     "s": "India's News.Net",
     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVFwSkdBYWNwUGNndThtVUR6T3l1dWhLTTJzMDNULWVBNlYtaDl0Xy1IZHppSEtSSXFVSnFpZlFHX0dlQnV1NUlULXE2V1htYnM0dVlVZTJyRDRPZTFVS3ZuOVNMLWxiVklNejZnTGVlZ3NMM1M1ZUQ5RXJwWDFqNkJPaEZyY1dyVEZaei1TRHFZdGlENzdaUWFjd09KSWotaUxmRjc1cmRrakRJRndkRkJKeXBla3lfT2M0aFRQUE05MmJpSFE?oc=5",
-    "d": "2026-12-12T08:20:29.000Z"
+    "d": "2026-12-12T13:37:00.000Z"
    },
    {
     "t": "Amit Shah dials Sharad Pawar, extends wishes on 86th birthday",
     "s": "India's News.Net",
     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbkNQTW9sUWhGYk1DU2RsTExSbEJmU24zbzdyREM5ejZjeGo3czFjU2lVS3BUNDNjSVpGZDBPbUwycHdTcWYyRnFYX2VESUdXN1RQaXdabldmYk91VlA1blBHUzZDTk1TWnNYM2hQamsxZm56SG9ONXpHSHRNeTJPU2ZsOTdpSS1IN3NpdFJlUlFpWnhhWEpSQ09LQTFUd2RhNkIteA?oc=5",
-    "d": "2026-12-12T08:20:25.000Z"
-   },
-   {
-    "t": "Diljit Dosanjh meets with Punjab CM Bhagwant Mann ahead of his concert in Mullanpur",
-    "s": "India's News.Net",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVlaZndydVNRNE1kU0NSSm5jWW1IaGF6dHRRMmN2U1dWNkJvcFAtcXQzRXEzU240Q1dVS1BaR2lDRTFya2JDbUpXYURGX2ZPUl8xOHhMTkViOVI1T0ludnQ2QjJTRUtCcl9wSTdmOHZOWW1iaWxqRzBOeldJZktlalRhcXItS21pSWNrVi1jUzhFQjlnQndVT0FVNWtaSHJPM2k0WUhrLWlnWmJadlJGUGNUUTZLNElnUzNsSWQ0U3B5bmc?oc=5",
-    "d": "2026-12-12T08:20:21.000Z"
+    "d": "2026-12-12T13:37:00.000Z"
    },
    {
     "t": "\"Result of India's technological prowess,\" Rajnath Singh calls indigenous AK-203 'Sher' rifle a symbol of self-reliant India",
     "s": "India's News.Net",
     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZzB5OUtHV1QwSUNyMTFGcE01SGQtUkRScmltMzdoQVBiUWFxWEJYZG5YRTNyQ0ZXb1g2S1g0NC1DeTg1U1pMRXhmX3NMc1VwMmxrN0M3Vk5XaXlBSGJFS1FHUUlRVnhtczBILWF3WGNveGhGdnI0QWFkLWpUcE9xclBuTWJpckVjNWJJWTV3VkFCOEc4WFdTREdiQTdyR2J5UWFDeUt4MTRsUVdtZjdGdzhmeUFETzRRaTVzZzJaOGh1TlRJeVlGS0tSNWZDZXRyblZrV0VZbVhHN1BiLXA0blN1djFEV0k5eEhWRHMzRmI?oc=5",
-    "d": "2026-12-12T08:20:19.000Z"
+    "d": "2026-12-12T13:36:00.000Z"
    }
   ]
  },
