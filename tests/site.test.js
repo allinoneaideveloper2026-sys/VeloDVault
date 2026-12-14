@@ -30,7 +30,7 @@ t('the feed workflow publishes the website itself, and cannot trigger itself in 
   const y = fs.readFileSync(path.join(root, '.github/workflows/feed.yml'), 'utf8');
   ok(/cron:/.test(y) && /workflow_dispatch/.test(y) && /CLOUDFLARE_API_TOKEN/.test(y) && /CLOUDFLARE_ACCOUNT_ID/.test(y) && /wrangler@4 deploy/.test(y) && /scripts\/build-site\.js/.test(y), 'steps present');
   const paths = (y.match(/paths:\n((?:\s+- .*\n)+)/) || [])[1] || ''; ok(paths.includes('site-src/**') && !/feed\/feed\.json/.test(paths) && !/feed\/\*\*/.test(paths), 'push paths exclude feed.json so the bot commit cannot re-trigger it: ' + paths);
-  ok(/contents: write/.test(y) && /pull --rebase/.test(y), 'can push, and rebases first'); ok(/exit 0/.test(y) && /Website not published/.test(y), 'missing secrets give a clear note instead of failing');
+  ok(/contents: write/.test(y) && /pull --rebase/.test(y), 'can push, and rebases first'); ok(/build-tables\.js/.test(y) && /GEMINI_API_KEY/.test(y) && /git add feed\/feed\.json feed\/curated\.json feed\/tables-status\.json/.test(y) && y.indexOf('build-tables.js') < y.indexOf('build-feed.js'), 'tables are updated before the feed is built and are committed with it'); ok(/exit 0/.test(y) && /Website not published/.test(y), 'missing secrets give a clear note instead of failing');
 });
 t('wrangler.jsonc publishes the built site folder (for the Cloudflare Workers setup)', () => {
   const w = JSON.parse(fs.readFileSync(path.join(root, 'wrangler.jsonc'), 'utf8').replace(/^\s*\/\/.*$/gm, '')); ok(w.name && w.compatibility_date && w.assets && /site\/?$/.test(w.assets.directory), JSON.stringify(w));

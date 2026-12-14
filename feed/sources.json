@@ -2,10 +2,60 @@
   "maxAgeDays": 14,
   "maxPerSection": 6,
   "queries": {
-    "launch": ["upcoming car launches India", "new car launch India", "upcoming bikes launch India"],
-    "cars": ["best selling cars India", "car sales India month", "budget cars India"],
-    "bikes": ["best selling motorcycles India", "bike sales India month"],
-    "ev": ["electric scooter India launch", "electric two wheeler sales India", "best selling scooters India"],
-    "ins": ["motor insurance India", "IRDAI motor insurance claim settlement", "car insurance renewal India"]
+    "launch": [
+      "upcoming car launches India",
+      "new car launch India",
+      "upcoming bikes launch India"
+    ],
+    "cars": [
+      "best selling cars India",
+      "car sales India month",
+      "budget cars India"
+    ],
+    "bikes": [
+      "best selling motorcycles India",
+      "bike sales India month"
+    ],
+    "ev": [
+      "electric scooter India launch",
+      "electric two wheeler sales India",
+      "best selling scooters India"
+    ],
+    "ins": [
+      "motor insurance India",
+      "IRDAI motor insurance claim settlement",
+      "car insurance renewal India"
+    ]
+  },
+  "blockWords": [
+    "$",
+    "walmart",
+    "amazon",
+    "best buy",
+    "costco",
+    "usd ",
+    "us$",
+    "uk "
+  ],
+  "reports": {
+    "cars": [
+      "top 10 best selling cars India {m1} {y1}",
+      "top 10 best selling cars India {m2} {y2}"
+    ],
+    "bikes": [
+      "top 10 best selling motorcycles India {m1} {y1}",
+      "best selling bikes India {m2} {y2}"
+    ],
+    "ev": [
+      "electric two wheeler sales India {m1} {y1}",
+      "electric scooter sales India {m2} {y2}"
+    ],
+    "ins": [
+      "motor insurance claim settlement ratio India IRDAI"
+    ],
+    "launch": [
+      "upcoming car launches India {m0} {y0}",
+      "car launches India {m1} {y1}"
+    ]
   }
 }

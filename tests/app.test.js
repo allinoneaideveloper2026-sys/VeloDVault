@@ -1,4 +1,4 @@
-// VV-VERSION 1.12
+// VV-VERSION 1.14
 // Loads the real index.html in a simulated browser, in Android-app mode and in web mode. Run: node tests/app.test.js
 const { JSDOM, VirtualConsole } = require('jsdom'); const fs = require('fs'); const path = require('path'); const { webcrypto } = require('crypto');
 const W = f => fs.readFileSync(path.join(__dirname, '../www', f), 'utf8');
@@ -318,7 +318,7 @@ function load(native, fbmock) {
 
   console.log('Discover live feed');
   const FURL = 'https://velodvault.pages.dev/feed/feed.json', iso = h => new Date(Date.now() - h * 36e5).toISOString();
-  const goodFeed = () => ({ v: 1, updated: iso(1), headlines: { launch: [{ t: 'Live launch headline from the feed', s: 'Autocar India', u: 'https://news.google.com/rss/articles/abc', d: iso(2) }], cars: [{ t: 'Car sales headline live', s: 'Rushlane', u: 'https://news.google.com/rss/articles/def', d: iso(5) }], bikes: [], ev: [], ins: [] }, sections: { cars: { asof: 'Oct 2026', ai: 'Fresh summary written for October.', items: [['Feed Car Alpha', 'Best sellers', { 'Oct 2026 sales': '21,000' }, 21000], ['Feed Car Beta', 'Best sellers', { 'Oct 2026 sales': '19,000' }, 19000]], src: [['Source A', 'https://example.com/a']] } }, images: { car: 'img/car.jpg' } });
+  const goodFeed = () => ({ v: 1, updated: iso(1), headlines: { launch: [{ t: 'Live launch headline from the feed', s: 'Autocar India', u: 'https://news.google.com/rss/articles/abc', d: iso(2) }], cars: [{ t: 'Car sales headline live', s: 'Rushlane', u: 'https://news.google.com/rss/articles/def', d: iso(5) }], bikes: [], ev: [], ins: [] }, sections: { cars: { asof: 'Oct 2026', empty: 'This view is not part of the automatic monthly update.', ai: 'Fresh summary written for October.', items: [['Feed Car Alpha', 'Best sellers', { 'Oct 2026 sales': '21,000' }, 21000], ['Feed Car Beta', 'Best sellers', { 'Oct 2026 sales': '19,000' }, 19000]], src: [['Source A', 'https://example.com/a']] } }, images: { car: 'img/car.jpg' } });
   const feedMode = (body, ok) => { w.__fcalls = 0; w.__httpImpl = async () => { w.__fcalls++; if (ok === false) throw new Error('offline'); return { status: 200, data: body }; }; w.fetch = async () => { throw new Error('the phone must use Android networking for the feed, not browser fetch'); }; };
   const discover = (k) => { w.eval("st.tab='discover';st.dk='" + (k || 'cars') + "';st.ds=0;st.feedTried=1;draw()"); return app(); };
   await t('without a feed address the app says the live feed is not connected', async () => { w.eval("window.VV_FEED='';S.del('vw_feed');FEED=null;applyFeed()"); const h = discover(); ok(/Live feed not connected/.test(h) && /Snapshot/.test(h), 'snapshot label'); ok(/Tables as of/.test(h)); });
@@ -326,6 +326,9 @@ function load(native, fbmock) {
     w.eval("window.VV_FEED='" + FURL + "'"); feedMode(goodFeed()); await w.eval('loadFeed(true)'); let h = discover('cars');
     ok(/● Live/.test(h) && /Headlines updated \d+ min ago/.test(h), 'live bar'); ok(/Car sales headline live/.test(h) && /Rushlane/.test(h) && /news\.google\.com\/rss\/articles\/def/.test(h), 'headline with source and link');
     ok(/Feed Car Alpha/.test(h) && !/Maruti Suzuki Wagon R/.test(h) && /Tables as of Oct 2026/.test(h) && /Fresh summary written for October/.test(h), 'curated table replaced'); h = discover('launch'); ok(/Live launch headline from the feed/.test(h) && /live, each links to its source/.test(h));
+  });
+  await t('the automatic tables can say what an uncovered view means (Budget and Performance tabs of Cars)', async () => {
+    feedMode(goodFeed()); await w.eval('loadFeed(true)'); w.eval("st.tab='discover';st.dk='cars';st.ds=2;st.feedTried=1;draw()"); ok(/not part of the automatic monthly update/.test(app()) && !/Performance rankings need sourced test data/.test(app()), 'new text replaces the old one');
   });
   await t('the feed is cached for six hours (no repeated downloads), Refresh forces a new one', async () => { feedMode(goodFeed()); await w.eval('loadFeed()'); ok(w.__fcalls === 0, 'cache used'); await w.eval('loadFeed(true)'); ok(w.__fcalls === 1, 'forced refresh fetches'); });
   await t('the Refresh button reports the result', async () => { feedMode(goodFeed()); w.document.querySelectorAll('.toast').forEach(n => n.remove()); await w.eval('refreshNow()'); ok(/Updated \d+ min ago/.test([...w.document.querySelectorAll('.toast')].map(n => n.textContent).join(' '))); });
@@ -369,6 +372,23 @@ function load(native, fbmock) {
     ok((await probe2(async () => ({ status: 200, data: goodFeed() })))[0] === 'ok', 'good'); ok(/never been filled/.test((await probe2(async () => ({ status: 200, data: { v: 1, updated: null } })))[1]), 'empty'); ok(/does not return a VeloDVault feed/.test((await probe2(async () => ({ status: 200, data: { hello: 1 } })))[1]), 'wrong file');
     ok(/404/.test((await probe2(async () => ({ status: 404, data: null })))[1]), '404'); ok(/could not read it \(Unable to resolve host\)/.test((await probe2(async () => { throw new Error('Unable to resolve host'); }))[1]), 'network');
     w.eval('setupCheck()'); w.__httpImpl = async () => ({ status: 200, data: goodFeed() }); await w.eval('runChecks()'); ok(/Discover feed/.test(w.document.getElementById('sc').textContent) && /Reachable/.test(w.document.getElementById('sc').textContent), 'row in the setup check');
+  });
+  const liveFeed = () => { const f = goodFeed(); const it = (t, s, n, o) => ({ t, s, u: 'https://news.google.com/rss/articles/' + t.length, d: iso(3), n, o }); f.trending = { cars: [it('Tata Sierra EV launched with 500 km range', 'Rushlane', 3, ['Rushlane', 'Autocar India', 'ET Auto']), it('Single outlet story about hatchbacks today', 'Mint', 1, ['Mint'])], bikes: [], ev: [], ins: [], launch: [] }; f.reports = { cars: [it('Top 10 best selling cars in October 2026', 'AutoPunditz', 1, ['AutoPunditz'])], bikes: [], ev: [], ins: [], launch: [] }; return f; };
+  await t('the top of each section is live: newest ranking reports and trending stories with outlet counts', async () => {
+    feedMode(liveFeed()); await w.eval('loadFeed(true)'); const h = discover('cars');
+    ok(/Latest sales and market reports/.test(h) && /Top 10 best selling cars in October 2026/.test(h) && /AutoPunditz/.test(h), 'reports'); ok(/Trending today/.test(h) && /Covered by 3 outlets/.test(h) && /Tata Sierra EV launched with 500 km range/.test(h), 'trending with coverage'); ok(!/Covered by 1 outlets/.test(h), 'a single outlet is not shown as coverage');
+    ok(/news\.google\.com\/rss\/articles\//.test(h) && /target=["']_blank["']/.test(h), 'every card links to the source'); ok(/Saved sample|live, each links/.test(discover('bikes')) || /Latest headlines/.test(discover('bikes')), 'a section with no live blocks falls back to the headline strip');
+  });
+  await t('an old saved table folds away once the live feed works; a current one does not', async () => {
+    const f = liveFeed(); f.sections = { cars: Object.assign({}, goodFeed().sections.cars, { asof: 'Jan 2026' }) }; feedMode(f); await w.eval('loadFeed(true)'); let h = discover('cars');
+    ok(/<details/.test(h) && /Saved reference table/.test(h) && /as of Jan 2026/.test(h) && /may be out of date/.test(h), 'folded and labelled'); ok(h.indexOf('Trending today') < h.indexOf('<details'), 'live content comes first');
+    const now = new Date(), cur = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][now.getMonth()] + ' ' + now.getFullYear(); const f2 = liveFeed(); f2.sections = { cars: Object.assign({}, goodFeed().sections.cars, { asof: cur }) }; feedMode(f2); await w.eval('loadFeed(true)'); h = discover('cars'); ok(!/<details/.test(h) && /Tables as of/.test(h), 'a current table is shown normally');
+    w.eval("S.del('vw_feed');FEED=null;applyFeed()"); ok(!/<details/.test(discover('cars')), 'without the live feed nothing is folded');
+  });
+  await t('trending and report items from the feed are cleaned like everything else', async () => {
+    const bad = liveFeed(); bad.trending.cars.push({ t: '<img src=x onerror=1>Evil', s: '<b>S</b>', u: 'javascript:alert(1)', n: 999, o: ['<i>x</i>'] }, { t: 'http only story that must be dropped', s: 'S', u: 'http://x.example/a', n: 2 }); bad.reports.cars = [{ t: 'ok report title here', s: 'S', u: 'https://x.example/r', n: 'many', o: 'not a list' }];
+    const c = JSON.parse(w.eval('JSON.stringify(cleanFeed(' + JSON.stringify(bad) + ",'" + FURL + "'))")); ok(c.trending.cars.length === 2 && !/[<>]/.test(JSON.stringify(c.trending)) , 'unsafe link and http item dropped: ' + JSON.stringify(c.trending.cars.map(x => x.t))); ok(c.reports.cars[0].n === 1 && c.reports.cars[0].o.length === 0, 'bad counts and lists become safe defaults');
+    const big = liveFeed(); big.trending.cars = Array.from({ length: 50 }, (_, i) => ({ t: 'Story ' + i + ' about vehicles', s: 'S', u: 'https://x.example/' + i, n: 99999 })); ok(JSON.parse(w.eval('JSON.stringify(cleanFeed(' + JSON.stringify(big) + ",'" + FURL + "'))")).trending.cars.length === 6, 'lists are size-limited');
   });
   await t('Home shows a live headline in the Today in auto card', async () => { feedMode(goodFeed()); await w.eval('loadFeed(true)'); w.eval("st.tab='home';st.feedTried=1;draw()"); ok(/Live launch headline from the feed/.test(app())); });
 

@@ -1,11 +1,16 @@
 # Discover live feed (free)
 
 ## What is live and what is not
-| Part | Source | How often |
+Everything in the live part is free and automatic (GitHub Actions, no AI, no card).
+| Part | How it is made | How often |
 |---|---|---|
-| Latest headlines in each Discover section | Public news searches (Google News RSS). Only the headline, the publisher name and the link are kept. Every card opens the original article | Every 6 hours, automatically |
-| Tables (launches, best sellers, budget cars, insurers) and the section summaries | Written by hand from the sources linked under each table, with a "Tables as of <month>" label | When you or the maintainer update `feed/curated.json` (monthly is enough: sales and claim ratios are published monthly or yearly) |
-| Pictures | Your own or AI-generated illustrations placed in `feed/img/` | When you add them |
+| **Trending today** in each Discover section | Public news searches (Google News RSS). The same story reported by several outlets is merged into one card with "Covered by N outlets", and the most covered stories come first. Only the headline, publisher and link are kept; every card opens the original article | Every 6 hours |
+| **Latest sales and market reports** | The newest ranking articles for the previous months (for example "Top 10 best selling cars in October 2026"), found by search and filtered by month and wording. The full table is read at the source, so no numbers are copied | Every 6 hours |
+| Latest headlines strip | Used when a section has no trending items yet | Every 6 hours |
+| Saved reference tables (the ranked tables with numbers) | Built into the app, or written by hand in `feed/curated.json`. They show their month. **When the live feed works and a table is older than about 75 days, the app folds it away under "Saved reference table (older, may be out of date)"**, so stale numbers are never the first thing people see | Optional (see docs/AUTO-TABLES.md for an automatic, paid-key version) |
+| Pictures | Your own or AI-generated illustrations in `feed/img/` | When you add them |
+
+Why the numbered tables cannot be built free and automatically: model-by-model monthly sales figures exist only inside news articles, not in any free data feed. Reading them automatically needs either an AI with web search (not free) or scraping individual websites (breaks without warning and is often against their terms). So the free design links to the newest reports instead of copying their numbers.
 
 The headlines refresh without a new app release: the app downloads one small file, `feed.json`, from your website. If the website cannot be reached the app shows the last saved copy, then the built-in snapshot.
 

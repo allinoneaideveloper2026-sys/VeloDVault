@@ -1,6 +1,6 @@
-// VV-VERSION 1.12
+// VV-VERSION 1.14
 // Tests the Discover feed builder with sample RSS (no network). Run: node tests/feed.test.js
-const { parseRss, buildFeed, toMarkdown, autoImages } = require('../scripts/build-feed.js');
+const { parseRss, buildFeed, toMarkdown, autoImages, monthVars } = require('../scripts/build-feed.js');
 const fs = require('fs'), os = require('os'), path = require('path');
 let passed = 0, failed = 0;
 const t = async (n, f) => { try { await f(); passed++; console.log('  ok  ' + n); } catch (e) { failed++; console.log('FAIL  ' + n + '\n      ' + e.message); } };
@@ -30,7 +30,7 @@ const cfg = { maxAgeDays: 14, maxPerSection: 3, queries: { launch: ['q1', 'q2'],
     ok(!l.some(x => /Ancient/.test(x.t)) && l.filter(x => /alpha/i.test(x.t)).length === 1, 'old and duplicate removed'); ok(r.feed.headlines.cars.length === 1 && r.changed && r.feed.v === 1);
   });
   await t('if every search fails the previous feed is kept (nothing is wiped)', async () => {
-    const prev = { v: 1, updated: '2026-11-19T10:00:00Z', headlines: { launch: [{ t: 'old but good', s: 'S', u: 'https://x.y', d: null }] }, sections: {}, images: {} };
+    const prev = { v: 1, updated: '2026-11-19T10:00:00Z', headlines: { launch: [{ t: 'old but good', s: 'S', u: 'https://x.y', d: null }] }, trending: {}, reports: {}, sections: {}, images: {} };
     const r = await buildFeed(cfg, async () => { throw new Error('offline'); }, prev, now, null, () => true); ok(!r.changed && JSON.stringify(r.feed) === JSON.stringify(prev) && /previous headlines were kept/.test(r.note) && r.report.every(x => x[2] === 'FAILED'));
   });
   await t('one failing search does not stop the others', async () => {
@@ -45,6 +45,25 @@ const cfg = { maxAgeDays: 14, maxPerSection: 3, queries: { launch: ['q1', 'q2'],
   await t('pictures are picked up by file name, no editing needed', async () => {
     const d = fs.mkdtempSync(path.join(os.tmpdir(), 'feed-')); fs.mkdirSync(path.join(d, 'img')); ['car.jpg', 'bike.png', 'scooterEv.webp', 'random.jpg', 'suv.gif'].forEach(x => fs.writeFileSync(path.join(d, 'img', x), 'x'));
     ok(JSON.stringify(autoImages(d)) === JSON.stringify({ car: 'img/car.jpg', bike: 'img/bike.png', scooterEv: 'img/scooterEv.webp' }), JSON.stringify(autoImages(d)));
+  });
+  await t('a story appears in only one section, and shopping or non-India items on the block list are dropped', async () => {
+    const same = 'Royal Enfield Himalayan 750 launched in India with a 743cc engine today';
+    const feeds = { q1: rss([{ title: same + ' - A', date: hoursAgo(3), source: 'A' }, { title: 'Walmart is selling a $410 electric scooter at 54% off today - T', date: hoursAgo(2), source: 'T' }]), q2: rss([]), q3: rss([{ title: same + ' - B', date: hoursAgo(4), source: 'B' }, { title: 'Fresh cars story that belongs only in the cars section here - C', date: hoursAgo(6), source: 'C' }]) };
+    const fetchText = async url => feeds[Object.keys(feeds).find(k => decodeURIComponent(url).includes('q=' + k + ' '))];
+    const r = await buildFeed(Object.assign({}, cfg, { blockWords: ['$', 'walmart'] }), fetchText, null, now, null, () => true);
+    ok(r.feed.headlines.launch.length === 1 && /Himalayan/.test(r.feed.headlines.launch[0].t), 'kept in the first section'); ok(r.feed.headlines.cars.length === 1 && /Fresh cars/.test(r.feed.headlines.cars[0].t), 'not repeated in the next section: ' + JSON.stringify(r.feed.headlines.cars));
+    ok(!JSON.stringify(r.feed).includes('Walmart'), 'blocked item dropped');
+  });
+  await t('the same story from several outlets becomes one item with an outlet count, and trending is ordered by coverage', async () => {
+    const f = { q1: rss([{ title: 'Tata Sierra EV launched in India with 500 km range - Rushlane', date: hoursAgo(5), source: 'Rushlane' }, { title: 'Tata Sierra EV launched in India with 500 km range today - Autocar India', date: hoursAgo(4), source: 'Autocar India' }, { title: 'Tata Sierra EV launched with 500 km range in India - ET Auto', date: hoursAgo(3), source: 'ET Auto' }, { title: 'Hyundai Creta facelift spotted testing near Chennai once more - CarDekho', date: hoursAgo(1), source: 'CarDekho' }]), q2: rss([]), q3: rss([]) };
+    const r = await buildFeed(cfg, async url => f[Object.keys(f).find(k => decodeURIComponent(url).includes('q=' + k + ' '))] || rss([]), null, now, null, () => true);
+    const h = r.feed.headlines.launch, tr = r.feed.trending.launch; ok(h.length === 2, 'two stories, not four rows: ' + h.length); ok(h[0].n === 1 && /Creta/.test(h[0].t), 'newest first'); ok(tr[0].n === 3 && /Sierra/.test(tr[0].t) && tr[0].o.length === 3 && tr[0].o.includes('Rushlane'), 'most covered first: ' + JSON.stringify(tr[0]));
+  });
+  await t('the newest sales-ranking reports are found with the right month and wording, old or unrelated items left out', async () => {
+    const mvv = monthVars(now); ok(mvv.m1 === 'October' && mvv.m2 === 'September' && mvv.m0 === 'November', 'month names for the queries: ' + JSON.stringify(mvv));
+    const asked = []; const f = async url => { const q = decodeURIComponent(url); asked.push(q); return rss([{ title: 'Top 10 Best Selling Cars In October 2026 - Dzire, Nexon, Baleno - Rushlane', date: hoursAgo(30), source: 'Rushlane' }, { title: 'Top 10 best selling cars in September 2026 - AutoPunditz', date: hoursAgo(24 * 40), source: 'AutoPunditz' }, { title: 'Car prices rise from January - Mint', date: hoursAgo(10), source: 'Mint' }, { title: 'Top 10 best selling cars in March 2025 - Old', date: hoursAgo(5), source: 'Old' }]); };
+    const r = await buildFeed({ queries: {}, reports: { cars: ['top 10 best selling cars India {m1} {y1}'] } }, f, null, now, null, () => true), rp = r.feed.reports.cars;
+    ok(asked.some(q => /October 2026/.test(q)), 'the month is filled in: ' + asked[0]); ok(rp.length === 1 && /October 2026/.test(rp[0].t) && rp[0].s === 'Rushlane', 'only the fresh matching ranking report: ' + JSON.stringify(rp.map(x => x.t)));
   });
   await t('the run-summary report is readable Markdown', async () => { const r = await buildFeed(cfg, async () => rss([]), null, now, null, () => true); const md = toMarkdown(r); ok(/### Discover feed/.test(md) && /\| launch \| q1 \| ok \| 0 \|/.test(md)); });
   console.log('\n' + passed + ' checks passed' + (failed ? ', ' + failed + ' failed' : '')); process.exit(failed ? 1 : 0);

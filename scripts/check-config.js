@@ -1,4 +1,4 @@
-// VV-VERSION 1.12
+// VV-VERSION 1.14
 // Prints a Markdown "Setup check" table for the GitHub run summary. Never fails the build.
 // Usage: node scripts/check-config.js [--offline] [--root <folder>]
 const fs = require('fs'), path = require('path');

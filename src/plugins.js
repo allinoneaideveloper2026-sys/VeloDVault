@@ -1,4 +1,4 @@
-// VV-VERSION 1.12
+// VV-VERSION 1.14
 // Bundles the Capacitor plugins into one file the single-page app can use without a build system.
 import { Capacitor, CapacitorHttp } from '@capacitor/core';
 import { LocalNotifications } from '@capacitor/local-notifications';
