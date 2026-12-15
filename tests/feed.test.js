@@ -1,4 +1,4 @@
-// VV-VERSION 1.14
+// VV-VERSION 1.15
 // Tests the Discover feed builder with sample RSS (no network). Run: node tests/feed.test.js
 const { parseRss, buildFeed, toMarkdown, autoImages, monthVars } = require('../scripts/build-feed.js');
 const fs = require('fs'), os = require('os'), path = require('path');

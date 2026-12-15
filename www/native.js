@@ -1,4 +1,4 @@
-/* VV-VERSION 1.14 */
+/* VV-VERSION 1.15 */
 /* VeloDVault native features. Active only inside the Android app; on the web it does nothing. */
 (function () {
   var P = window.VVP;

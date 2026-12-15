@@ -1,4 +1,4 @@
-// VV-VERSION 1.14
+// VV-VERSION 1.15
 // Loads the real index.html in a simulated browser, in Android-app mode and in web mode. Run: node tests/app.test.js
 const { JSDOM, VirtualConsole } = require('jsdom'); const fs = require('fs'); const path = require('path'); const { webcrypto } = require('crypto');
 const W = f => fs.readFileSync(path.join(__dirname, '../www', f), 'utf8');
@@ -389,6 +389,20 @@ function load(native, fbmock) {
     const bad = liveFeed(); bad.trending.cars.push({ t: '<img src=x onerror=1>Evil', s: '<b>S</b>', u: 'javascript:alert(1)', n: 999, o: ['<i>x</i>'] }, { t: 'http only story that must be dropped', s: 'S', u: 'http://x.example/a', n: 2 }); bad.reports.cars = [{ t: 'ok report title here', s: 'S', u: 'https://x.example/r', n: 'many', o: 'not a list' }];
     const c = JSON.parse(w.eval('JSON.stringify(cleanFeed(' + JSON.stringify(bad) + ",'" + FURL + "'))")); ok(c.trending.cars.length === 2 && !/[<>]/.test(JSON.stringify(c.trending)) , 'unsafe link and http item dropped: ' + JSON.stringify(c.trending.cars.map(x => x.t))); ok(c.reports.cars[0].n === 1 && c.reports.cars[0].o.length === 0, 'bad counts and lists become safe defaults');
     const big = liveFeed(); big.trending.cars = Array.from({ length: 50 }, (_, i) => ({ t: 'Story ' + i + ' about vehicles', s: 'S', u: 'https://x.example/' + i, n: 99999 })); ok(JSON.parse(w.eval('JSON.stringify(cleanFeed(' + JSON.stringify(big) + ",'" + FURL + "'))")).trending.cars.length === 6, 'lists are size-limited');
+  });
+  await t('story cards show their AI picture, labelled; a missing picture just disappears', async () => {
+    const f = liveFeed(); f.trending.cars[0].img = 'img/gen/abc123def0.jpg'; feedMode(f); await w.eval('loadFeed(true)'); const h = discover('cars');
+    ok(/src="https:\/\/velodvault\.pages\.dev\/feed\/img\/gen\/abc123def0\.jpg"/.test(h) && /AI illustration/.test(h) && /onerror="this\.parentNode\.remove\(\)"/.test(h), 'thumbnail, label and fallback'); ok((h.match(/AI illustration/g) || []).length === 1, 'only cards that have a picture carry the label');
+  });
+  await t('only pictures from the feed folder on the same website are accepted', async () => {
+    const f = liveFeed(), bad = ['https://evil.example/img/gen/abc123def0.jpg', 'img/gen/../../secret.jpg', 'img/gen/abc123def0.svg', 'javascript:alert(1)', 'img/other/abc123def0.jpg', '//evil.example/img/gen/abc123def0.jpg', 'img/gen/ABC.jpg']; f.trending.cars = bad.map((b, i) => ({ t: 'Story number ' + i + ' about vehicles', s: 'S', u: 'https://x.example/' + i, n: 1, img: b }));
+    const c = JSON.parse(w.eval('JSON.stringify(cleanFeed(' + JSON.stringify(f) + ",'" + FURL + "'))")); ok(c.trending.cars.length === 6 && c.trending.cars.every(x => x.img === ''), 'all unsafe picture paths dropped: ' + JSON.stringify(c.trending.cars.map(x => x.img)));
+  });
+  await t('the Launches table folds away after about two weeks (it goes out of date fast); other tables keep their longer limit', async () => {
+    const d = new Date(), fmtD = (dt) => dt.getDate() + ' ' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][dt.getMonth()] + ' ' + dt.getFullYear(), ago = n => new Date(d.getTime() - n * 864e5);
+    const f = liveFeed(); f.sections = { launch: { asof: fmtD(ago(20)), items: [['Old Launch', 'SUV', { Date: 'x' }]] }, cars: { asof: fmtD(ago(20)), items: [['Old Car', 'Best sellers', { x: 'y' }]] } }; f.reports.launch = [{ t: 'Upcoming car launches in December 2026', s: 'CarAndBike', u: 'https://x.example/l', n: 1, o: [] }]; feedMode(f); await w.eval('loadFeed(true)');
+    ok(/<details/.test(discover('launch')) && /Saved reference table/.test(app()) && /Upcoming car launches in December 2026/.test(app()), '20-day-old launch list is folded, live launches shown'); ok(!/<details/.test(discover('cars')), '20-day-old cars table is still shown');
+    const g = liveFeed(); g.sections = { launch: { asof: fmtD(ago(3)), items: [['New Launch', 'SUV', { Date: 'x' }]] } }; feedMode(g); await w.eval('loadFeed(true)'); ok(!/<details/.test(discover('launch')), 'a launch list from this week is shown');
   });
   await t('Home shows a live headline in the Today in auto card', async () => { feedMode(goodFeed()); await w.eval('loadFeed(true)'); w.eval("st.tab='home';st.feedTried=1;draw()"); ok(/Live launch headline from the feed/.test(app())); });
 

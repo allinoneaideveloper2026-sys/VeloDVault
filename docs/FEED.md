@@ -8,7 +8,8 @@ Everything in the live part is free and automatic (GitHub Actions, no AI, no car
 | **Latest sales and market reports** | The newest ranking articles for the previous months (for example "Top 10 best selling cars in October 2026"), found by search and filtered by month and wording. The full table is read at the source, so no numbers are copied | Every 6 hours |
 | Latest headlines strip | Used when a section has no trending items yet | Every 6 hours |
 | Saved reference tables (the ranked tables with numbers) | Built into the app, or written by hand in `feed/curated.json`. They show their month. **When the live feed works and a table is older than about 75 days, the app folds it away under "Saved reference table (older, may be out of date)"**, so stale numbers are never the first thing people see | Optional (see docs/AUTO-TABLES.md for an automatic, paid-key version) |
-| Pictures | Your own or AI-generated illustrations in `feed/img/` | When you add them |
+| **AI pictures on story cards** | Generated automatically on Cloudflare's free image AI from a generic scene for each story (docs/AI-IMAGES.md) | Every 6 hours, new stories only |
+| Seven category pictures (optional) | Your own or AI-generated illustrations in `feed/img/` (docs/IMAGE-PROMPTS.md), used as the fallback look | When you add them |
 
 Why the numbered tables cannot be built free and automatically: model-by-model monthly sales figures exist only inside news articles, not in any free data feed. Reading them automatically needs either an AI with web search (not free) or scraping individual websites (breaks without warning and is often against their terms). So the free design links to the newest reports instead of copying their numbers.
 

@@ -1,4 +1,4 @@
-// VV-VERSION 1.14
+// VV-VERSION 1.15
 // Builds feed/feed.json for the Discover tab: live headlines (title, source, link only) plus the curated tables.
 // Free: runs on GitHub Actions. Headlines come from Google News RSS searches; every item links to its original source.
 // Usage: node scripts/build-feed.js [--dry]    Prints a Markdown report for the run summary.

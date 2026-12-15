@@ -1,4 +1,4 @@
-// VV-VERSION 1.14
+// VV-VERSION 1.15
 // Updates the Discover tables (best-selling cars, bikes, electric scooters, launches, insurers) by asking Google's AI with web search,
 // then checking every answer before it is accepted. Runs inside the feed workflow. Needs the secret GEMINI_API_KEY (a Google AI Studio
 // key whose project has billing linked: web-search answers are not part of the plain free key). Without a key it does nothing.

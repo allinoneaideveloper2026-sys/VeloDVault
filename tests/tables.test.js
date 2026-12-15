@@ -1,4 +1,4 @@
-// VV-VERSION 1.14
+// VV-VERSION 1.15
 // Tests the monthly table updater with pretend Google answers (no network). Run: node tests/tables.test.js
 const T = require('../scripts/build-tables.js');
 let passed = 0, failed = 0;

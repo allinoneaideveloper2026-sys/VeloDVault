@@ -1,4 +1,4 @@
-// VV-VERSION 1.14
+// VV-VERSION 1.15
 // Tests the build-summary Setup check. Run: node tests/config-check.test.js
 const fs = require('fs'), os = require('os'), path = require('path'), { execFileSync } = require('child_process');
 const { classifyFirebase, checkFirebaseValues, checkGoogleId, checkFeedResponse } = require('../scripts/check-config.js');

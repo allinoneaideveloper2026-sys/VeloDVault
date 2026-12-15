@@ -45,3 +45,4 @@ Items marked OWNER need you; the rest are in this package.
 ## Website publishing
 - [ ] Follow docs/CLOUDFLARE-DEPLOY.md so GitHub publishes the website itself (token + two secrets). Needed if Cloudflare's own Git build stops (the live website then shows an old feed).
 - [ ] Optional extra: automatic numbered tables (docs/AUTO-TABLES.md) need a Google key with billing linked. Not needed: the free feed already refreshes trending stories and links to the newest sales reports.
+- [ ] AI story pictures: follow docs/AI-IMAGES.md (add Workers AI permissions to the Cloudflare token). Optional and free.
