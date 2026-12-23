@@ -1,29 +1,40 @@
 {
  "v": 1,
- "updated": "2026-12-23T05:59:21.511Z",
+ "updated": "2026-12-23T13:47:20.310Z",
  "headlines": {
   "launch": [
    {
-    "t": "Upcoming Bikes in India 2027: Royal Enfield, Hero, Harley-Davidson and More",
-    "s": "Auto India Daily",
-    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wUldVV0pKQmduc3ZORzFTUTZaMjdPaGI0dHZZSkxHX3JjNE5kakdHeFhYNlEtU3dvTjlQd0xjSlB1cXVxV2cwWG90dGVDWGhEWTNCa05KS0ZZb1RBX2E5RV9weWtQV2cwZGI2ZFd6c3Z6cjg?oc=5",
-    "d": "2026-12-23T03:24:48.000Z",
+    "t": "Mercedes-Benz GLE, GLS facelifts India launch on January 7",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEtEQkFtUFhaSzBLRjNVVzVUcksyRHdXQkt4cnRKUWUwd0pwREV0dDhRem5rblNhc24zVVdYdk9SYnMzenhTbExOamFjXzZaNzUxZjE2ZUh3RWhBQXhtQWZkcUNzV0NJZjNHT19CVDdwLXdOUHF5YVp1LXVuQm1mODl1MlE2d19Zbm0tOUZza09xc21vdHJKSDNhZDNrY2Z0ZkRIRtIBqgFBVV95cUxNWXUteU9KaGVwdWZCeTVVY1ozYldQQ19HUWpFWGxGTjdrejBpdUoxb3EtZ05fY2hENnl5eGFjaG1lbEp4UDRUSXVsNjRVNGNuRXpETlBObkdKdzRvOEUtc28waWpIR0hfdzZadTZRZXhobmtlYzZuV0R4ZlUxVDU4QlJYN3ZkZEU2cks5NFJRdXhDZ3Q3RExQVHRCQUFVcC1NSlFXel9TV1ljQQ?oc=5",
+    "d": "2026-12-23T06:31:13.000Z",
     "n": 2,
     "o": [
-     "Auto India Daily",
-     "BikeAdvice"
+     "Autocar India",
+     "evo India"
+    ]
+   },
+   {
+    "t": "Upcoming Jeep launches and debuts in India in 2027",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjlwSXFIXzRwZ2t4bkJ4bWVtdWlSTnVBalNYdjVnODY1NjBva2wyeHUwb0xIYmdvNjQ3dzdING9ZeWRKbTdaME5ya0xFQzJqVVIwMFhDdHNVeXpvaEdjTTdvMjJpRE0tY0JrdDFNM3BkdnEzcmFSdExFZUJjaUZJWTduWm9qUHJ2bkc2MzRNa2JzV0ZZc0RnMUN4c9IBoAFBVV95cUxPaUx6dUtFaDNXaUJ2bElWVmRLUnNBdTZneTE5T2NnZEhIRF9zWjNTQnpkRVhZRDNMbUhra21uYks0Z2RQSjZVUmZndE4yTkRpSWFZUEZmNmZ1T3RpZ3Nad3lOX1RYSnkyMU1sYnRadzlYeUpMU0I4enkyaXVramM1eTAxeW5YQ2lFYTNsalFZanBXS05fMERVMzg2V2RZNWNf?oc=5",
+    "d": "2026-12-23T06:18:50.000Z",
+    "n": 5,
+    "o": [
+     "Autocar India",
+     "Gaadiwaadi.com",
+     "Autopunditz",
+     "iamabiker.com"
     ]
    },
    {
     "t": "2027 Maruti Suzuki Fronx Facelift Spied Again - Top 5 Expected Changes",
     "s": "V3Cars",
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjRCdEplYVl1NVNubThGTmJwMS16UFFGVWd4dDNBR2pldFRjSl96bE5lX0VjNlhxVzhYWlZySkpVXy1fd1Utc1hWNkFSQ0s5RmdBV1VlTmxPZHB1bzZZTnktekZwXzBaVGZQczM3M0d4em5LdXY4c2VtOXc0b2YzT3p6SU5XaTE0RUM0OHZYYk5CWEVJ?oc=5",
-    "d": "2026-12-22T20:41:38.000Z",
-    "n": 4,
+    "d": "2026-12-23T04:28:17.000Z",
+    "n": 2,
     "o": [
      "V3Cars",
-     "Gaadiwaadi.com",
-     "Autocar India",
      "CarLelo"
     ]
    },
@@ -52,88 +63,119 @@
     "s": "CarDekho",
     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcXYtUy1EMTNQNTZnR1E1X2JQU0Nnb2o1LTNyZm44WldMblE4TmRreUs3YjRKUjh4TFdUNTJpSTIyYWxnNm8ycEdIVXotSmxWOUdJUlpXZ05fVU81R05DdmJLTnh5bG1sUW9ZYkRjNGxWc0RBcjNEb0gtZXFOeS0xUTJyUFNSSkFmMHVFUGFybFhKN2YtT1RqRWJCWWhScVV1WEpUdDBxTVZPRldYMWJmSEozWHBBOUp5eEdKNWxFdkhsM1JpdEZNVDAxb1k0d0w0YjA40gHbAUFVX3lxTE1LalN0YWJUZXo0bi1CSi1ROEpLeHFiU2VqOVBrSjFuRGFSRkJQVUFGMlozY3dTdHVmeDNEOTN5QnpKOC1QaVotRk1fd0hIaTJVTzZTQUphbFlHeXJpV25HbzBadXVmb05yUGxucC1SLVo1NEJRcUpxcFVfODItNmZTRlpGRDJ5dkFuNG01TmRnLXJpbWh6RmdzWHJLTUV1dEstSHJkb1V2bjU0cndWc09Zc0tQRFlDNnhOSng4RFhaUUtDRExNeHRMbmJNOXg3TmRCMm9ka01QRF9zTQ?oc=5",
     "d": "2026-12-22T11:19:00.000Z",
-    "n": 1,
+    "n": 2,
     "o": [
-     "CarDekho"
-    ]
-   },
-   {
-    "t": "Upcoming BYD launches in India in 2027",
-    "s": "Autocar India",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkZkeXpZU0sxWExFNXlLUWhrbUJPbnlQRXJiblJZbFpfWnAyZHRqc3M0RG1wbkNTZ2dZWU4yaEhCNC1UZHRIU2NFSEd0UEo5Ym85RnEzTW1ObzJjYUZ0OUVnUWZyVDZyODhOcTVfbUFuNjhkRWQ0NDdvc3RNSUpMSkdvYmZEV1I3V0tTRjZxWnF6dWVTbWVUbEp30gGfAUFVX3lxTE1GQTRYVEhKVlFqZjctNEhlMXl0R0hLUUw4NnlVd0UyTXZOZXphOWxoT09tWS1rNWpOUGtNM3RlQzh0SWc2eXZhc3hBeWtKTkFzMThhUHpYQkVkZnhEVmdkOXU2UWdFWGRnNjRWbGRTSVZzSWJrS2o2SzdsdDlvMDJNUU9iTC00SHFfNVJfUTR6d3lpZVVHSjd1YV9BSmFhQQ?oc=5",
-    "d": "2026-12-22T07:23:02.000Z",
-    "n": 4,
-    "o": [
-     "Autocar India",
-     "Autopunditz",
-     "iamabiker.com",
-     "CarDekho"
+     "CarDekho",
+     "Autocar India"
     ]
    }
   ],
   "cars": [
    {
-    "t": "Best-Selling Hybrid Cars in November 2026 – Hycross Leads, Hyryder Grows 35% as Market Declines 22%",
+    "t": "7 Cars Under Rs. 15 Lakh With Physical Buttons for AC and Volume Controls: Kiger, Brezza, XUV 3XO & More",
+    "s": "CarAndBike",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcG5WZG4tY2N0cHdLaFFsVElXdHpGcloyZjFuRWFrS044UmxJY05sVmZUeGNqcHozbDlEMzNaSGxRejA4WG5SZkwzeThiVXRMSlJOcVhWZ3NiRjlNMjVuTU1nV1FZeGRaNmczRV9FN2lIRGh4TTBUZko3a0ZWVERBQUJSWkFLbWMtblhtWWE4cHpLaG5DaGF6SmxnRlN5NHBNOEMzUjd1Qm1QSGtyNXMzbF9pOTZKbFlpd1dMZmthemo1bUpjMHFFQ3JLcTFFM1BHZDNEV01KV0FIQdIB4gFBVV95cUxPOFI1TTk2SU9XUVlGVFBiajVzZVozS3dJdlpaY1pTMGxaR0I2aHFKTmRvR0k5ZlVHa3hHbjFlMVJVMGVpUVZiNXhzNW51NlNycTNPYmFiVXRPa2VKMGpWaVJHMzVGOW5COHpESTNuS1pjRXJSai00VUR6VE1GeGMtSWVaU2c0YWI5VEY1MkNQM3VGNE52cjBiMTFZUjhJcWYtaHVsYlEzQm1hcW14d1pLcjlOM1NLVHNrekJqcXZPTmlDUWJNX3VCUF9VWVNPXzdkWklSUE04andRS0R0U0JsTE9R?oc=5",
+    "d": "2026-12-23T11:47:19.000Z",
+    "n": 2,
+    "o": [
+     "CarAndBike",
+     "Autocar India"
+    ]
+   },
+   {
+    "t": "BYD India Sales Surge 227% in November 2026; Atto 3 and Sealion 7 Drive Growth",
     "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS3JqYlZvS1NibVlvZ25JWlVWQjVwVW05VHBnUjB5bnp3N1h0STdQczdkUktkY285WkpoSmdMeEdNNS1lSFY2TmVVSTVBc01CT01tQVBKQTBoem9mc0NNS0J2OXlsMVp3bkZ3MmlJLVUzZlJiZlpTakNQVjctNm1zZF9FS1U4SzN6b0NfeDJjdHZuSEhvODdoV3ZoTXl1MXpvWkJud21VRld0SGlrdzhLTUN3eG5xMS0wU3ZRUGdYZV9VYU1GNGc?oc=5",
-    "d": "2026-12-23T04:47:18.000Z",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjQ4b0R2YlRWU2J4M3pLX1RaQkE5UUZVa3N2MlNiQ1lZNHpKNUhzeGIzTXdoSnZEb2JHME45Y0tqMlVZUmVhdGJyV2xpM0NwUmttTVdURjJsd0RuSkQ5RGhmUUU1dTI4OGZnTHVxVXNFdkZ4VE9RMUJQUmZfVFV4TElsOGNDNW1INmxNLWRSZjdsYUtkTnk1V3dLdFJWWHowVGJ2TE91ZHhKN3dGZkE?oc=5",
+    "d": "2026-12-23T09:48:15.000Z",
     "n": 1,
     "o": [
      "Autopunditz"
     ]
    },
    {
-    "t": "From Electric SUVs To Affordable Cars: 15 Biggest Car And Bike Launches Of 2026 In India",
-    "s": "NDTV Profit",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaEtxcXk4R21Eb3RueVY2R1NkUGhSYTdvRkFxVURUWXRrUjZ3LUtNV0hja2t2SkNJNXdqczBWMTZGc0JJX1dpeWpROU9fa0dsY1FBV19HenhVaUk0eG0zUWg5d1kyU3dMekUtQ2hBNVJZX3FUUVBVb25vUFdzX2hNeUpYUnJjS2RRWm4zR1BGZjRLT2dBWFNaY3VpTldCd0ZlNktNeE4xeGZ2V1VsSzFqd3h5YU1qNmFLeG13ai1ua1VWSjJadHJPWlR5LXfSAdQBQVVfeXFMT25HcF9GbVYyYktSTlRwY3dqNjZGWVNSSFpZeEVNcHJFWW1qYURhS05PanA1NGR5eWQzSEdtelAwT0ptRGVnaUpQQ1FucWxCaUlNTkV0NUxPRXFMazhsTjFrTFU1QWVBSm9pbm9EWXNSZzRvR004ZHQydWxsMGctdmhoSkFnZXVyQnJzZHQ0bHl4OVdXbENoTXNtZ2l4d1pOeXYzNldCWmlCdDZEbmlhb1JITVNjMGpXbVFvVi1vd2xTLS16RXBqZXFBVXBzZm41TkNPcUc?oc=5",
-    "d": "2026-12-23T04:21:01.000Z",
+    "t": "Kia Seltos accounts for 40 percent of brand’s 2026 sales so far",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNllWbnYyRUpRUjRtZFVvZElKUV8zTWMtQ2tjWUNmNHZjcWd0WDVwUFhNd1R5LU44WU91MmpZTlBVdnBYTkpINE5yM0wzWDBzRWFEajJBbnpuam5maG00bXNiMzNycmJOaXVCOGxmNHl0SWM4d3Z5cUxJYUlORU5lbHhTRHltQnZWdXpVY25IR1IwYUpEWjkyWElFbnc2U0VvaElBMdIBqgFBVV95cUxOTVI0YnYzQy1LUXZ3MDRUX3FUeG1PTDdBZ0hkRmhRWjFGejl5SWNWNXJmbTllX0lOT3c5dXlmSFIyUUJUSVh6RDZsUVlLRDI2Vkw1SmtEZnNfSXduRnZxMW40U0gtWDVJZGpfUTV2RGdnUl9tU0Y0eHVBMUp6OUhUX0Z4SFRqejB3YnNkUkRzVEN1bzByUU03Y3p1SWFDNlNyTldZYnV1SW1NZw?oc=5",
+    "d": "2026-12-23T08:44:46.000Z",
     "n": 1,
     "o": [
-     "NDTV Profit"
+     "Autocar India"
     ]
    },
    {
-    "t": "Top 10 Best-Selling Car Brands in India (FY26 Data)",
-    "s": "TechnoSports Media Group",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tVHFsTHFZODZWOTVfS2RqWEZURGZxTWQxM2VVbmNzbjFEVWt4MVFZb0M0VUNsR3NxTnhvcDBkeWZpYUN3LVRYaUpDT3cyaTBScklMSlhGZnBBZ1g4N2FXNWlOU1pjYTFkY0RMb25sTXFmOVJIT1h3dA?oc=5",
-    "d": "2026-12-22T20:51:30.000Z",
+    "t": "Why Car Depreciation Deserves Greater Attention in India's Car Ownership Debate",
+    "s": "DT Next",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWUyMi1oV2ZLNVlCQjc2bkhXRFJkMTdTNFdURkFiWkVsdnBmYlYxQTRGSFQxQzVYVmlPVkxBMXh2VDFxa01oV01JWXZNNUNxR09ONjZtRGhaVlgtZWVmNDBYSVFQZGVFVExCekpWb2NmY2VmSGYxd2JUQUZxLW1oRWtadVlzTFRyS1JzMG8tN0pwNDQ0ZGJkYWh0RjFGdmxzVURScVJrUTlJRzVyeXdZanloa2rSAcIBQVVfeXFMTy1fY2ktQzNqRWtieXlMckpqU2pZZ2FSeWNDamV1QzJEdDZQR3haS3B1NkFiLW05NDVrUVBJaUZPWkpJbzBTZXVuUmc2TkZBYVEzbzUzLS1nbzM3TFFyNTY2RXZNTk9CLVFGTHlYVlBCRXBEVDhPZ3ZuUEVEZEdEZXowYk9teGUtYUhpM3VxbHh5N1ZFSEhFT3hfdGVHdnRESVJpWll2aWxKS0tIbUtMdGhYRmJ5VWZtX2t0ZV9lN0lMUVE?oc=5",
+    "d": "2026-12-23T08:13:57.000Z",
     "n": 1,
     "o": [
-     "TechnoSports Media Group"
+     "DT Next"
     ]
    },
    {
-    "t": "Honda launches Alpha EV in India at ₹18.99 lakh",
-    "s": "NewsBytes",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUTU5cXdmZENxUDl6ZWcxV1JONmJTX1VLTW53b0dGRUVZN0RwWkM3ZVJYWWRxMnZIY1c2SHZuMEN4OC03NnVKcmYyRHJTY2ZLU3MxdUFhVWxXR3c4cUZIV2RhT01QdjFnNnl6MzkzMkZGbmxBWXJaTzVtREhRTE52c29ubjdxVGJ6Q002UWVDM3A1V3BvdVE?oc=5",
-    "d": "2026-12-22T18:09:34.000Z",
+    "t": "Year Ender 2026 – Top 5 Highest Mileage CNG Cars in India",
+    "s": "Times Bull",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SzdHOUVPY2t2QkI1bUx4b3dyM191Z2QwTnI0VVZMM1FNZTRDOW4zUGNxaFVZS1BDU2dEZzJ1ai1OMTktRVB0ZDkxM2JYclliZHotaFVvUkVrYkpKSWlzQ3FsSEtEckdC?oc=5",
+    "d": "2026-12-23T07:50:51.000Z",
     "n": 1,
     "o": [
-     "NewsBytes"
+     "Times Bull"
     ]
    },
    {
-    "t": "Beyond Car Listings: How Caryanams Is Bringing Transparency and Technology to India's Used-Car Market",
-    "s": "India's News.Net",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaC1EdEVWRXRNZDAzcmxHeXVNejNFZDJ2ZFc4dUdhcnM3SUh3UG8ySTUyNlJuenZrMnR2eVlNLUswaFNPUkpxdVNFMVRCQUt4bmtHVVJNaHU2NG5wODZ1bnItWndRVk80QzVOYlVtX2lObTNVeUdsSzZEYmZhS0hud0VpMnVVTjJLUkZRcklJUzhqRkszS3lMYWJobTJQdFZ2TThzY3hWQ0tjZjFfdGhMMDI1Vy1OakpLY19ob1VuOUlBdWdBczdaYnFlZXo4U0xCSnJ0OHZ4OA?oc=5",
-    "d": "2026-12-22T14:02:00.000Z",
+    "t": "Indian wedding cost 2026: Average budget hits ₹40.9 lakh, nearly a year's income",
+    "s": "The Economic Times",
+    "u": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPMDBxcDMxS1lkRF9kdFBvTXNkWGltbVhfRm55UElvU2hMdlFNT3JIY1lCdDRLZmZPT29TUW1vbVRpZ3kwUDQ1ZFZvbU1PVXRBUEhiS2lFbVZKS3E3MnNPSzlUNmV6N081Y3hmR0R0RHZScEVZNHBpN05kZVF2Wl9FRnRFekIxTXlUNHpiSTFvOWM5RXBOc09FTTFJR0VlUGRVbnJsS09uMUJrbGhNSGREWnpRVkR4WGdwaUsyZF9JYWpWQ2RaRkxGY1loOXI2VUZYMm9oMkgtZjk2R2NpSDhZTGNpTFJ2NWlTSndELU5kTUNPcFVvU3RyMUVDQXQ0UllwSXFwOHAyWURaQ05PYUxKUTNhYkF5RkdEVV85QU9mc2dLQUVmMWhpLXhWeUpBUzdKaVRxV3lnaGhhYUpm?oc=5",
+    "d": "2026-12-23T07:18:45.000Z",
     "n": 1,
     "o": [
-     "India's News.Net"
-    ]
-   },
-   {
-    "t": "Buying a Used Nissan or Datsun in India: Service, Value and What to Check",
-    "s": "Daily Excelsior",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXRnVDVCcDNLdHlkQmdrVVVJcTJZUjh4eU15VU42Z3ZNS3FaR2RFdFNYZ1dabmVOY05DblU4ajNTNnl3aXMxN3ZXR3RJQXg2UGh4ckdJVmUwMllLSVVuYTNjT2Nwa0pWZ2l0WU5MS1E4WkNDRzRLUkdqYTRfS0x2c2pQY29WSFUySnVvOVBEcUtuRXhnYWcyWXlpdl9tcWtBY0hNcGV30gGqAUFVX3lxTE5VYkNCRDVRTFJpZDlUcC1ZRjQ3VzJ6akJBdEI0dm5tc3RQVzdLNTg5N21jMDZxUDBZWjJ3V2RTN3d3NnRXTmlydm1UdjNMSmcySEljMzdLT1l3NWNHX3ZrUFFXbmsybzNELTd1eTN5YzZLQXhrdzRIQUxTVEFWSDBlbU5ZeEdzYjA3aGJWYXdqZU9vZmNSVkFLNTFaQlZhODZMeWtjdHdLTkZn?oc=5",
-    "d": "2026-12-22T12:25:39.000Z",
-    "n": 1,
-    "o": [
-     "Daily Excelsior"
+     "The Economic Times"
     ]
    }
   ],
   "bikes": [
+   {
+    "t": "Bajaj Pulsar NS125 Gets New TFT Display and Google Maps Features",
+    "s": "BikeJunction",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRUFxajdMejBqRlVpRUlIa2JaM3cyeGc0NnlYM3lHWDlNcXpYUmc2VXNxX2lValhNR1dIQ25OSW1JNW01dVpTZEtrdU45TlN0czZ5dFpsczRuUVdmQUVUUUtkSkNtaHE3Yy1GQU5LV2FQSW1jUEhWX2lrSXl4c1Z5NVJndGZBa1RTd1YwVm5vcG1mSEtn0gGUAUFVX3lxTFBFQXFqN0x6MGpGVWlFSUhrYlozdzJ4ZzQ2eVgzeUdYOU1xelhSZzZVc3FfaVVqWE1HV0hDbk5JbUk1bTV1WlNkS2t1TjlOU3RzNnl0WmxzNG5RV2ZBRVRRS2RKQ21ocTdjLUZBTktXYVBJbWNQSFZfaWtJeXhzVnk1Umd0ZkFrVFN3VjBWbm9wbWZIS2c?oc=5",
+    "d": "2026-12-23T09:34:49.000Z",
+    "n": 1,
+    "o": [
+     "BikeJunction"
+    ]
+   },
+   {
+    "t": "Top-Selling Yamaha Bikes And Scooters In November 2026: Should You Buy One?",
+    "s": "Times Now",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1p4a1NERnJXMDJocDRxWFBUMWV0bWgxMHlRcXZZQVpVdDN1X1h1TmFCV0FGY04tZmNpY3ZxUmpmSjZ6YThZREtRcDdXUHdBTFY2UFRGYkYtWVByZ29oMmNJdXR0U3RqRV8xSEZVX1NxaU1Ib2FGTUVocWZITU1fRmoyNzRscGRTZ3BoR1BZX2Z0MXJRVG94dGJhb3pEX3JwRmJSeWF5cDJJUmVrWjR6SlF6QXZOSGVjRVJTMmdxLTNkSFF5emZ5Rm5yc1ZoWkZJ0gHWAUFVX3lxTFBnOGh4Rno3ZTJCS2RXdkNZQkdZUjhVMzZPM2taelVfMFlEY3NobUhqN2lyRjNnRGxBS2pxRUZGS19aZkVaWFl2QnNwY1RnUjNuNEhjMmZTMDhfY3BwZWYzYUpnTk5zMm1hRjRqRU5EVm4tamxyYVNoR3czM2tlSHNjRzNvY1VZTWN6Z3p6am5XckF3MGF3bHhMcGQ4WXBHY0lWYTVPM09kTF8xUmY5VUxVZEVmOUQxQ3ZwMFNrUzA3eEFDNkpDVF8xZThnR2RZdXAzcEFWVlE?oc=5",
+    "d": "2026-12-23T07:30:00.000Z",
+    "n": 3,
+    "o": [
+     "Times Now",
+     "Dailyhunt",
+     "BikeJunction"
+    ]
+   },
+   {
+    "t": "TVS Reveals Premium Bike Expansion Plans - Apache, RR, RTX, Ronin & Norton",
+    "s": "Gaadiwaadi.com",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFNjbVNhZjRwVUhPaWhSQmxCOEpyZU1veUhRNVZzRk5uTUtpQ25MaG56R3RKVVZtVkNTbllvTU4xZC1BTFBXLS1XcVMwejZHZVlKQkU2NHpBTnBlTmV2RXBCRUZoRGlhVlNINl9sQ1g2WjFrUURhTWp1c1JRN1k2UmdOVjRaWU1KcnpFOERYNW5qTWtmcFHSAZYBQVVfeXFMTlhTY21TYWY0cFVIT2loUkJsQjhKcmVNb3lIUTVWc0ZObk1LaUNuTGhuekd0SlVWbVZDU25Zb01OMWQtQUxQVy0tV3FTMHo2R2VZSkJFNjR6QU5wZU5ldkVwQkVGaERpYVZTSDZfbENYNloxa1FEYU1qdXNSUTdZNlJnTlY0WllNSnJ6RThEWDVuak1rZnBR?oc=5",
+    "d": "2026-12-23T06:10:39.000Z",
+    "n": 1,
+    "o": [
+     "Gaadiwaadi.com"
+    ]
+   },
+   {
+    "t": "200-350cc Motorcycle Sales Nov 2026 – Ronin, Pulsar, KTM, Apache, Rebel, V Strom, Avenger, Xtreme",
+    "s": "RushLane",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQemV0UjBHUWRrbDQwVEhlVnhDVktmT2R3eEtPTmIyaXp6NzFlRURoc2czQ0JtLVhRX3RiLTNuY3BrZ1k1LW1wQ0FrQk1qSmtIWW9Nak96VkYyeTdtVjlZSGRsYzhxTXR1UE5SemU5R2pVVkJZTG82TkxBUjFRcDIxYUZLZXdlY1RpWk94S0VRdmxYSFJrSnliLWY0QWMyVGFXR3gtWHNkN0pRWVlBUjRXV1UzcXZySTIyeVRJR1JZYUh1QmhLS1HSAcYBQVVfeXFMUHpldFIwR1Fka2w0MFRIZVZ4Q1ZLZk9kd3hLT05iMml6ejcxZUVEaHNnM0NCbS1YUV90Yi0zbmNwa2dZNS1tcENBa0JNakprSFlvTWpPelZGMnk3bVY5WUhkbGM4cU10dVBOUnplOUdqVVZCWUxvNk5MQVIxUXAyMWFGS2V3ZWNUaVpPeEtFUXZsWEhSa0p5Yi1mNEFjMlRhV0d4LVhzZDdKUVlZQVI0V1dVM3F2ckkyMnlUSUdSWWFIdUJoS0tR?oc=5",
+    "d": "2026-12-23T06:07:05.000Z",
+    "n": 1,
+    "o": [
+     "RushLane"
+    ]
+   },
    {
     "t": "Suzuki Discontinues Popular Access 125 Variant",
     "s": "Udaipur Kiran",
@@ -146,68 +188,72 @@
     ]
    },
    {
-    "t": "This Motorcycle Company Became A Billion-Dollar Business Without Selling Bikes To Regular People",
-    "s": "Yahoo Finance",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkxnOHlWdjRCNHBiZmtGQkZ2VFdHVENSMFFqeWxNNWJuMXBUb1NZZFBSRzgzVXl2UDdwTEdmdUJPdHlKNlBZVzhYS3NDY3cyNkw4SHZCUWFqSWduQUczQVhzVHR2Sl9iVkt2ejFuV3F4UHVNZ09YQjBWQzZhTlFST0FwNDZPTUlySEVXb2dzQVI3blQwT3Z1aHJQaEJOT3JYTjNJLVZJQl8?oc=5",
-    "d": "2026-12-22T14:00:00.000Z",
-    "n": 1,
+    "t": "Honda Two-Wheeler Sales November 2026 – Activa Leads with 2.92 Lakh Units, CB 350 Sales Surge 167%",
+    "s": "Autopunditz",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeF9xbDR3N1NvYmxKdllHZHlRbjMzMWFGMVZUd0FxN3c3TENvamdxNjJGXzZ1WElDbVZsRGhnUWVwSnJLQzNlWmZPdy1UQTl6eFViLWpVU2lWdDJGTVhzZGVjUjNwdXhvYWZ3VkwyQ19ONlRwakFwb2U2aEZQTWFNQlZFeE1mTjgyNUlKUzhjY2NQTHl2c3JEM29Lb2syTXEwYzFyMi0xcFViazlwS0tVRGpFdUE5SUxKTUwyVnQtSEFNX2ltY2c?oc=5",
+    "d": "2026-12-22T11:21:02.000Z",
+    "n": 4,
     "o": [
-     "Yahoo Finance"
-    ]
-   },
-   {
-    "t": "Top 5 Best-Selling Royal Enfield Bikes In India: November 2026",
-    "s": "Dailyhunt",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbGt5aW9tTDhzaGVTUHoxbHR1cmw0Vk5ITzQybzllWkxuSF9wM3pUSV9qMkU3WDliZ1hWOG05TmV2TEhPdXJSVTlkX04zYWxleUN3U2d0REd2S2JsOE12MTBacEU3a2NoVGFRVU94Z1BTZmpLSHpnWmFsTHFNcGdkcnBEZU8zUWQ2Qy05SDUwa2lpZGIxYU1IR2F3dnRCZ1JqQV9VSU1UTm4zQjdSQ21RMWVnUTJqS1FjYjctMmxNcUhBUDFPT0E2UFk5eFZUbkJJTDhJVDdhZkFfMGRXMXNOQw?oc=5",
-    "d": "2026-12-22T11:40:53.000Z",
-    "n": 5,
-    "o": [
-     "Dailyhunt",
      "Autopunditz",
-     "Auto India Daily",
-     "BikeJunction"
-    ]
-   },
-   {
-    "t": "TVS Jupiter 110 and 125 family scooters cross 1 crore sales in India",
-    "s": "Autocar India",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUNaZmtmaXh5WXVYbU5tTlVZRGZyWFhabnR6TjhLdEY0am5sMF83aFFIcGJnak5UVTZXdVpUaGV4REVZQzNxcDQ3SVFVWDNuVHBNR2NBaWxCaEdjYkVfblpCNVZMQVhMenZ5b01ESjh0czR2SlBIbmZoakRvVjFBX002RExNbV91WTQ0NnU0NWdEMEpuT001eUtqSHVnb1VrNmpvWjdzTF9fTXhwSGd2bVU0RnI?oc=5",
-    "d": "2026-12-22T09:45:27.000Z",
-    "n": 1,
-    "o": [
-     "Autocar India"
-    ]
-   },
-   {
-    "t": "New Hero Electric Mopeds Design Patent Filed in India",
-    "s": "BikeAdvice",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmJ3ZFN3enlsTk5tM1VlWmp4TGFsSTVuX0NFYzAxRXdFcHlHTHNYMkJfek8yNHlKZ2o3enRNSXgwWi0zWW8yN0psSm9uNzN4YUJZYW9yTUJ1ZE5tVlhiS0c3NFhJWEtGckdIUU5JVXJzaVNEem56aklEbG9wZGFTdWd3?oc=5",
-    "d": "2026-12-22T07:32:42.000Z",
-    "n": 1,
-    "o": [
-     "BikeAdvice"
-    ]
-   },
-   {
-    "t": "350cc To 500cc Motorcycle Sales Nov 2026 – RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki",
-    "s": "RushLane",
-    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHprUDJhRWVocWJBeDdVVHdRNGNVMXl1aWowRFNBckxKOE9qcjU5bEhWR1lBblBsWnZ6MWJfWG8tejhBek5BcWYxbWV3a3h3djJqZ3JtZWJ6T2lrUkRqOXJ5QnJNSll0b3U1UE9NM1dRNllJVTRtWTRYYzB1YXhCamMtUGxVUjY3dmJfSlVlSC0tUE5nM2NPQkNINmrSAZwBQVVfeXFMUHh6a1AyYUVlaHFiQXg3VVR3UTRjVTF5dWlqMERTQXJMSjhPanI1OWxIVkdZQW5QbFp2ejFiX1hvLXo4QXpOQXFmMW1ld2t4d3YyamdybWViek9pa1JEajlyeUJyTUpZdG91NVBPTTNXUTZZSVU0bVk0WGMwdWF4QmpjLVBsVVI2N3ZiX0pVZUgtLVBOZzNjT0JDSDZq?oc=5",
-    "d": "2026-12-22T07:31:32.000Z",
-    "n": 1,
-    "o": [
-     "RushLane"
+     "BikeAdvice",
+     "Udaipur Kiran",
+     "Livemint"
     ]
    }
   ],
   "ev": [
    {
+    "t": "ElectricPe formally enters electric two-wheeler market with five scooter models starting at ₹40,000",
+    "s": "ET Auto",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUFdIVm9wMXU1RllFbWlmLVNYc2FrZ2c4REZGQl9FYWhmN2hjVF9qcHNLUzd3NnNrU0IyMFUwZnYwaG42NTdPS1ZtSkJKSmZxMWhYSldXY0VsT1ItdGpJNkJXQmRETHJPZVFFNTgxOWNUcXlIMEhiSmxEaVVUSE9XU3BJaWduZERqdHp6S2VJcmw2TWt1ak9yeE1xUElYZnZFaFljYUdZRFpyNFB1NGVveXR5Z3lUY1JGSGI1cXJBX3BoRW1fbWNWSzZ4MjNkbUdqOHZRRXhTODFIOFF0TlJtUlZBbF9FZVZiT0VJZkh0ZXFrNWZOb0ZtMlJ3TdIBgAJBVV95cUxOMlFfZXBQbnUzclNNSERaNDZmY0Q4OUhrLW1zRUhCa2xXR2dZRlV6LVJ3SmZqM3pERXJvbGw5c0o0ZTlEMlhGczdnQ0ROMzNWLUVkTTJ3YXZlVXVrbTk5Rm03aE1uWkJBOURkcFZFQlp1cHgxTFNLbkgyNERRaTlSQk1tZEJ0T1dTeDh3YUdiYnR2R2gzZExISldkSi1Sem4zR0JBUHpIZjhIRi03eHZPT3M4XzZGbUJXTXBDaHBWa3pEWFQ4d0RqUWFEZXJ3ZGVRUndTUXNBU0JYOEl1VDlndll2RkpIcmgxUjU2UDExci1lMHItOGZNS0pHYlNPaDF5?oc=5",
+    "d": "2026-12-23T13:30:06.000Z",
+    "n": 5,
+    "o": [
+     "ET Auto",
+     "BW Disrupt",
+     "MobiGyaan",
+     "BikeAdvice"
+    ]
+   },
+   {
+    "t": "What India's Growing Two-Wheeler Market Reveals About Changing Rider Priorities?",
+    "s": "Sangri Today",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVJWR09lWTVHakh0MC01dTVmVFJmdVZRYWlENWNMT0hvZVNrM0c4QnoySXNRdjhJdUw0TnJVT3VEblZEMlRBOEFpOFVSdGgxQlhzOXVidVpYTllDT3RqSVFXS1dhTFJwWEZfZnZuSHFYNk00T2F5S3llbkJVMjRYaWFHeXhxWVhyTjRucU9NQU5jSVlNeC1HMNIBngFBVV95cUxQSmwzXzc1NXEtbFBIRGdLQ2FmTG1VX1VLbHB3aW8zdmFZRXJzbEg3cV8tQlhnLVlPSWFjTDBmSERSb0pSQW5hRTJab3pqcW93dThaX2hDOTJwY2U5cjNZcUJULTlnb0FQMVM0LUVDdHQ1MXlaV3ZvRTB2bmNfcWZvWUYxajFvQVFxZGNueWNWUlhBNDZieWxnRjVyd3hJUQ?oc=5",
+    "d": "2026-12-23T13:15:07.000Z",
+    "n": 1,
+    "o": [
+     "Sangri Today"
+    ]
+   },
+   {
+    "t": "With 95% Growth in Ampere Sales, Greaves Electric Mobility Secures Two Honours at ETAuto EV Awards 2026",
+    "s": "Prittle Prattle News",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFNQVXFVOUdHc1hHTDUtaHNjUVR1Q0NRbXpSbmtFbVRUNDJCdEN5RldCdEV3ZXRVS01rdVJsU19TS002dWx6SnhHNVU5UlhJaHNyQU5hVVJNdEZHSVZCQzBsMFNxOWhRaW5IZnAtWklpaGRIZ0ViSG5LZnNpUl9FcU9pWGVIUXJZRnZlZ29RT182VkhOb3BNS29SUmw0WWtVSVAtS2d6dnFvRFd5MEpHam84LWVtdlVhbllBTTU2U2VZQQ?oc=5",
+    "d": "2026-12-23T11:32:18.000Z",
+    "n": 1,
+    "o": [
+     "Prittle Prattle News"
+    ]
+   },
+   {
     "t": "VinFast Kinet launches with 145km range, 90km/h speed and India launch plans",
     "s": "Gizmochina",
     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFVZZVJXTjNlaUdqODllYUo4ZTBNS05iS3dqY2xxVkRjZGsycG81Y1Nla3RzSXViMmF6OFE5cDRUdUlCQ0d6aU5JRnVOcm9IWVVqbHpTWG91TUQxcElHU1c2TElRczNHbEtXMUpTcnZ4WlBBVU5NOU5rMWg3Y3BMSDloajdhdw?oc=5",
-    "d": "2026-12-23T05:24:08.000Z",
+    "d": "2026-12-23T11:26:56.000Z",
     "n": 1,
     "o": [
      "Gizmochina"
+    ]
+   },
+   {
+    "t": "Studds Ninja Comet SV Helmet Launched",
+    "s": "BikeJunction",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXJuaVJXbFBiRFk4SUJGalBpaWd0QTFEVUwzZ0Qyd1Nla3E0ZTh4dFVIYk5xVEFtU01XWkR1Q1V3R2hiczMwZTA4ekZTRUVzZXg5RU1ZRTZUNnF6M0x4cTZmRTZrc2QxcExrUE1ZZThlaFJDR0JyX3pXQnZ3RF9ZbmFWM1BPX2x1ZGfSAY8BQVVfeXFMT0RESEdEQUh5QzJqMzdOdFJmMjh2QU5RYnJGenlOdTVVTVkwX2hiZE5nVWRFQXVxYXI1QWppWGNkM0U0MWdwTXJheHpFR0hyVE01U3NJVDF5eE1FQVAxMjNhczQzLVFteGJrdjhxYWFqMmVjQktLaV9uSFM2ZnlGd1c4ZTUtTmNqdGxjaExpeE0?oc=5",
+    "d": "2026-12-23T07:47:22.000Z",
+    "n": 2,
+    "o": [
+     "BikeJunction",
+     "CarAndBike"
     ]
    },
    {
@@ -219,50 +265,50 @@
     "o": [
      "Newz Daddy"
     ]
-   },
-   {
-    "t": "Ather Energys Electric Scooter Sales Surge",
-    "s": "Udaipur Kiran",
-    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwb2QxeTNkVlJWU0xuT0pyZEl1SVFwMF8xdVNMTER0ZUlQZzl2SDltUjZ4RDFXM1A1SHR2R3Y3VW5GSEtXakFsbjY4Z2lqcGw4VTRUNEZ6ZFNpX21iZG1PQVdZQlNXVjFsTzhZODRnTFRLREh5UjR3?oc=5",
-    "d": "2026-12-22T14:55:20.000Z",
-    "n": 2,
-    "o": [
-     "Udaipur Kiran",
-     "Autopunditz"
-    ]
-   },
-   {
-    "t": "Honda Activa 6G 2027 Launch Date, Expected Price, Specs",
-    "s": "MotorOctane",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YaC1YRWVCM1o2SXhhSmhhMzFNUHBZRHB0LUE4SDBHaEE2OVk2a0ZfV3cxaXplcEF2SklTbEhNT1ZiZTBtcUVGQ0d5Rzk1UEh4SXhDUFdYMA?oc=5",
-    "d": "2026-12-22T08:34:50.000Z",
-    "n": 1,
-    "o": [
-     "MotorOctane"
-    ]
-   },
-   {
-    "t": "TVS Jupiter: This ₹74,700 Scooter Sold Over 1.30 Lakh Units in Just One Month",
-    "s": "inkl",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONDBIaXF5aUdhTXFpVC1xWTl6R044cnJSRlFUeXUybE80ZXRSUTJvdHJKWFhXOEJLam94XzdXNll6RHc3bEhyU0tJX2c0dWM2RHFnYVhPM0xwaUdqM1kzYndNTm52eVFPY3hCQTVHZjZCZEFwS2pTTFRZak5zMmVhUldrNnhtZ3M0WHUxN05QSE8wZ1ZpTkpoYTU2dFdycXExRnpn?oc=5",
-    "d": "2026-12-22T08:30:00.000Z",
-    "n": 1,
-    "o": [
-     "inkl"
-    ]
-   },
-   {
-    "t": "Classic Legends Launches Nationwide Skill Development Centre For Technicians",
-    "s": "CarAndBike",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3liRVIyTDFvYWZQNFlLcXJoSU9tOTVLUnJSN1BIVGhrUWV0R0NoMVkyNmt3ZXUzcEx1ZTZLTl8xZlJtZ1F6OXJzcXp3WXJEQmFFZWZDdDBLU2tteDk5ZlBEYTJVT01PTFZkR3M2VUFqalZxeTlaRE45UndraG9WSU5jUXR0V1draXRYeDBycmhBV1hIaWNOQ0tGblZhSmhERWE5QVB4c0o1UFY3UFAwRWVibnh3VHfSAb8BQVVfeXFMTzdGajRaSEN1NFFZSmZkSXl5QjVabEVwenladEd2Q1VZS2VFNVVvUnNRREFNYWh1OXpZVEloR1UtZUhmcXI2cHdXdTcwN2NiOW1mZ09tQjJONGQ0WVd4ME01TEkxTGIwREJuZENVRWUtVW1HMlF1aFd3TDFJcm14SkFVRXNPXzIyQlh4OHNCdUQ4MjYtLTI4czVNZ0NoZjkyY0VranROc1ExNE5DazVGN2tsZHFPUGxnUmF0dktYNXc?oc=5",
-    "d": "2026-12-22T06:30:38.000Z",
-    "n": 1,
-    "o": [
-     "CarAndBike"
-    ]
    }
   ],
   "ins": [
+   {
+    "t": "IRDAI Fines Bajaj General Insurance ₹3 Crore: Reasons and Key Directions",
+    "s": "Adda247",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RTFRFSi03OGhMVXYtYjdiOHF3UDc1VHNTOVZQRTdHVHFQV2dmVXhtbUhpNDFPaGpoalE4LURER1Z1ZTVNWkVsUm1oYnBrd193WTUwQmlQMEJxMkJUSXRGdDNpTWx1b3ZySDFzM0xuYmdlbVdTa2J3dVVRTQ?oc=5",
+    "d": "2026-12-23T08:25:10.000Z",
+    "n": 2,
+    "o": [
+     "Adda247",
+     "Elets BFSI"
+    ]
+   },
+   {
+    "t": "Investigators Uncover Scheme Insuring Cars as Bikes in India",
+    "s": "ইন্স্যুরেন্স নিউজ বিডি",
+    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RSE9Nb0JMMTJJY01zTkRsbC1kMjh6Q29ZN3RqQ2YwOVZtWmYweWxsQV9fcW4tZlI3Mk5aVDJhT0ZmY2czTkNDb3dmTktQRFBUc1FGSDUzdHRpWEVKVkE?oc=5",
+    "d": "2026-12-23T07:57:01.000Z",
+    "n": 1,
+    "o": [
+     "ইন্স্যুরেন্স নিউজ বিডি"
+    ]
+   },
+   {
+    "t": "Bank of India FD rates revised: New 700-day Samriddhi FD offers up to 7.8%",
+    "s": "Business Standard",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUllqZmdfSjljMnAyQWlvcENORWhIMXh4b0djMHktU0lPX2xnZHJHdUNvWkZyQTFseGI5Y0RsYmV6ZGcxWkx2Ul9NdkFtcVp4dldYdUN2WjZSNEU0SDNJLUJQNnhfZ0RxbFY3bnRkcGctaDB0TFc4NVBTSkdhNzBQQmpKaWMtRzVtWjN0TFNSTE9fbzFhWENOTnBxVGVFVHpYV2NkQ0EtREV3WjdrZkNvQV9QZ3c5NURvWW1RRWl6QVV0TzdVdHkwbnQ1YWxyWENJbnBaeVNRUVhUV2VsMWhkSEVJX2Zld9IB6wFBVV95cUxPR1JuYVJZMkhoMXFlOGRUbTR6VlhsTTVrYURadnZ2VzlyNE1wUWF3aDA5QkgwUkM4ZnVJZEFoR1ZZMzRfY2o3WFU5OHFUZVFmZUwzNC1vWTNtZVpsSDRIMlNnQjdMYVhWRVkwSmJ0WW9tMnluQTFrMnV3RE1jSlM4V2tfYTRJTEJhWXQtRXhuRks5cFRvcXA1dWxNWGtBWnJId0RSM2VWQks1UTRNSERVSElHRHBiV0pBV2ctNVdjR2QwVVVJQWo1SlMxVHMzMURYOFQ0dldabDRQUUk2UE5CdEpaUHhHSmZIankw?oc=5",
+    "d": "2026-12-23T07:40:40.000Z",
+    "n": 1,
+    "o": [
+     "Business Standard"
+    ]
+   },
+   {
+    "t": "Bima Sugam may disrupt insurance distribution, but Policybazaar retains pricing edge",
+    "s": "bfsi.economictimes.indiatimes.com",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa180MTk0Sjlqai1wSUpxdlFyT005WEZTQjNuekU3eUc0YUstdU1SN1A0OHZ1MU44R0xIYnZoVzh6Y2tlN2RYRG50eEFiSlRMUU1JOVkxRzBWVzR2WlAxLVhVWVlsbkhVVU8yNkJ0SVBRbXhwZ2xDaHRfOEdZUUw1X0RyU3ZUSTNxazIzN1Jib0NTcVFFclcwVmNiQzg3NS0wS0NpR1JnVFpNSmd1cmxfZTROWEd0Y2s1NDdSOXBDMDk2MXVGS0c0MjRzbzN2SEhLQnlXb2ZDZ3gtMWZQ0gHiAUFVX3lxTE4wVlJpUnVTS3RRZWdKVTNORDV3YVF0aUp2dzRPdEIxYmNiY1FnV3F5R2wtWnpGcVJQWUl4MHM0MV9MYWNGdWRQQ213dmQ3LUdVMVlsS2VqYi1kdXhBWnlGVGVNTzZWLTBzNmU2TEowUmY0TnJIMnMzQzQ3eVVSMmtiQi0tdERXUmZlRTJqQkVBYnFjbkpkaTdpLUNOVzl2YkVmOGsybVFOOE8zQV9udFhESHFRanRXZW5KU2lsNEpOOHlKZjVvdlNzaGk5djdCaU1JZ3hYMWkxVEJpeGx1WlRjNmc?oc=5",
+    "d": "2026-12-23T04:30:00.000Z",
+    "n": 1,
+    "o": [
+     "bfsi.economictimes.indiatimes."
+    ]
+   },
    {
     "t": "Minimum Salary Changes Announced",
     "s": "Fragomen",
@@ -278,49 +324,10 @@
     "s": "Business Standard",
     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUZIT1p4QnlBM0V5NXh0Ukh3cDZNeUZwdFhuYnZaSnJtek56TXA4T3ZibEYwYlNDU25KODVTSHhoZFNGdDBWUE9IYTdaTkpscGNtRF94dWl6WlVELXUtWEhiTTFzX0NGQ3pkLUFXcWJ5bm5mVzNVVDJjN25FQ0xkWFBQcWZzZjlMYnJyS0Y3YUpnNmczTG9wUFVhUDg2dDF6UDkwT2M5TklrWjNiWWp0d09rMDFTa3RiN0tZZWVvNHM5NzhES1J6eVBTSkV5dlhoZm9jai1rTdIB3AFBVV95cUxPZTVVSlkzVEVldWpTcjhDbS00czNObk9tLXhJVkJKWEVXQkI5eEE2bl9UcVJzZEpIV052N1hNSVJZRng2VFdUVzBtWnhnZjlmY053enN3MHJaaEc5dm8tMWppRVpZLW9BZDZpQzhmRXFmVlFsVi12N1NIQ2YzZkJNcGljLW0xbVRRLXBuVllJSlRHM1dWTnZZbHUtdXJfLWtaWnZTOVNvRGNWZ3BHM3k1YXRpYjFZV25lT2lUUU5Ha0JVa2ZJRGVYVW5qcFJfMWhDdXByNFBvaFBMSnZ1?oc=5",
     "d": "2026-12-22T18:34:01.000Z",
-    "n": 1,
+    "n": 2,
     "o": [
-     "Business Standard"
-    ]
-   },
-   {
-    "t": "Service Tax: CENVAT credit on re-insurance service under motor third party pool is admissible, demand set aside - CESTAT Mumbai",
-    "s": "CAclubindia",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZUVGaVE5ZWptU2JxOVhZSF9MQlJscmd4M2JnV1QtMmxQdzl5WDJZaUtCR3NGWHRiZnpadUxXcnB5M3I0TGFic0VnWThoZW5QX0RSTHJtemEwT3NucXd1MnFtSi1LMW9BME5pcVZxbkxmMFA3b2hhc1E1cDN2U2Nzd3UtX2xOdkcxYW4tUk5vSUxkOVVBd0ozT3Nyb1BfZkc5amlQQnRjZXpiVzNWVk1LdEwzVUtYVWlzYkI5elJ0dG9pLWVLVUN1anRWT25XektSanV1VWpNMERkMkxlNHYxNDdZOHpPVGhucjI5OXNKYUlWSUtZZDZOZVZXb0VoR2lW?oc=5",
-    "d": "2026-12-22T16:27:00.000Z",
-    "n": 1,
-    "o": [
-     "CAclubindia"
-    ]
-   },
-   {
-    "t": "Is Car Insurance Mandatory in Pakistan? Laws and Penalties",
-    "s": "Pakwheels",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bEwzVml4eVdWdmNXSko5dEpiTHl0UTR5RWQyVVo3d2FNeW1IQkdFc2RzTlQxUU9OaW5YM2s2QUcwMHAyYVBTa2JPaXo4X2lkeTd2MENCWWdzUmxIMU1NNHpYODBmVFFUUG9hbUc0VDh3THFlUWJhczBn?oc=5",
-    "d": "2026-12-22T13:40:27.000Z",
-    "n": 1,
-    "o": [
-     "Pakwheels"
-    ]
-   },
-   {
-    "t": "Can foreigners and OCI cardholders protest in India? What the law says",
-    "s": "Business Standard",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3VETXd3WEd2dHdoNDFBQnNSazVlZHVRZHdYSXZmVlpLWWpDUXZmUE9reDlyNjgwMVotczFHUmsyTTEyRlhGTVNEbUE3UEtKc2x1OXRGY3RkeUhzczZHMzdHLUp0RU9OaDBlOUEwMUZXR1ZZNVc5OG5yakRtTnZGb2loMkVHVmp3Q01GenZSM2NxWUpzR0xBajRIMXBYYXp0YVIzeTRzdmlCZjdkdWx1cndVX3JWSXFxT0lQWVNkLU5RUUxxRkNveEVEWDh4bzDSAdQBQVVfeXFMTklEMlBVbjVsRHdsaHh5V2tkcVlWVUdlbjNMSk43d0lXTW93TU5QYW8zWEJ2b0FJR19JN2E0YVhOMjVnTjkyUjhSX01oSWlxcjF5ZXluUFltX1dnS1JZOWZEb3VlajRneVBfQ2ZVaWlNaVhyV3dqT1lCZ0lzc2gyVXN5SjlnV0JkelZVNHJIdm1SQlVURExxRWpraHJORFhCX1VaYjloT2ZBSlhiQmotQzN6MC1tU21lTTZZLWc5SDZZQnNTN2hmUmoyTlBjb3puQkF3UFQ?oc=5",
-    "d": "2026-12-22T11:40:53.000Z",
-    "n": 1,
-    "o": [
-     "Business Standard"
-    ]
-   },
-   {
-    "t": "Motor insurance in 2027: New rules, premium rates and claims explained",
-    "s": "Business Standard",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLTViclFRbEgyMXFkd3RPei1TRlhfd2RzeFc1ejRBbVRlOUxKUEdIWV9QYmhhT3pOQndoaDBKUzFna2pCOGtSVlRIQWhhQVRlTkVXQWt5cGhoVFhKaDlQV19yaHNtS2ZpNGJnS2JoYUlpbl9ySVZsSF93Q0hyTHVtUGhKRjFoQWNGbkVVVnNFYjNBVWxsUm5CWFJhZ2h4TjZvYllNc21IR0RjNzdUdmExel96aFV5LVo2TnlRVVBZTllZOFY0WnkzUlA4bEgyMWdrZFJXTHVjMWtVajVMRG1lU9IB5gFBVV95cUxPRVBMYVRoYm1EZ25uem1OSEluRWttZ2dxMzhscFd1LTZCSVA1TktPVU1TQmJSdE9TdWFCZFg4bzFQUWVDYTI3Ni1sNnpUdnJVLXNrM1pEbnJDanVIcHFONVZjR1lxUng0aktNZGhLWkx2ZmVnSlA2U3FXdDllSWFxRmlkWU5taHgtM1NDaEp0NmQycWdGVmprTEpMaFc0aWdNUTBOMm5maVgxNnpRMUlJRlUwcWtDa1UtX3dXMnBpQ1ljOUdUT2RoQ3RrMmtMVE5QZXlsN3U3Y2tkbTVpQ3YyekdMX0lnZw?oc=5",
-    "d": "2026-12-22T09:44:48.000Z",
-    "n": 1,
-    "o": [
-     "Business Standard"
+     "Business Standard",
+     "Elets BFSI"
     ]
    }
   ]
@@ -328,40 +335,49 @@
  "trending": {
   "launch": [
    {
+    "t": "Upcoming Jeep launches and debuts in India in 2027",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjlwSXFIXzRwZ2t4bkJ4bWVtdWlSTnVBalNYdjVnODY1NjBva2wyeHUwb0xIYmdvNjQ3dzdING9ZeWRKbTdaME5ya0xFQzJqVVIwMFhDdHNVeXpvaEdjTTdvMjJpRE0tY0JrdDFNM3BkdnEzcmFSdExFZUJjaUZJWTduWm9qUHJ2bkc2MzRNa2JzV0ZZc0RnMUN4c9IBoAFBVV95cUxPaUx6dUtFaDNXaUJ2bElWVmRLUnNBdTZneTE5T2NnZEhIRF9zWjNTQnpkRVhZRDNMbUhra21uYks0Z2RQSjZVUmZndE4yTkRpSWFZUEZmNmZ1T3RpZ3Nad3lOX1RYSnkyMU1sYnRadzlYeUpMU0I4enkyaXVramM1eTAxeW5YQ2lFYTNsalFZanBXS05fMERVMzg2V2RZNWNf?oc=5",
+    "d": "2026-12-23T06:18:50.000Z",
+    "n": 5,
+    "o": [
+     "Autocar India",
+     "Gaadiwaadi.com",
+     "Autopunditz",
+     "iamabiker.com"
+    ]
+   },
+   {
+    "t": "Mercedes-Benz GLE, GLS facelifts India launch on January 7",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEtEQkFtUFhaSzBLRjNVVzVUcksyRHdXQkt4cnRKUWUwd0pwREV0dDhRem5rblNhc24zVVdYdk9SYnMzenhTbExOamFjXzZaNzUxZjE2ZUh3RWhBQXhtQWZkcUNzV0NJZjNHT19CVDdwLXdOUHF5YVp1LXVuQm1mODl1MlE2d19Zbm0tOUZza09xc21vdHJKSDNhZDNrY2Z0ZkRIRtIBqgFBVV95cUxNWXUteU9KaGVwdWZCeTVVY1ozYldQQ19HUWpFWGxGTjdrejBpdUoxb3EtZ05fY2hENnl5eGFjaG1lbEp4UDRUSXVsNjRVNGNuRXpETlBObkdKdzRvOEUtc28waWpIR0hfdzZadTZRZXhobmtlYzZuV0R4ZlUxVDU4QlJYN3ZkZEU2cks5NFJRdXhDZ3Q3RExQVHRCQUFVcC1NSlFXel9TV1ljQQ?oc=5",
+    "d": "2026-12-23T06:31:13.000Z",
+    "n": 2,
+    "o": [
+     "Autocar India",
+     "evo India"
+    ]
+   },
+   {
     "t": "2027 Maruti Suzuki Fronx Facelift Spied Again - Top 5 Expected Changes",
     "s": "V3Cars",
     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjRCdEplYVl1NVNubThGTmJwMS16UFFGVWd4dDNBR2pldFRjSl96bE5lX0VjNlhxVzhYWlZySkpVXy1fd1Utc1hWNkFSQ0s5RmdBV1VlTmxPZHB1bzZZTnktekZwXzBaVGZQczM3M0d4em5LdXY4c2VtOXc0b2YzT3p6SU5XaTE0RUM0OHZYYk5CWEVJ?oc=5",
-    "d": "2026-12-22T20:41:38.000Z",
-    "n": 4,
+    "d": "2026-12-23T04:28:17.000Z",
+    "n": 2,
     "o": [
      "V3Cars",
-     "Gaadiwaadi.com",
-     "Autocar India",
      "CarLelo"
     ]
    },
    {
-    "t": "Upcoming BYD launches in India in 2027",
-    "s": "Autocar India",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkZkeXpZU0sxWExFNXlLUWhrbUJPbnlQRXJiblJZbFpfWnAyZHRqc3M0RG1wbkNTZ2dZWU4yaEhCNC1UZHRIU2NFSEd0UEo5Ym85RnEzTW1ObzJjYUZ0OUVnUWZyVDZyODhOcTVfbUFuNjhkRWQ0NDdvc3RNSUpMSkdvYmZEV1I3V0tTRjZxWnF6dWVTbWVUbEp30gGfAUFVX3lxTE1GQTRYVEhKVlFqZjctNEhlMXl0R0hLUUw4NnlVd0UyTXZOZXphOWxoT09tWS1rNWpOUGtNM3RlQzh0SWc2eXZhc3hBeWtKTkFzMThhUHpYQkVkZnhEVmdkOXU2UWdFWGRnNjRWbGRTSVZzSWJrS2o2SzdsdDlvMDJNUU9iTC00SHFfNVJfUTR6d3lpZVVHSjd1YV9BSmFhQQ?oc=5",
-    "d": "2026-12-22T07:23:02.000Z",
-    "n": 4,
-    "o": [
-     "Autocar India",
-     "Autopunditz",
-     "iamabiker.com",
-     "CarDekho"
-    ]
-   },
-   {
-    "t": "Upcoming Bikes in India 2027: Royal Enfield, Hero, Harley-Davidson and More",
-    "s": "Auto India Daily",
-    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wUldVV0pKQmduc3ZORzFTUTZaMjdPaGI0dHZZSkxHX3JjNE5kakdHeFhYNlEtU3dvTjlQd0xjSlB1cXVxV2cwWG90dGVDWGhEWTNCa05KS0ZZb1RBX2E5RV9weWtQV2cwZGI2ZFd6c3Z6cjg?oc=5",
-    "d": "2026-12-23T03:24:48.000Z",
+    "t": "Toyota Innova Hycross Limo Launched At Rs 19.99 Lakh: Fleet-oriented Variant Based On G Trim",
+    "s": "CarDekho",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcXYtUy1EMTNQNTZnR1E1X2JQU0Nnb2o1LTNyZm44WldMblE4TmRreUs3YjRKUjh4TFdUNTJpSTIyYWxnNm8ycEdIVXotSmxWOUdJUlpXZ05fVU81R05DdmJLTnh5bG1sUW9ZYkRjNGxWc0RBcjNEb0gtZXFOeS0xUTJyUFNSSkFmMHVFUGFybFhKN2YtT1RqRWJCWWhScVV1WEpUdDBxTVZPRldYMWJmSEozWHBBOUp5eEdKNWxFdkhsM1JpdEZNVDAxb1k0d0w0YjA40gHbAUFVX3lxTE1LalN0YWJUZXo0bi1CSi1ROEpLeHFiU2VqOVBrSjFuRGFSRkJQVUFGMlozY3dTdHVmeDNEOTN5QnpKOC1QaVotRk1fd0hIaTJVTzZTQUphbFlHeXJpV25HbzBadXVmb05yUGxucC1SLVo1NEJRcUpxcFVfODItNmZTRlpGRDJ5dkFuNG01TmRnLXJpbWh6RmdzWHJLTUV1dEstSHJkb1V2bjU0cndWc09Zc0tQRFlDNnhOSng4RFhaUUtDRExNeHRMbmJNOXg3TmRCMm9ka01QRF9zTQ?oc=5",
+    "d": "2026-12-22T11:19:00.000Z",
     "n": 2,
     "o": [
-     "Auto India Daily",
-     "BikeAdvice"
+     "CarDekho",
+     "Autocar India"
     ]
    },
    {
@@ -373,81 +389,84 @@
     "o": [
      "Udaipur Kiran"
     ]
-   },
-   {
-    "t": "Five New Cars Launching in India by 2027 Under ₹10 Lakh",
-    "s": "Udaipur Kiran",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkxnUC1IRnhuYlE1YldUY0c0R0MzenBpSUxZdjJoMkZMdkpCdmZWSlgxa3V1UXVvVXhyeFdaMWxfWkZSanRxRV81QjdWd05pTDFCSTU5WEd1djRQN0hFVWlfblVaRktzVWszcFNaWVNOUUF4UG9Ga1p5OHRXSzBKS3A3STM4SDJ6V2RQSkNkaDhldzg?oc=5",
-    "d": "2026-12-22T14:56:05.000Z",
-    "n": 1,
-    "o": [
-     "Udaipur Kiran"
-    ]
    }
   ],
   "cars": [
    {
-    "t": "Best-Selling Hybrid Cars in November 2026 – Hycross Leads, Hyryder Grows 35% as Market Declines 22%",
+    "t": "7 Cars Under Rs. 15 Lakh With Physical Buttons for AC and Volume Controls: Kiger, Brezza, XUV 3XO & More",
+    "s": "CarAndBike",
+    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcG5WZG4tY2N0cHdLaFFsVElXdHpGcloyZjFuRWFrS044UmxJY05sVmZUeGNqcHozbDlEMzNaSGxRejA4WG5SZkwzeThiVXRMSlJOcVhWZ3NiRjlNMjVuTU1nV1FZeGRaNmczRV9FN2lIRGh4TTBUZko3a0ZWVERBQUJSWkFLbWMtblhtWWE4cHpLaG5DaGF6SmxnRlN5NHBNOEMzUjd1Qm1QSGtyNXMzbF9pOTZKbFlpd1dMZmthemo1bUpjMHFFQ3JLcTFFM1BHZDNEV01KV0FIQdIB4gFBVV95cUxPOFI1TTk2SU9XUVlGVFBiajVzZVozS3dJdlpaY1pTMGxaR0I2aHFKTmRvR0k5ZlVHa3hHbjFlMVJVMGVpUVZiNXhzNW51NlNycTNPYmFiVXRPa2VKMGpWaVJHMzVGOW5COHpESTNuS1pjRXJSai00VUR6VE1GeGMtSWVaU2c0YWI5VEY1MkNQM3VGNE52cjBiMTFZUjhJcWYtaHVsYlEzQm1hcW14d1pLcjlOM1NLVHNrekJqcXZPTmlDUWJNX3VCUF9VWVNPXzdkWklSUE04andRS0R0U0JsTE9R?oc=5",
+    "d": "2026-12-23T11:47:19.000Z",
+    "n": 2,
+    "o": [
+     "CarAndBike",
+     "Autocar India"
+    ]
+   },
+   {
+    "t": "BYD India Sales Surge 227% in November 2026; Atto 3 and Sealion 7 Drive Growth",
     "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS3JqYlZvS1NibVlvZ25JWlVWQjVwVW05VHBnUjB5bnp3N1h0STdQczdkUktkY285WkpoSmdMeEdNNS1lSFY2TmVVSTVBc01CT01tQVBKQTBoem9mc0NNS0J2OXlsMVp3bkZ3MmlJLVUzZlJiZlpTakNQVjctNm1zZF9FS1U4SzN6b0NfeDJjdHZuSEhvODdoV3ZoTXl1MXpvWkJud21VRld0SGlrdzhLTUN3eG5xMS0wU3ZRUGdYZV9VYU1GNGc?oc=5",
-    "d": "2026-12-23T04:47:18.000Z",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjQ4b0R2YlRWU2J4M3pLX1RaQkE5UUZVa3N2MlNiQ1lZNHpKNUhzeGIzTXdoSnZEb2JHME45Y0tqMlVZUmVhdGJyV2xpM0NwUmttTVdURjJsd0RuSkQ5RGhmUUU1dTI4OGZnTHVxVXNFdkZ4VE9RMUJQUmZfVFV4TElsOGNDNW1INmxNLWRSZjdsYUtkTnk1V3dLdFJWWHowVGJ2TE91ZHhKN3dGZkE?oc=5",
+    "d": "2026-12-23T09:48:15.000Z",
     "n": 1,
     "o": [
      "Autopunditz"
     ]
    },
    {
-    "t": "From Electric SUVs To Affordable Cars: 15 Biggest Car And Bike Launches Of 2026 In India",
-    "s": "NDTV Profit",
-    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaEtxcXk4R21Eb3RueVY2R1NkUGhSYTdvRkFxVURUWXRrUjZ3LUtNV0hja2t2SkNJNXdqczBWMTZGc0JJX1dpeWpROU9fa0dsY1FBV19HenhVaUk0eG0zUWg5d1kyU3dMekUtQ2hBNVJZX3FUUVBVb25vUFdzX2hNeUpYUnJjS2RRWm4zR1BGZjRLT2dBWFNaY3VpTldCd0ZlNktNeE4xeGZ2V1VsSzFqd3h5YU1qNmFLeG13ai1ua1VWSjJadHJPWlR5LXfSAdQBQVVfeXFMT25HcF9GbVYyYktSTlRwY3dqNjZGWVNSSFpZeEVNcHJFWW1qYURhS05PanA1NGR5eWQzSEdtelAwT0ptRGVnaUpQQ1FucWxCaUlNTkV0NUxPRXFMazhsTjFrTFU1QWVBSm9pbm9EWXNSZzRvR004ZHQydWxsMGctdmhoSkFnZXVyQnJzZHQ0bHl4OVdXbENoTXNtZ2l4d1pOeXYzNldCWmlCdDZEbmlhb1JITVNjMGpXbVFvVi1vd2xTLS16RXBqZXFBVXBzZm41TkNPcUc?oc=5",
-    "d": "2026-12-23T04:21:01.000Z",
+    "t": "Kia Seltos accounts for 40 percent of brand’s 2026 sales so far",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNllWbnYyRUpRUjRtZFVvZElKUV8zTWMtQ2tjWUNmNHZjcWd0WDVwUFhNd1R5LU44WU91MmpZTlBVdnBYTkpINE5yM0wzWDBzRWFEajJBbnpuam5maG00bXNiMzNycmJOaXVCOGxmNHl0SWM4d3Z5cUxJYUlORU5lbHhTRHltQnZWdXpVY25IR1IwYUpEWjkyWElFbnc2U0VvaElBMdIBqgFBVV95cUxOTVI0YnYzQy1LUXZ3MDRUX3FUeG1PTDdBZ0hkRmhRWjFGejl5SWNWNXJmbTllX0lOT3c5dXlmSFIyUUJUSVh6RDZsUVlLRDI2Vkw1SmtEZnNfSXduRnZxMW40U0gtWDVJZGpfUTV2RGdnUl9tU0Y0eHVBMUp6OUhUX0Z4SFRqejB3YnNkUkRzVEN1bzByUU03Y3p1SWFDNlNyTldZYnV1SW1NZw?oc=5",
+    "d": "2026-12-23T08:44:46.000Z",
     "n": 1,
     "o": [
-     "NDTV Profit"
+     "Autocar India"
     ]
    },
    {
-    "t": "Top 10 Best-Selling Car Brands in India (FY26 Data)",
-    "s": "TechnoSports Media Group",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tVHFsTHFZODZWOTVfS2RqWEZURGZxTWQxM2VVbmNzbjFEVWt4MVFZb0M0VUNsR3NxTnhvcDBkeWZpYUN3LVRYaUpDT3cyaTBScklMSlhGZnBBZ1g4N2FXNWlOU1pjYTFkY0RMb25sTXFmOVJIT1h3dA?oc=5",
-    "d": "2026-12-22T20:51:30.000Z",
+    "t": "Why Car Depreciation Deserves Greater Attention in India's Car Ownership Debate",
+    "s": "DT Next",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWUyMi1oV2ZLNVlCQjc2bkhXRFJkMTdTNFdURkFiWkVsdnBmYlYxQTRGSFQxQzVYVmlPVkxBMXh2VDFxa01oV01JWXZNNUNxR09ONjZtRGhaVlgtZWVmNDBYSVFQZGVFVExCekpWb2NmY2VmSGYxd2JUQUZxLW1oRWtadVlzTFRyS1JzMG8tN0pwNDQ0ZGJkYWh0RjFGdmxzVURScVJrUTlJRzVyeXdZanloa2rSAcIBQVVfeXFMTy1fY2ktQzNqRWtieXlMckpqU2pZZ2FSeWNDamV1QzJEdDZQR3haS3B1NkFiLW05NDVrUVBJaUZPWkpJbzBTZXVuUmc2TkZBYVEzbzUzLS1nbzM3TFFyNTY2RXZNTk9CLVFGTHlYVlBCRXBEVDhPZ3ZuUEVEZEdEZXowYk9teGUtYUhpM3VxbHh5N1ZFSEhFT3hfdGVHdnRESVJpWll2aWxKS0tIbUtMdGhYRmJ5VWZtX2t0ZV9lN0lMUVE?oc=5",
+    "d": "2026-12-23T08:13:57.000Z",
     "n": 1,
     "o": [
-     "TechnoSports Media Group"
+     "DT Next"
     ]
    },
    {
-    "t": "Honda launches Alpha EV in India at ₹18.99 lakh",
-    "s": "NewsBytes",
-    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUTU5cXdmZENxUDl6ZWcxV1JONmJTX1VLTW53b0dGRUVZN0RwWkM3ZVJYWWRxMnZIY1c2SHZuMEN4OC03NnVKcmYyRHJTY2ZLU3MxdUFhVWxXR3c4cUZIV2RhT01QdjFnNnl6MzkzMkZGbmxBWXJaTzVtREhRTE52c29ubjdxVGJ6Q002UWVDM3A1V3BvdVE?oc=5",
-    "d": "2026-12-22T18:09:34.000Z",
+    "t": "Year Ender 2026 – Top 5 Highest Mileage CNG Cars in India",
+    "s": "Times Bull",
+    "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90SzdHOUVPY2t2QkI1bUx4b3dyM191Z2QwTnI0VVZMM1FNZTRDOW4zUGNxaFVZS1BDU2dEZzJ1ai1OMTktRVB0ZDkxM2JYclliZHotaFVvUkVrYkpKSWlzQ3FsSEtEckdC?oc=5",
+    "d": "2026-12-23T07:50:51.000Z",
     "n": 1,
     "o": [
-     "NewsBytes"
-    ]
-   },
-   {
-    "t": "Beyond Car Listings: How Caryanams Is Bringing Transparency and Technology to India's Used-Car Market",
-    "s": "India's News.Net",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaC1EdEVWRXRNZDAzcmxHeXVNejNFZDJ2ZFc4dUdhcnM3SUh3UG8ySTUyNlJuenZrMnR2eVlNLUswaFNPUkpxdVNFMVRCQUt4bmtHVVJNaHU2NG5wODZ1bnItWndRVk80QzVOYlVtX2lObTNVeUdsSzZEYmZhS0hud0VpMnVVTjJLUkZRcklJUzhqRkszS3lMYWJobTJQdFZ2TThzY3hWQ0tjZjFfdGhMMDI1Vy1OakpLY19ob1VuOUlBdWdBczdaYnFlZXo4U0xCSnJ0OHZ4OA?oc=5",
-    "d": "2026-12-22T14:02:00.000Z",
-    "n": 1,
-    "o": [
-     "India's News.Net"
+     "Times Bull"
     ]
    }
   ],
   "bikes": [
    {
-    "t": "Top 5 Best-Selling Royal Enfield Bikes In India: November 2026",
-    "s": "Dailyhunt",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbGt5aW9tTDhzaGVTUHoxbHR1cmw0Vk5ITzQybzllWkxuSF9wM3pUSV9qMkU3WDliZ1hWOG05TmV2TEhPdXJSVTlkX04zYWxleUN3U2d0REd2S2JsOE12MTBacEU3a2NoVGFRVU94Z1BTZmpLSHpnWmFsTHFNcGdkcnBEZU8zUWQ2Qy05SDUwa2lpZGIxYU1IR2F3dnRCZ1JqQV9VSU1UTm4zQjdSQ21RMWVnUTJqS1FjYjctMmxNcUhBUDFPT0E2UFk5eFZUbkJJTDhJVDdhZkFfMGRXMXNOQw?oc=5",
-    "d": "2026-12-22T11:40:53.000Z",
-    "n": 5,
+    "t": "Honda Two-Wheeler Sales November 2026 – Activa Leads with 2.92 Lakh Units, CB 350 Sales Surge 167%",
+    "s": "Autopunditz",
+    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeF9xbDR3N1NvYmxKdllHZHlRbjMzMWFGMVZUd0FxN3c3TENvamdxNjJGXzZ1WElDbVZsRGhnUWVwSnJLQzNlWmZPdy1UQTl6eFViLWpVU2lWdDJGTVhzZGVjUjNwdXhvYWZ3VkwyQ19ONlRwakFwb2U2aEZQTWFNQlZFeE1mTjgyNUlKUzhjY2NQTHl2c3JEM29Lb2syTXEwYzFyMi0xcFViazlwS0tVRGpFdUE5SUxKTUwyVnQtSEFNX2ltY2c?oc=5",
+    "d": "2026-12-22T11:21:02.000Z",
+    "n": 4,
     "o": [
-     "Dailyhunt",
      "Autopunditz",
-     "Auto India Daily",
+     "BikeAdvice",
+     "Udaipur Kiran",
+     "Livemint"
+    ]
+   },
+   {
+    "t": "Top-Selling Yamaha Bikes And Scooters In November 2026: Should You Buy One?",
+    "s": "Times Now",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1p4a1NERnJXMDJocDRxWFBUMWV0bWgxMHlRcXZZQVpVdDN1X1h1TmFCV0FGY04tZmNpY3ZxUmpmSjZ6YThZREtRcDdXUHdBTFY2UFRGYkYtWVByZ29oMmNJdXR0U3RqRV8xSEZVX1NxaU1Ib2FGTUVocWZITU1fRmoyNzRscGRTZ3BoR1BZX2Z0MXJRVG94dGJhb3pEX3JwRmJSeWF5cDJJUmVrWjR6SlF6QXZOSGVjRVJTMmdxLTNkSFF5emZ5Rm5yc1ZoWkZJ0gHWAUFVX3lxTFBnOGh4Rno3ZTJCS2RXdkNZQkdZUjhVMzZPM2taelVfMFlEY3NobUhqN2lyRjNnRGxBS2pxRUZGS19aZkVaWFl2QnNwY1RnUjNuNEhjMmZTMDhfY3BwZWYzYUpnTk5zMm1hRjRqRU5EVm4tamxyYVNoR3czM2tlSHNjRzNvY1VZTWN6Z3p6am5XckF3MGF3bHhMcGQ4WXBHY0lWYTVPM09kTF8xUmY5VUxVZEVmOUQxQ3ZwMFNrUzA3eEFDNkpDVF8xZThnR2RZdXAzcEFWVlE?oc=5",
+    "d": "2026-12-23T07:30:00.000Z",
+    "n": 3,
+    "o": [
+     "Times Now",
+     "Dailyhunt",
      "BikeJunction"
     ]
    },
@@ -463,98 +482,92 @@
     ]
    },
    {
-    "t": "This Motorcycle Company Became A Billion-Dollar Business Without Selling Bikes To Regular People",
-    "s": "Yahoo Finance",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkxnOHlWdjRCNHBiZmtGQkZ2VFdHVENSMFFqeWxNNWJuMXBUb1NZZFBSRzgzVXl2UDdwTEdmdUJPdHlKNlBZVzhYS3NDY3cyNkw4SHZCUWFqSWduQUczQVhzVHR2Sl9iVkt2ejFuV3F4UHVNZ09YQjBWQzZhTlFST0FwNDZPTUlySEVXb2dzQVI3blQwT3Z1aHJQaEJOT3JYTjNJLVZJQl8?oc=5",
-    "d": "2026-12-22T14:00:00.000Z",
+    "t": "Bajaj Pulsar NS125 Gets New TFT Display and Google Maps Features",
+    "s": "BikeJunction",
+    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRUFxajdMejBqRlVpRUlIa2JaM3cyeGc0NnlYM3lHWDlNcXpYUmc2VXNxX2lValhNR1dIQ25OSW1JNW01dVpTZEtrdU45TlN0czZ5dFpsczRuUVdmQUVUUUtkSkNtaHE3Yy1GQU5LV2FQSW1jUEhWX2lrSXl4c1Z5NVJndGZBa1RTd1YwVm5vcG1mSEtn0gGUAUFVX3lxTFBFQXFqN0x6MGpGVWlFSUhrYlozdzJ4ZzQ2eVgzeUdYOU1xelhSZzZVc3FfaVVqWE1HV0hDbk5JbUk1bTV1WlNkS2t1TjlOU3RzNnl0WmxzNG5RV2ZBRVRRS2RKQ21ocTdjLUZBTktXYVBJbWNQSFZfaWtJeXhzVnk1Umd0ZkFrVFN3VjBWbm9wbWZIS2c?oc=5",
+    "d": "2026-12-23T09:34:49.000Z",
     "n": 1,
     "o": [
-     "Yahoo Finance"
+     "BikeJunction"
     ]
    },
    {
-    "t": "TVS Jupiter 110 and 125 family scooters cross 1 crore sales in India",
-    "s": "Autocar India",
-    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUNaZmtmaXh5WXVYbU5tTlVZRGZyWFhabnR6TjhLdEY0am5sMF83aFFIcGJnak5UVTZXdVpUaGV4REVZQzNxcDQ3SVFVWDNuVHBNR2NBaWxCaEdjYkVfblpCNVZMQVhMenZ5b01ESjh0czR2SlBIbmZoakRvVjFBX002RExNbV91WTQ0NnU0NWdEMEpuT001eUtqSHVnb1VrNmpvWjdzTF9fTXhwSGd2bVU0RnI?oc=5",
-    "d": "2026-12-22T09:45:27.000Z",
+    "t": "TVS Reveals Premium Bike Expansion Plans - Apache, RR, RTX, Ronin & Norton",
+    "s": "Gaadiwaadi.com",
+    "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFNjbVNhZjRwVUhPaWhSQmxCOEpyZU1veUhRNVZzRk5uTUtpQ25MaG56R3RKVVZtVkNTbllvTU4xZC1BTFBXLS1XcVMwejZHZVlKQkU2NHpBTnBlTmV2RXBCRUZoRGlhVlNINl9sQ1g2WjFrUURhTWp1c1JRN1k2UmdOVjRaWU1KcnpFOERYNW5qTWtmcFHSAZYBQVVfeXFMTlhTY21TYWY0cFVIT2loUkJsQjhKcmVNb3lIUTVWc0ZObk1LaUNuTGhuekd0SlVWbVZDU25Zb01OMWQtQUxQVy0tV3FTMHo2R2VZSkJFNjR6QU5wZU5ldkVwQkVGaERpYVZTSDZfbENYNloxa1FEYU1qdXNSUTdZNlJnTlY0WllNSnJ6RThEWDVuak1rZnBR?oc=5",
+    "d": "2026-12-23T06:10:39.000Z",
     "n": 1,
     "o": [
-     "Autocar India"
-    ]
-   },
-   {
-    "t": "New Hero Electric Mopeds Design Patent Filed in India",
-    "s": "BikeAdvice",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVmJ3ZFN3enlsTk5tM1VlWmp4TGFsSTVuX0NFYzAxRXdFcHlHTHNYMkJfek8yNHlKZ2o3enRNSXgwWi0zWW8yN0psSm9uNzN4YUJZYW9yTUJ1ZE5tVlhiS0c3NFhJWEtGckdIUU5JVXJzaVNEem56aklEbG9wZGFTdWd3?oc=5",
-    "d": "2026-12-22T07:32:42.000Z",
-    "n": 1,
-    "o": [
-     "BikeAdvice"
+     "Gaadiwaadi.com"
     ]
    }
   ],
   "ev": [
    {
-    "t": "Ather Energys Electric Scooter Sales Surge",
-    "s": "Udaipur Kiran",
-    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwb2QxeTNkVlJWU0xuT0pyZEl1SVFwMF8xdVNMTER0ZUlQZzl2SDltUjZ4RDFXM1A1SHR2R3Y3VW5GSEtXakFsbjY4Z2lqcGw4VTRUNEZ6ZFNpX21iZG1PQVdZQlNXVjFsTzhZODRnTFRLREh5UjR3?oc=5",
-    "d": "2026-12-22T14:55:20.000Z",
+    "t": "ElectricPe formally enters electric two-wheeler market with five scooter models starting at ₹40,000",
+    "s": "ET Auto",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUFdIVm9wMXU1RllFbWlmLVNYc2FrZ2c4REZGQl9FYWhmN2hjVF9qcHNLUzd3NnNrU0IyMFUwZnYwaG42NTdPS1ZtSkJKSmZxMWhYSldXY0VsT1ItdGpJNkJXQmRETHJPZVFFNTgxOWNUcXlIMEhiSmxEaVVUSE9XU3BJaWduZERqdHp6S2VJcmw2TWt1ak9yeE1xUElYZnZFaFljYUdZRFpyNFB1NGVveXR5Z3lUY1JGSGI1cXJBX3BoRW1fbWNWSzZ4MjNkbUdqOHZRRXhTODFIOFF0TlJtUlZBbF9FZVZiT0VJZkh0ZXFrNWZOb0ZtMlJ3TdIBgAJBVV95cUxOMlFfZXBQbnUzclNNSERaNDZmY0Q4OUhrLW1zRUhCa2xXR2dZRlV6LVJ3SmZqM3pERXJvbGw5c0o0ZTlEMlhGczdnQ0ROMzNWLUVkTTJ3YXZlVXVrbTk5Rm03aE1uWkJBOURkcFZFQlp1cHgxTFNLbkgyNERRaTlSQk1tZEJ0T1dTeDh3YUdiYnR2R2gzZExISldkSi1Sem4zR0JBUHpIZjhIRi03eHZPT3M4XzZGbUJXTXBDaHBWa3pEWFQ4d0RqUWFEZXJ3ZGVRUndTUXNBU0JYOEl1VDlndll2RkpIcmgxUjU2UDExci1lMHItOGZNS0pHYlNPaDF5?oc=5",
+    "d": "2026-12-23T13:30:06.000Z",
+    "n": 5,
+    "o": [
+     "ET Auto",
+     "BW Disrupt",
+     "MobiGyaan",
+     "BikeAdvice"
+    ]
+   },
+   {
+    "t": "Studds Ninja Comet SV Helmet Launched",
+    "s": "BikeJunction",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXJuaVJXbFBiRFk4SUJGalBpaWd0QTFEVUwzZ0Qyd1Nla3E0ZTh4dFVIYk5xVEFtU01XWkR1Q1V3R2hiczMwZTA4ekZTRUVzZXg5RU1ZRTZUNnF6M0x4cTZmRTZrc2QxcExrUE1ZZThlaFJDR0JyX3pXQnZ3RF9ZbmFWM1BPX2x1ZGfSAY8BQVVfeXFMT0RESEdEQUh5QzJqMzdOdFJmMjh2QU5RYnJGenlOdTVVTVkwX2hiZE5nVWRFQXVxYXI1QWppWGNkM0U0MWdwTXJheHpFR0hyVE01U3NJVDF5eE1FQVAxMjNhczQzLVFteGJrdjhxYWFqMmVjQktLaV9uSFM2ZnlGd1c4ZTUtTmNqdGxjaExpeE0?oc=5",
+    "d": "2026-12-23T07:47:22.000Z",
     "n": 2,
     "o": [
-     "Udaipur Kiran",
-     "Autopunditz"
+     "BikeJunction",
+     "CarAndBike"
+    ]
+   },
+   {
+    "t": "What India's Growing Two-Wheeler Market Reveals About Changing Rider Priorities?",
+    "s": "Sangri Today",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVJWR09lWTVHakh0MC01dTVmVFJmdVZRYWlENWNMT0hvZVNrM0c4QnoySXNRdjhJdUw0TnJVT3VEblZEMlRBOEFpOFVSdGgxQlhzOXVidVpYTllDT3RqSVFXS1dhTFJwWEZfZnZuSHFYNk00T2F5S3llbkJVMjRYaWFHeXhxWVhyTjRucU9NQU5jSVlNeC1HMNIBngFBVV95cUxQSmwzXzc1NXEtbFBIRGdLQ2FmTG1VX1VLbHB3aW8zdmFZRXJzbEg3cV8tQlhnLVlPSWFjTDBmSERSb0pSQW5hRTJab3pqcW93dThaX2hDOTJwY2U5cjNZcUJULTlnb0FQMVM0LUVDdHQ1MXlaV3ZvRTB2bmNfcWZvWUYxajFvQVFxZGNueWNWUlhBNDZieWxnRjVyd3hJUQ?oc=5",
+    "d": "2026-12-23T13:15:07.000Z",
+    "n": 1,
+    "o": [
+     "Sangri Today"
+    ]
+   },
+   {
+    "t": "With 95% Growth in Ampere Sales, Greaves Electric Mobility Secures Two Honours at ETAuto EV Awards 2026",
+    "s": "Prittle Prattle News",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFNQVXFVOUdHc1hHTDUtaHNjUVR1Q0NRbXpSbmtFbVRUNDJCdEN5RldCdEV3ZXRVS01rdVJsU19TS002dWx6SnhHNVU5UlhJaHNyQU5hVVJNdEZHSVZCQzBsMFNxOWhRaW5IZnAtWklpaGRIZ0ViSG5LZnNpUl9FcU9pWGVIUXJZRnZlZ29RT182VkhOb3BNS29SUmw0WWtVSVAtS2d6dnFvRFd5MEpHam84LWVtdlVhbllBTTU2U2VZQQ?oc=5",
+    "d": "2026-12-23T11:32:18.000Z",
+    "n": 1,
+    "o": [
+     "Prittle Prattle News"
     ]
    },
    {
     "t": "VinFast Kinet launches with 145km range, 90km/h speed and India launch plans",
     "s": "Gizmochina",
     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMFVZZVJXTjNlaUdqODllYUo4ZTBNS05iS3dqY2xxVkRjZGsycG81Y1Nla3RzSXViMmF6OFE5cDRUdUlCQ0d6aU5JRnVOcm9IWVVqbHpTWG91TUQxcElHU1c2TElRczNHbEtXMUpTcnZ4WlBBVU5NOU5rMWg3Y3BMSDloajdhdw?oc=5",
-    "d": "2026-12-23T05:24:08.000Z",
+    "d": "2026-12-23T11:26:56.000Z",
     "n": 1,
     "o": [
      "Gizmochina"
-    ]
-   },
-   {
-    "t": "Ather Konarc Brings A Claimed 200 Km Range To Ahmedabad - Newz Daddy",
-    "s": "Newz Daddy",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2xidjVGcjBDV0lVUTgyaWpDLW1xVHRTalNVcWlxUWZWdUpPaXc4dkdIWHFWNmp4cTJtR3hLcXdPcHp3MzhFWDFHeXN3VlI5UjNqWWFkd0dIX1ZGM3cwZmt4X2dBYlZqd0lkZ1lJamxLQldrdnh6amhIOWNVdDBSdldMWmFhU09QbmfSAZIBQVVfeXFMT1RfQjZWS3dVWDQxb1ZvelhxUWNWM0UydVQ4QVEwMHRuZnQzVDg2OWxXYmhmTHE0ZXZ1MGFQR0tWLXgtM2UyQUVnQ1l6blZFMHM2a2FwTkFLOGZQOG9SWEowYmw1cTdXLXR5MGI5OVlFdzZHZHNOOVh6blBuWFBobHJOZExpUFpmWktOR1RpanVWYlE?oc=5",
-    "d": "2026-12-22T16:41:17.000Z",
-    "n": 1,
-    "o": [
-     "Newz Daddy"
-    ]
-   },
-   {
-    "t": "Honda Activa 6G 2027 Launch Date, Expected Price, Specs",
-    "s": "MotorOctane",
-    "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YaC1YRWVCM1o2SXhhSmhhMzFNUHBZRHB0LUE4SDBHaEE2OVk2a0ZfV3cxaXplcEF2SklTbEhNT1ZiZTBtcUVGQ0d5Rzk1UEh4SXhDUFdYMA?oc=5",
-    "d": "2026-12-22T08:34:50.000Z",
-    "n": 1,
-    "o": [
-     "MotorOctane"
-    ]
-   },
-   {
-    "t": "TVS Jupiter: This ₹74,700 Scooter Sold Over 1.30 Lakh Units in Just One Month",
-    "s": "inkl",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONDBIaXF5aUdhTXFpVC1xWTl6R044cnJSRlFUeXUybE80ZXRSUTJvdHJKWFhXOEJLam94XzdXNll6RHc3bEhyU0tJX2c0dWM2RHFnYVhPM0xwaUdqM1kzYndNTm52eVFPY3hCQTVHZjZCZEFwS2pTTFRZak5zMmVhUldrNnhtZ3M0WHUxN05QSE8wZ1ZpTkpoYTU2dFdycXExRnpn?oc=5",
-    "d": "2026-12-22T08:30:00.000Z",
-    "n": 1,
-    "o": [
-     "inkl"
     ]
    }
   ],
   "ins": [
    {
-    "t": "Minimum Salary Changes Announced",
-    "s": "Fragomen",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
-    "d": "2026-12-23T01:35:04.000Z",
-    "n": 1,
+    "t": "IRDAI Fines Bajaj General Insurance ₹3 Crore: Reasons and Key Directions",
+    "s": "Adda247",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RTFRFSi03OGhMVXYtYjdiOHF3UDc1VHNTOVZQRTdHVHFQV2dmVXhtbUhpNDFPaGpoalE4LURER1Z1ZTVNWkVsUm1oYnBrd193WTUwQmlQMEJxMkJUSXRGdDNpTWx1b3ZySDFzM0xuYmdlbVdTa2J3dVVRTQ?oc=5",
+    "d": "2026-12-23T08:25:10.000Z",
+    "n": 2,
     "o": [
-     "Fragomen"
+     "Adda247",
+     "Elets BFSI"
     ]
    },
    {
@@ -562,39 +575,40 @@
     "s": "Business Standard",
     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUZIT1p4QnlBM0V5NXh0Ukh3cDZNeUZwdFhuYnZaSnJtek56TXA4T3ZibEYwYlNDU25KODVTSHhoZFNGdDBWUE9IYTdaTkpscGNtRF94dWl6WlVELXUtWEhiTTFzX0NGQ3pkLUFXcWJ5bm5mVzNVVDJjN25FQ0xkWFBQcWZzZjlMYnJyS0Y3YUpnNmczTG9wUFVhUDg2dDF6UDkwT2M5TklrWjNiWWp0d09rMDFTa3RiN0tZZWVvNHM5NzhES1J6eVBTSkV5dlhoZm9jai1rTdIB3AFBVV95cUxPZTVVSlkzVEVldWpTcjhDbS00czNObk9tLXhJVkJKWEVXQkI5eEE2bl9UcVJzZEpIV052N1hNSVJZRng2VFdUVzBtWnhnZjlmY053enN3MHJaaEc5dm8tMWppRVpZLW9BZDZpQzhmRXFmVlFsVi12N1NIQ2YzZkJNcGljLW0xbVRRLXBuVllJSlRHM1dWTnZZbHUtdXJfLWtaWnZTOVNvRGNWZ3BHM3k1YXRpYjFZV25lT2lUUU5Ha0JVa2ZJRGVYVW5qcFJfMWhDdXByNFBvaFBMSnZ1?oc=5",
     "d": "2026-12-22T18:34:01.000Z",
-    "n": 1,
+    "n": 2,
     "o": [
-     "Business Standard"
+     "Business Standard",
+     "Elets BFSI"
     ]
    },
    {
-    "t": "Service Tax: CENVAT credit on re-insurance service under motor third party pool is admissible, demand set aside - CESTAT Mumbai",
-    "s": "CAclubindia",
-    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOZUVGaVE5ZWptU2JxOVhZSF9MQlJscmd4M2JnV1QtMmxQdzl5WDJZaUtCR3NGWHRiZnpadUxXcnB5M3I0TGFic0VnWThoZW5QX0RSTHJtemEwT3NucXd1MnFtSi1LMW9BME5pcVZxbkxmMFA3b2hhc1E1cDN2U2Nzd3UtX2xOdkcxYW4tUk5vSUxkOVVBd0ozT3Nyb1BfZkc5amlQQnRjZXpiVzNWVk1LdEwzVUtYVWlzYkI5elJ0dG9pLWVLVUN1anRWT25XektSanV1VWpNMERkMkxlNHYxNDdZOHpPVGhucjI5OXNKYUlWSUtZZDZOZVZXb0VoR2lW?oc=5",
-    "d": "2026-12-22T16:27:00.000Z",
+    "t": "Investigators Uncover Scheme Insuring Cars as Bikes in India",
+    "s": "ইন্স্যুরেন্স নিউজ বিডি",
+    "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RSE9Nb0JMMTJJY01zTkRsbC1kMjh6Q29ZN3RqQ2YwOVZtWmYweWxsQV9fcW4tZlI3Mk5aVDJhT0ZmY2czTkNDb3dmTktQRFBUc1FGSDUzdHRpWEVKVkE?oc=5",
+    "d": "2026-12-23T07:57:01.000Z",
     "n": 1,
     "o": [
-     "CAclubindia"
+     "ইন্স্যুরেন্স নিউজ বিডি"
     ]
    },
    {
-    "t": "Is Car Insurance Mandatory in Pakistan? Laws and Penalties",
-    "s": "Pakwheels",
-    "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96bEwzVml4eVdWdmNXSko5dEpiTHl0UTR5RWQyVVo3d2FNeW1IQkdFc2RzTlQxUU9OaW5YM2s2QUcwMHAyYVBTa2JPaXo4X2lkeTd2MENCWWdzUmxIMU1NNHpYODBmVFFUUG9hbUc0VDh3THFlUWJhczBn?oc=5",
-    "d": "2026-12-22T13:40:27.000Z",
-    "n": 1,
-    "o": [
-     "Pakwheels"
-    ]
-   },
-   {
-    "t": "Can foreigners and OCI cardholders protest in India? What the law says",
+    "t": "Bank of India FD rates revised: New 700-day Samriddhi FD offers up to 7.8%",
     "s": "Business Standard",
-    "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3VETXd3WEd2dHdoNDFBQnNSazVlZHVRZHdYSXZmVlpLWWpDUXZmUE9reDlyNjgwMVotczFHUmsyTTEyRlhGTVNEbUE3UEtKc2x1OXRGY3RkeUhzczZHMzdHLUp0RU9OaDBlOUEwMUZXR1ZZNVc5OG5yakRtTnZGb2loMkVHVmp3Q01GenZSM2NxWUpzR0xBajRIMXBYYXp0YVIzeTRzdmlCZjdkdWx1cndVX3JWSXFxT0lQWVNkLU5RUUxxRkNveEVEWDh4bzDSAdQBQVVfeXFMTklEMlBVbjVsRHdsaHh5V2tkcVlWVUdlbjNMSk43d0lXTW93TU5QYW8zWEJ2b0FJR19JN2E0YVhOMjVnTjkyUjhSX01oSWlxcjF5ZXluUFltX1dnS1JZOWZEb3VlajRneVBfQ2ZVaWlNaVhyV3dqT1lCZ0lzc2gyVXN5SjlnV0JkelZVNHJIdm1SQlVURExxRWpraHJORFhCX1VaYjloT2ZBSlhiQmotQzN6MC1tU21lTTZZLWc5SDZZQnNTN2hmUmoyTlBjb3puQkF3UFQ?oc=5",
-    "d": "2026-12-22T11:40:53.000Z",
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUllqZmdfSjljMnAyQWlvcENORWhIMXh4b0djMHktU0lPX2xnZHJHdUNvWkZyQTFseGI5Y0RsYmV6ZGcxWkx2Ul9NdkFtcVp4dldYdUN2WjZSNEU0SDNJLUJQNnhfZ0RxbFY3bnRkcGctaDB0TFc4NVBTSkdhNzBQQmpKaWMtRzVtWjN0TFNSTE9fbzFhWENOTnBxVGVFVHpYV2NkQ0EtREV3WjdrZkNvQV9QZ3c5NURvWW1RRWl6QVV0TzdVdHkwbnQ1YWxyWENJbnBaeVNRUVhUV2VsMWhkSEVJX2Zld9IB6wFBVV95cUxPR1JuYVJZMkhoMXFlOGRUbTR6VlhsTTVrYURadnZ2VzlyNE1wUWF3aDA5QkgwUkM4ZnVJZEFoR1ZZMzRfY2o3WFU5OHFUZVFmZUwzNC1vWTNtZVpsSDRIMlNnQjdMYVhWRVkwSmJ0WW9tMnluQTFrMnV3RE1jSlM4V2tfYTRJTEJhWXQtRXhuRks5cFRvcXA1dWxNWGtBWnJId0RSM2VWQks1UTRNSERVSElHRHBiV0pBV2ctNVdjR2QwVVVJQWo1SlMxVHMzMURYOFQ0dldabDRQUUk2UE5CdEpaUHhHSmZIankw?oc=5",
+    "d": "2026-12-23T07:40:40.000Z",
     "n": 1,
     "o": [
      "Business Standard"
+    ]
+   },
+   {
+    "t": "Bima Sugam may disrupt insurance distribution, but Policybazaar retains pricing edge",
+    "s": "bfsi.economictimes.indiatimes.com",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa180MTk0Sjlqai1wSUpxdlFyT005WEZTQjNuekU3eUc0YUstdU1SN1A0OHZ1MU44R0xIYnZoVzh6Y2tlN2RYRG50eEFiSlRMUU1JOVkxRzBWVzR2WlAxLVhVWVlsbkhVVU8yNkJ0SVBRbXhwZ2xDaHRfOEdZUUw1X0RyU3ZUSTNxazIzN1Jib0NTcVFFclcwVmNiQzg3NS0wS0NpR1JnVFpNSmd1cmxfZTROWEd0Y2s1NDdSOXBDMDk2MXVGS0c0MjRzbzN2SEhLQnlXb2ZDZ3gtMWZQ0gHiAUFVX3lxTE4wVlJpUnVTS3RRZWdKVTNORDV3YVF0aUp2dzRPdEIxYmNiY1FnV3F5R2wtWnpGcVJQWUl4MHM0MV9MYWNGdWRQQ213dmQ3LUdVMVlsS2VqYi1kdXhBWnlGVGVNTzZWLTBzNmU2TEowUmY0TnJIMnMzQzQ3eVVSMmtiQi0tdERXUmZlRTJqQkVBYnFjbkpkaTdpLUNOVzl2YkVmOGsybVFOOE8zQV9udFhESHFRanRXZW5KU2lsNEpOOHlKZjVvdlNzaGk5djdCaU1JZ3hYMWkxVEJpeGx1WlRjNmc?oc=5",
+    "d": "2026-12-23T04:30:00.000Z",
+    "n": 1,
+    "o": [
+     "bfsi.economictimes.indiatimes."
     ]
    }
   ]
@@ -617,7 +631,7 @@
     "s": "GaadiWale.com",
     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVkdldHRZYzhDR0xZYTBlVHhUN0J5WUdwX2VOWW5naWlmdWYtRUpfVFo5MWd3eHdvMkE5VHVrT09GSDM2SHV6TEdYOUtYbmRzVTMxbDhHMEJFeHRKX2hlVFlmTWV0NEgzYnB3OWtFdTkzZ3gyblF0R0FMLWRGWFY5dE9vSm5ia29BUXpOaTYybGt6dWMzYklsYkJzUVYyTWZFdWc?oc=5",
     "d": "2026-12-16T10:34:58.000Z",
-    "n": 9,
+    "n": 8,
     "o": [
      "GaadiWale.com",
      "Times Now",
@@ -626,51 +640,50 @@
     ]
    },
    {
+    "t": "10 bestselling cars in November 2026: Dzire leads, Maruti takes top five",
+    "s": "Autocar India",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2JJT1I1aEJUQk5YVmFHbkFBTVZEY25mdUhxOHY4aG1nSnlnTGhQRUJnOFQ0cTlnRkM4Z1dLcGtUSHo0SlNkZXJBS2FwdXA3dzBBOVBqQUx5TWlmRlZoSTNkX1I4S0dWV2tPci1waHhoYnFiUGhfNnlwU2FFZ1p2VVNBMFlfSFFYOFVQc3o3WmpSZlFzbkwtYTJ2eFJveDBVQmF3MlkzdDdsMzN5WHpSTEpYZ0VDUdIBuwFBVV95cUxOVEhweURObkoyOEJTaEF6VGx4ZlE0RXpEQ0JpZ1k0cHJ4Q0t5dWdlaHlpS3c4TUdfcUNIQ1NGeDFRbm5Xd1pLdzFUckhmcFpMYzBDZ3NRcm9YZkhNcWVKajQ4by1fdVBnQk5UTWt0aGVLM3hibkZLV0RrY1RpN1NWVFVNQzQxWmV1dDhDLThwUWRPTHZPcW9NWGhsd2Z6aVZDUXlIcU53OFhSTmgtWDB6S1JjelczMWpLRU9z?oc=5",
+    "d": "2026-12-15T12:25:29.000Z",
+    "n": 3,
+    "o": [
+     "Autocar India",
+     "India Today",
+     "Autopunditz"
+    ]
+   },
+   {
     "t": "Brezza Beats Nexon By Just 48 Units! Top 10 Sub-4-Metre SUVs In November 2026",
     "s": "CarDekho",
     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGNfbGZKQTBnU0RQVlY0bnFGTWhmQmVGRjBGMU0xSXA3blpNSnplbm5CMDBYS19ZaEd0WmlrZkF2OFhneDFPZEhjQ21CdmxxeTE0S2xQNkJhTGJWa096dW9xX1J0U3dza1h4eWhHSVZxdm9hMlRodWZ6S2FmN2tfZlZhOVd1akpoMlQzWGp1cktGajZ5ZG42VHVvdS1pQzlDZFhaOXdZUGRjdGg1U2daTGIyRDBUV085M3piOEFVWdIBxwFBVV95cUxNenhJeG4xcVdyYnVUaXRIbHFhNi1xMDIzSGZUT3dTTi0xeWlNTVZkUEtaTVVCbG8zTHc3bklBSjRPbFItTWtGWVNPV0FjdjB4YmNnLVZ3cVhpcVJjak5kREFUbW1OMEV2VzZmdHQwVUhvXy1PNDg1STNJeWdWc2VOYkhIMnFuYVdpaFp5c3Q0UHNBWDI0RUo2WjFCQnVpcDNvelRxa1ZOYWFxSFhOYkVhWTgyRTI5ZUlDcDNCcUlvZktxTFNoNWpv?oc=5",
-    "d": "2026-12-15T13:57:00.000Z",
+    "d": "2026-12-15T08:00:00.000Z",
     "n": 2,
     "o": [
      "CarDekho",
      "Autopunditz"
     ]
-   },
-   {
-    "t": "Top 25 Best Selling Cars in November 2026 – Maruti Dominates, Dzire Leads, Sierra Enters the List",
-    "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVZXdzhTVWtwZktmdlBHRk9PcUNUZ1d0T0wyNUJmRURCQ0FxRjNFSllZVlpNc0RGcWdPZ2ZaV1pGNUtOQ3Z5emNkUWhmazY4NmhYQUJxOXg4RG05NFFqQlM3b2ZVYWdxcVM5R0VEbTJvUmdsM1FsUGNPdW83REFZamRrRGpvQ0hrTEt5QUJkc3pwZUs4TEt0Umk1aGdWZE9adzBXaWxKVlhGRVFIanAzbkYxN0tpRm96X0VSODVDNTZzSmFq?oc=5",
-    "d": "2026-12-15T13:52:06.000Z",
-    "n": 3,
-    "o": [
-     "Autopunditz",
-     "Autocar India",
-     "India Today"
-    ]
    }
   ],
   "bikes": [
    {
-    "t": "Honda Activa Is Top Selling Scooter, Bajaj Chetak No.1 Electric Scooter In November",
-    "s": "Cartoq",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFVacFd1a0l3bzNpV0FXem9fU2ZGOWdHNlc2Z0RhUnRxalQyRUstTDYzWVNzdDVKUWMwT3NwZFp0SmRIaGU2bjFLTGpzWnBtSy16ekplS2h5elJZLTJLWkMtMmJKcXp5R25mVkc0UHFSWklXZmIzSXF4ZERtREZrT2RRUXVQdUxpYkZNSTJCOHM5ZHNQektybUxPdTB6a2kwZ0E?oc=5",
-    "d": "2026-12-19T01:23:59.000Z",
-    "n": 2,
+    "t": "Top-Selling Yamaha Bikes And Scooters In November 2026: Should You Buy One?",
+    "s": "Times Now",
+    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY1p4a1NERnJXMDJocDRxWFBUMWV0bWgxMHlRcXZZQVpVdDN1X1h1TmFCV0FGY04tZmNpY3ZxUmpmSjZ6YThZREtRcDdXUHdBTFY2UFRGYkYtWVByZ29oMmNJdXR0U3RqRV8xSEZVX1NxaU1Ib2FGTUVocWZITU1fRmoyNzRscGRTZ3BoR1BZX2Z0MXJRVG94dGJhb3pEX3JwRmJSeWF5cDJJUmVrWjR6SlF6QXZOSGVjRVJTMmdxLTNkSFF5emZ5Rm5yc1ZoWkZJ0gHWAUFVX3lxTFBnOGh4Rno3ZTJCS2RXdkNZQkdZUjhVMzZPM2taelVfMFlEY3NobUhqN2lyRjNnRGxBS2pxRUZGS19aZkVaWFl2QnNwY1RnUjNuNEhjMmZTMDhfY3BwZWYzYUpnTk5zMm1hRjRqRU5EVm4tamxyYVNoR3czM2tlSHNjRzNvY1VZTWN6Z3p6am5XckF3MGF3bHhMcGQ4WXBHY0lWYTVPM09kTF8xUmY5VUxVZEVmOUQxQ3ZwMFNrUzA3eEFDNkpDVF8xZThnR2RZdXAzcEFWVlE?oc=5",
+    "d": "2026-12-23T07:30:00.000Z",
+    "n": 3,
     "o": [
-     "Cartoq",
-     "Autopunditz"
+     "Times Now",
+     "BikeJunction",
+     "ACKO Drive"
     ]
    },
    {
-    "t": "Top 10 Best Selling Scooters in November 2026 – Activa Leads, Chetak and Vida Drive EV Growth",
+    "t": "350cc–500cc Motorcycle Sales November 2026 – Royal Enfield Dominates with 84.5% Market Share",
     "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM3J4U0x4QVFMdWhIRkQwM2tPMzV4Zld4bENCdllhQ1J6M1B5dmd1YnhCdzBuYkljdjl0dUtiVXlYb3RMRWxxbExDS2JESkFBeUJ5UXFRSzBRajVoV0pOUXJQS3BMbXJQLUlCVTluTUV0bFg4SmpKNzlwSU9WUlUxcEN1S2ZlZnJJVFBMVnhoYVYzRmx3Ui1yektoeWxEdm5oS0s0ek5aY1pSQVE0c2dLSTljd1VHQ3FaNkYwekNkVDc?oc=5",
-    "d": "2026-12-18T16:20:06.000Z",
-    "n": 3,
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTEdQNVk0Q0JmV2s1a0VCOC14ZWl5NnJEMGpvSmg0VjZIaXNnczVTSUNpTlM3QklMOXY5WDZjYXBXVGpiaG9aM0tUTGpfa2RHeGhIVUMxWXhPdkR4SnBFWmRvaXp2MjNuWTd4cHdfWU9QUWlTSjNrbzFGaXEzS24xTg?oc=5",
+    "d": "2026-12-20T15:51:25.000Z",
+    "n": 1,
     "o": [
-     "Autopunditz",
-     "BikeJunction",
-     "Times Now"
+     "Autopunditz"
     ]
    },
    {
@@ -678,21 +691,20 @@
     "s": "BikeJunction",
     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWJ5U0lvc0NqbWliWktnb0hNcVpBeEt2N2JRWmN4MXRsUEI0dVJfOTc3WVdRcmZxajI0WjZrQjItVDZKQi1sTGtfRlc4RHNVZy1OdE9zSGVaSzFjbHEyWXRvV2ltOUxDQk1leXZFSzhPNWxPVGNCLUJIMzRYcV92QTlDV2xXQmE2VTNuUdIBkgFBVV95cUxNMHVpSEJPYndtY0JKRF9ORktqN1ZqY1ZWcm1UdmdBMFdfRUQtYm5MbndDbGxqTlZGUFlhN0J5WkVOaWN4RFBLNmQ0UTY4U0puNzRKSm54c3NrcUVwMnJ4eXlwc29HTUNWTmZPSW9ZUjhnRU5jTUcyMlp4RDBUM1R4NU15UVJSak9DdG4xek91MDZJZw?oc=5",
     "d": "2026-12-18T10:13:00.000Z",
-    "n": 4,
+    "n": 2,
     "o": [
      "BikeJunction",
-     "Livemint",
-     "ACKO Drive",
      "Autopunditz"
     ]
    },
    {
-    "t": "Top 10 Motorcycles Nov 2026 - Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn",
-    "s": "RushLane",
-    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFQxTFl6OWlxeTYtYWxpYmlsam9Gdk01NktmcFExOVRCaWNDSlF1OVdkaDZGT2ZZRFFyMmhudnVoVFBnWDltRkpIQVJRSVR0eW9nZjBjcS1hRnk4RHR5enpvYXAwSGxWS0FnQnotWFlpNzltSy1sc1BSN1lsNjJ6WUlFWFJDMU9scGZyYlh4V2dHeW94QVhLTVNJa9IBmwFBVV95cUxNeFQxTFl6OWlxeTYtYWxpYmlsam9Gdk01NktmcFExOVRCaWNDSlF1OVdkaDZGT2ZZRFFyMmhudnVoVFBnWDltRkpIQVJRSVR0eW9nZjBjcS1hRnk4RHR5enpvYXAwSGxWS0FnQnotWFlpNzltSy1sc1BSN1lsNjJ6WUlFWFJDMU9scGZyYlh4V2dHeW94QVhLTVNJaw?oc=5",
-    "d": "2026-12-17T10:37:05.000Z",
-    "n": 1,
+    "t": "Top 15 Electric Scooters Nov 2026 India – Chetak, iQube, Rizta, Vida",
+    "s": "BikeAdvice",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQUVHWG9MekhpMXlsVnJFWkJSQm8wMnc1a1YyNFF3TThTdnhSRDYxamtUNzJoQm5wMVpVS1p5Ynhtb0x4b0ZsdGlrM0ZmQlBOTTVoeUdjT3lYelFKbXhmTDg2TEVCU0p2X2NTNHB0QUhPbkFJTjhTV0hRUnpadTNxVEpZMDdIZFNWNFM5ZWRuaw?oc=5",
+    "d": "2026-12-17T07:58:07.000Z",
+    "n": 2,
     "o": [
+     "BikeAdvice",
      "RushLane"
     ]
    }
@@ -702,13 +714,25 @@
     "t": "Honda Two-Wheeler Sales November 2026 – Activa Leads with 2.92 Lakh Units, CB 350 Sales Surge 167%",
     "s": "Autopunditz",
     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeF9xbDR3N1NvYmxKdllHZHlRbjMzMWFGMVZUd0FxN3c3TENvamdxNjJGXzZ1WElDbVZsRGhnUWVwSnJLQzNlWmZPdy1UQTl6eFViLWpVU2lWdDJGTVhzZGVjUjNwdXhvYWZ3VkwyQ19ONlRwakFwb2U2aEZQTWFNQlZFeE1mTjgyNUlKUzhjY2NQTHl2c3JEM29Lb2syTXEwYzFyMi0xcFViazlwS0tVRGpFdUE5SUxKTUwyVnQtSEFNX2ltY2c?oc=5",
-    "d": "2026-12-22T10:25:52.000Z",
-    "n": 8,
+    "d": "2026-12-22T11:21:02.000Z",
+    "n": 7,
     "o": [
      "Autopunditz",
      "TechnoSports Media Group",
-     "Udaipur Kiran",
-     "HT Auto"
+     "HT Auto",
+     "India Today"
+    ]
+   },
+   {
+    "t": "River Electric Scooter Sales November 2026 – Sales Surge 201% YoY to 7,387 Units",
+    "s": "Autopunditz",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGpWcmV4cTNQdUVyOXVrRFVxVDZXLVBUSWp6YktqQ1E0dkhvUUZCQm5LUDg3OTBhX001OWNRbUhKdVNhWVdXaDdFZF92WXpISG5XbHhHZHNDYmk1MzE5Z0VRZHRfQWVSWjZMS200b1ktT01jd3VxVTdhUkR4YkUzdV83b0l1WjJYVS1ld1lsdWhXRE5fSng4b2lISFNydmk2eGRpNnJvckJSZER6VTAw?oc=5",
+    "d": "2026-12-22T04:32:52.000Z",
+    "n": 3,
+    "o": [
+     "Autopunditz",
+     "HT Auto",
+     "EVreporter"
     ]
    },
    {
@@ -716,10 +740,9 @@
     "s": "Autopunditz",
     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeW45a2t6MzJ3WWpqMVFXS2hYVS1VMXpTZVNKLTY0Y3hyejRWSExjVzlvOHFEVlJ4ZEIwU1o0eDI5WnRkTmNFRnBrSE5pRXBSbFE5eC1BVUxENkN4MHNubkdSZTdOelhEeXA4NE1mc3RhN0drZFVUdkVKZjZQQTd5dEdWZko?oc=5",
     "d": "2026-12-21T15:20:46.000Z",
-    "n": 2,
+    "n": 1,
     "o": [
-     "Autopunditz",
-     "EVreporter"
+     "Autopunditz"
     ]
    },
    {
@@ -731,20 +754,19 @@
     "o": [
      "Fortune India"
     ]
-   },
-   {
-    "t": "Yamaha Sales November 2026 – Sales Decline 11% YoY and 43% MoM; Ray Leads",
-    "s": "Autopunditz",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnRwckpxSmFqcGNPWmJqXzVIVlFpWkRrOVFqN0pqTnNCM3UtZ2gwTU15STRzeTZvcGZRdDh0T3c1SHNDSDFsVEQyMFFvOVhYSU51NlVkQjNIRHpDTnZWYklmdWhWVG9iV20zcWNuX1NlWVg4eFJRNkJkT3lUMV9xeGNVSlNyOWMyRnFLeU9wSWlkZWpTMlZNLTdZQU9UMV9PTmVB?oc=5",
-    "d": "2026-12-21T08:35:55.000Z",
-    "n": 2,
-    "o": [
-     "Autopunditz",
-     "Electronics For You BUSINESS"
-    ]
    }
   ],
   "ins": [
+   {
+    "t": "IRDAI Fines Bajaj General Insurance ₹3 Crore: Reasons and Key Directions",
+    "s": "Adda247",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RTFRFSi03OGhMVXYtYjdiOHF3UDc1VHNTOVZQRTdHVHFQV2dmVXhtbUhpNDFPaGpoalE4LURER1Z1ZTVNWkVsUm1oYnBrd193WTUwQmlQMEJxMkJUSXRGdDNpTWx1b3ZySDFzM0xuYmdlbVdTa2J3dVVRTQ?oc=5",
+    "d": "2026-12-23T08:25:10.000Z",
+    "n": 1,
+    "o": [
+     "Adda247"
+    ]
+   },
    {
     "t": "Find lowest car insurance premium on Bima Sugam portal, a facility launched by IRDAI",
     "s": "The Economic Times",
@@ -756,13 +778,13 @@
     ]
    },
    {
-    "t": "Your insurance in 2027: 7 changes in premiums, coverage and claim settlement",
-    "s": "The Financial Express",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc05fWTlSbnhZZXdsYkR0N1FWOTVWMndzeElCc3RIc1d6V0R3WU4xbHpuMnJEcFdkTmRZWjc3dVhJLVdwUlBvMko3NEs1NFRyZXd0VndvSUdrWW5PYkhMN3VrMklpVV9GdEVUU3RlQ056bm8tbDg3b2RnVzg5d3VDR0h0ZnlUdjByajZsdEpYTTZ1cElVaUdmNDNYUUVLcW9nTi1TSUJFN183WXJfVWx6R19GZ2JyMkdCdldPNklld9IBxgFBVV95cUxPTFltSXVoNVMwYi13dlZxRHJGY0U4R2tTX1FYZ25ITXE0dzlOb1NobFJmTXNXLU9lREF4Y2s2ZHJVbllBSThqSG1vaXZXSUFMVW9PV1pGZGFwOVFLZjMwRzR2UUZkZnhRZjBQYW1ZQXhIRFVJRnFBb2N2elJfLXlETFc2U0VUb0tkU2wyNjkzckpROG9lTnJ3U3hIdEZrVVItN3dHNFpGUUV6NlJaSFZsbW5yanozaGpWcV9pMmkzTHZLV1lSaVE?oc=5",
-    "d": "2026-12-15T13:15:20.000Z",
+    "t": "Bima Sugam launch: Former IRDAI members flag technical glitches, gaps in motor insurance coverage",
+    "s": "CNBC TV18",
+    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMndNbTlXV2Vmc1JWS2tMX1VlRW5HbC1xYWd5QllITWJSemtIdDVrS2lfSTNPNnlvTXVsY0h3a0xzWjY0SXNKc3NxTThvN2RRZEJBWFJwUFdNVGZKNXZGQW5UU0RWVWYtU3A2VzFfdGdGT1lyTnRFejNNZlM4ZlZyZkVWLTNqcWk5Ulh4QlpScUJrQmNIc0xVWDF3cjgteWxMVFd1WW5TV0NKam5ySDJROXBNV0NXVDZ4QlNkQVdjYmU1blZxLV9iOTlKR1NISUtHWnJTR1RPSlAxcko10gHiAUFVX3lxTE5OX005MU5LanRQc3BxcHNQQUMxOXEyOXZPV1FtMTl5NWlfc1JEMzU2LUFmZHNXdXhCZ25HcFhGYWliRVMzemRVdGZmQWVQZ014S0ozYzItYWdGcmNZak41QVdfYmVYMGRsVFZuQ0tTdUx1c1lweTZJaE05djBGUHBUcEZMT2tOTUQxNGNpaEFuMHJ2MTdNS2NJb3hnSTJsd2Q4Z0J1Q09zcUtDQWotNEZwT0VrRl9rUE11QlFsak9QTl9Od0Z3V0VXUmtMZzc0WFJkYkxmV3hueWJoYUpVX0FLWkE?oc=5",
+    "d": "2026-12-16T05:10:21.000Z",
     "n": 1,
     "o": [
-     "The Financial Express"
+     "CNBC TV18"
     ]
    },
    {
@@ -770,16 +792,6 @@
     "s": "Fortune India",
     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGhGcmNYRFIzNFRNZWJ4b3ZWQV9lREE2UTNabzVmWEM0bkNDbEhyQ2hVdk8yTUFMazdSbkNOVmMxQWNlTGx0RFFVeWNqN0ZIT0V6UVVhQ2ZPY2tSOFdmZE9xVFBIUnBQTi13WlVoVDRaS0o0Z3VjYTQtSExYSllvSDhyMzJNQVZjSGtWSVBIY0FEZDVEVHk0VEJCWDVQNlJNQ0thMmF4Z0tPankzYU1IU1lpWGh3TFJUaXBINnZzOXFheVRvRjNicU4tb0ZyMGdiZGZWS3lyb0l1MURqLTVQeXVicUtSYzlQY0dZeVp30gH7AUFVX3lxTE9fd2haU2ZpR01iRzFpeHFFOUN2QnFrQjRqbkIybllHZVpsMDMyWTB3R0lUeHlKTF84VjRlZ1MtUlJ3Q2l2UVdQY21aTGg0dzJ0endQdkJuN29wdlNaeFc4YjRDWmNSOVlfWEwyY2c1b1VBWGQ5cDd1eTcwSklwNHI0ZGxiUTU0eEduVnVKSUlpcFhOWnJ6dl81SFdLUkZqYVhjZThWcFlPOHMtV3VYMm4tTDlFaHkxdk5fQzZULTBmWWJYbzVaVUQwZVRWTXdaTEdrQ2lDMlIzdW9PczJvVHlHZVZoQlhFRWFOSlJfRnlFbWhoeHFxb0xHUkVr?oc=5",
     "d": "2026-12-15T12:31:06.000Z",
-    "n": 1,
-    "o": [
-     "Fortune India"
-    ]
-   },
-   {
-    "t": "Insurance grievances: What has changed for policyholders after IRDAI’s November push?",
-    "s": "Fortune India",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGlGWVotSndfYXk2bFZjbUNOSTJHM21jZHpHdDVjaVBVYnR3NHFCUktPR3hHUExjdXdiWERkVzN3bU92U0IyQW1PVE9jeHBVN0FKUDBvbzRpNnZGNlRSNU1XUG84REJ4Y3ZyWDNKcDlOUGJqZFJtTlJnNm1LSWNrM0c3RDN3QUdpNWM0TzZURjZqaTd4ZXpna3ZUX0ZNX2tMUndQMVRBaXpkTlJKZlF4Yy1zQnRBVFZYR3lGQ1hCQ05sZmNWR0s3UTNkOHVjaEJC0gHeAUFVX3lxTE15ckN1N3hPMUgwcVAwMmMwd296Y2w2M3lCY2lob3U4QVJxVmVES282aXZyUjBrQWMzYXhMTWlpWldFbktmSHhfRVRucEd0WkxtVUtjS0dLMUhYSXAwalI4RkZTV3BSTXVZYkNyalBmT0p6Qm5DcmNqQmxCNUgwNVM2dTRGaF9kNUhMOHZtVXFCSC1KVW9rVzZ0SFlRd2Fkd1R3UG9mQ2Izb1pGUnM0bjQtdXRYc01rQXlYLTc5b2lXOVdvQkQ0SUM2dmxVQ1Q2dUcwOGZIbDREZXBJd3QwUQ?oc=5",
-    "d": "2026-12-11T08:00:00.000Z",
     "n": 1,
     "o": [
      "Fortune India"
@@ -821,14 +833,13 @@
     ]
    },
    {
-    "t": "Mahindra XEV 9e Stiluxe Edition Teased Ahead Of December 8 Launch",
-    "s": "V3Cars",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MekRoZ3BIZXRFRGlLbHJFNHdiTmtzQUZEUURfc0M2WVVQWXJ4RlVYalU3Ri1DaURsUTdjd0sydzRTa0xxZXYxLXRhbENHVUp1Y19VVlhrSnViVVVrTlhjOFJZRzdWVDJ4dW9KdVlXeU5fcllq?oc=5",
+    "t": "Volkswagen Virtus Facelift Production Begins; Launch On December 11",
+    "s": "CarAndBike",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGhxVlM0NmZlNUkxbnBnZTYtbUNfbExneXh5VnVzV3ZyeENVWnRVYUlWR0tPb1c1cjVJYWlqOWI2N1YzVGhZdHktRUxtakJIcHZveXM1NEdRVzFMU1Y0NFVfbFlQUklUaHI2S0hDTVptNlFlUXpLVXdockFmdWxNYW9HcGFOcW9KRWhZeEJ6YzM4S0YtaHFRS0RabkVUVjJNdkNteHFVWGE2d9IBsgFBVV95cUxONlRIOVM1UDhMQ29QWEVKY3ZLZy02VktQNWctRldHdW5uY2pOYkFFLXZIQTFuSloySC1UdGpJUGZwQ3BydVU1ZEhmamVmYXZWTkF5Vms1Vm5HVEVJemlfVE9WenpndUVzRjhyVk1PTUdHWDhvQzRldXQ5VGYwVnBBSmVSTzQ0V3htbC1PUktQN2l1czFSSmx0eGwzMjVGNERIb1ZsT1JBdWRpODNwTVJOVm5n?oc=5",
     "d": "2026-12-03T08:00:00.000Z",
-    "n": 2,
+    "n": 1,
     "o": [
-     "V3Cars",
-     "Autocar India"
+     "CarAndBike"
     ]
    }
   ]
